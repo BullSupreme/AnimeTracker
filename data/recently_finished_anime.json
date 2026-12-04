@@ -1,13 +1,67 @@
 [
   {
+    "id": 210482,
+    "mal_id": 61469,
+    "name": "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+    "english_title": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+    "episode": 11,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 11,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210482-P1VNKbqdJ6Zj.jpg",
+    "trailer": {
+      "id": "jXtG_lcR9P4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/jXtG_lcR9P4/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/210482",
+    "start_date": "2026-09-25",
+    "end_date": "2026-12-04",
+    "streaming_links": [
+      {
+        "site": "Netflix",
+        "url": "https://www.netflix.com/title/82116553",
+        "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
+      }
+    ],
+    "popularity": 55579,
+    "anilist_score": 86,
+    "recently_finished": true,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Mystery",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 190327,
+        "type": "ANIME",
+        "title": {
+          "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 1st STAGE",
+          "english": "STEEL BALL RUN JoJo's Bizarre Adventure 1st STAGE"
+        },
+        "season": "WINTER",
+        "seasonYear": 2026
+      }
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "popularity_rank": 11
+  },
+  {
     "id": 213457,
     "mal_id": 64459,
     "name": "Fool Night",
     "english_title": "Fool Night",
-    "episode": 2,
+    "episode": 12,
     "release_date": null,
     "next_airing_date": null,
-    "next_episode_number": 2,
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
     "trailer": {
       "id": "p15JWZsi3Ao",
@@ -24,7 +78,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 45694,
+    "popularity": 47475,
     "anilist_score": 81,
     "recently_finished": true,
     "genres": [
@@ -46,10 +100,10 @@
     "mal_id": 60597,
     "name": "Dawang Raoming 3",
     "english_title": null,
-    "episode": 12,
-    "release_date": "2026-12-05",
-    "next_airing_date": "2026-12-05",
-    "next_episode_number": 12,
+    "episode": 16,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 16,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199353-S2jczHjCWHGL.png",
     "trailer": {
       "id": "xIa7dMUka-8",
@@ -66,7 +120,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=v.qq.com&sz=32"
       }
     ],
-    "popularity": 4154,
+    "popularity": 4174,
     "anilist_score": 76,
     "recently_finished": true,
     "genres": [
