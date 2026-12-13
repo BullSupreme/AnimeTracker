@@ -29,7 +29,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 122845,
+    "popularity": 123227,
     "anilist_score": 85,
     "recently_finished": false,
     "genres": [
@@ -80,7 +80,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 119434,
+    "popularity": 119867,
     "anilist_score": 88,
     "recently_finished": false,
     "genres": [
@@ -113,7 +113,7 @@
     "english_title": "Overgeared",
     "episode": 12,
     "release_date": null,
-    "next_airing_date": "2026-12-13",
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
     "trailer": {
@@ -123,7 +123,7 @@
     },
     "site_url": "https://anilist.co/anime/212888",
     "start_date": "2026-09-27",
-    "end_date": null,
+    "end_date": "2026-12-13",
     "streaming_links": [
       {
         "site": "Crunchyroll",
@@ -131,9 +131,9 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 86730,
+    "popularity": 87381,
     "anilist_score": 79,
-    "recently_finished": false,
+    "recently_finished": true,
     "genres": [
       "Action",
       "Adventure",
@@ -145,7 +145,7 @@
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING",
+    "status": "FINISHED",
     "popularity_rank": 3
   },
   {
@@ -184,7 +184,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 82273,
+    "popularity": 82312,
     "anilist_score": 82,
     "recently_finished": false,
     "genres": [
@@ -206,8 +206,8 @@
     "mal_id": 59741,
     "name": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
     "english_title": "The Exiled Heavy Knight Knows How to Game the System",
-    "episode": 24,
-    "release_date": "2026-12-10",
+    "episode": 25,
+    "release_date": null,
     "next_airing_date": "2026-12-17",
     "next_episode_number": 25,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg",
@@ -231,7 +231,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 82085,
+    "popularity": 82276,
     "anilist_score": 68,
     "recently_finished": false,
     "genres": [
@@ -271,7 +271,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 67332,
+    "popularity": 67806,
     "anilist_score": 76,
     "recently_finished": false,
     "genres": [
@@ -311,7 +311,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 63825,
+    "popularity": 64299,
     "anilist_score": 75,
     "recently_finished": false,
     "genres": [
@@ -362,7 +362,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 61874,
+    "popularity": 62116,
     "anilist_score": 73,
     "recently_finished": false,
     "genres": [
@@ -414,7 +414,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 60060,
+    "popularity": 60154,
     "anilist_score": 75,
     "recently_finished": false,
     "genres": [
@@ -448,8 +448,8 @@
     "english_title": "Blue Box Season 2",
     "episode": 10,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 10,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 11,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
     "trailer": {
       "id": "hJ6Y8PAOUk8",
@@ -466,7 +466,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 57605,
+    "popularity": 57725,
     "anilist_score": 83,
     "recently_finished": false,
     "genres": [
@@ -518,7 +518,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 57201,
+    "popularity": 57368,
     "anilist_score": 86,
     "recently_finished": true,
     "genres": [
@@ -552,8 +552,8 @@
     "mal_id": 64534,
     "name": "Koori no Jouheki 2nd Season",
     "english_title": "The Ramparts of Ice Season 2",
-    "episode": 11,
-    "release_date": "2026-12-10",
+    "episode": 12,
+    "release_date": "2026-12-17",
     "next_airing_date": "2026-12-17",
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
@@ -572,7 +572,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 45955,
+    "popularity": 46139,
     "anilist_score": 84,
     "recently_finished": false,
     "genres": [
@@ -630,7 +630,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
       }
     ],
-    "popularity": 43320,
+    "popularity": 43449,
     "anilist_score": 78,
     "recently_finished": false,
     "genres": [
@@ -683,7 +683,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 39492,
+    "popularity": 39637,
     "anilist_score": 76,
     "recently_finished": false,
     "genres": [
@@ -728,7 +728,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 39349,
+    "popularity": 39443,
     "anilist_score": 69,
     "recently_finished": false,
     "genres": [
@@ -780,7 +780,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 37128,
+    "popularity": 37214,
     "anilist_score": 74,
     "recently_finished": false,
     "genres": [
@@ -802,8 +802,8 @@
     "english_title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
     "trailer": {
       "id": "Z9ofT53sz2U",
@@ -820,7 +820,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 35646,
+    "popularity": 35715,
     "anilist_score": 68,
     "recently_finished": false,
     "genres": [
@@ -846,8 +846,8 @@
     "english_title": "I'm Dating a Dark Summoner",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208025-JKvqWNr8rz8l.jpg",
     "trailer": {
       "id": "-YCols5lYow",
@@ -864,7 +864,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 35101,
+    "popularity": 35181,
     "anilist_score": 66,
     "recently_finished": false,
     "genres": [
@@ -897,8 +897,8 @@
     "english_title": "Dragon Ball Super: Beerus",
     "episode": 10,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 10,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 11,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
     "trailer": {
       "id": "CFgEL7ei8VE",
@@ -920,7 +920,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 34804,
+    "popularity": 34861,
     "anilist_score": 80,
     "recently_finished": false,
     "genres": [
@@ -973,8 +973,8 @@
     "name": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
     "english_title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
     "episode": 12,
-    "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
+    "release_date": null,
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185756-xPCl0RyQ7fXD.jpg",
     "trailer": {
@@ -983,7 +983,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8_Lxr7vO9l0/hqdefault.jpg"
     },
     "site_url": "https://anilist.co/anime/185756",
-    "start_date": "2026-09-27",
+    "start_date": "2026-09-28",
     "end_date": "2026-12-13",
     "streaming_links": [
       {
@@ -997,9 +997,9 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 34074,
+    "popularity": 34142,
     "anilist_score": 68,
-    "recently_finished": false,
+    "recently_finished": true,
     "genres": [
       "Adventure",
       "Fantasy"
@@ -1020,7 +1020,7 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING",
+    "status": "FINISHED",
     "popularity_rank": 20
   },
   {
@@ -1053,7 +1053,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 31545,
+    "popularity": 31874,
     "anilist_score": 62,
     "recently_finished": false,
     "genres": [
@@ -1094,7 +1094,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 30880,
+    "popularity": 31172,
     "anilist_score": 69,
     "recently_finished": false,
     "genres": [
@@ -1105,12 +1105,7 @@
       "Romance"
     ],
     "is_adult": false,
-    "tags": [
-      {
-        "name": "Nudity",
-        "rank": 60
-      }
-    ],
+    "tags": [],
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
@@ -1124,8 +1119,8 @@
     "english_title": "Aoashi Season 2",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191788-XC6F24LdX6a4.jpg",
     "trailer": {
       "id": "phKPnPXm74c",
@@ -1147,7 +1142,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 30742,
+    "popularity": 30809,
     "anilist_score": 82,
     "recently_finished": false,
     "genres": [
@@ -1179,8 +1174,8 @@
     "english_title": "Full Clearing Another World under a Goddess with Zero Believers",
     "episode": 10,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 10,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 11,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
     "trailer": {
       "id": "qlMB8vSpLzc",
@@ -1197,7 +1192,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 29357,
+    "popularity": 29466,
     "anilist_score": 65,
     "recently_finished": false,
     "genres": [
@@ -1237,7 +1232,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28572,
+    "popularity": 28600,
     "anilist_score": 69,
     "recently_finished": false,
     "genres": [
@@ -1296,8 +1291,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 28112,
-    "anilist_score": 74,
+    "popularity": 28477,
+    "anilist_score": 76,
     "recently_finished": true,
     "genres": [
       "Action",
@@ -1348,8 +1343,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27037,
-    "anilist_score": 66,
+    "popularity": 27100,
+    "anilist_score": 65,
     "recently_finished": false,
     "genres": [
       "Comedy",
@@ -1393,7 +1388,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 26961,
+    "popularity": 27049,
     "anilist_score": 71,
     "recently_finished": false,
     "genres": [
@@ -1439,7 +1434,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 26957,
+    "popularity": 27030,
     "anilist_score": 64,
     "recently_finished": false,
     "genres": [
@@ -1488,7 +1483,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 26727,
+    "popularity": 26772,
     "anilist_score": 69,
     "recently_finished": false,
     "genres": [
@@ -1509,8 +1504,8 @@
     "mal_id": 64254,
     "name": "Hyouken no Majutsushi ga Sekai wo Suberu II",
     "english_title": "The Iceblade Sorcerer Shall Rule the World II",
-    "episode": 10,
-    "release_date": "2026-12-10",
+    "episode": 11,
+    "release_date": "2026-12-17",
     "next_airing_date": "2026-12-17",
     "next_episode_number": 11,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
@@ -1529,7 +1524,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 26486,
+    "popularity": 26574,
     "anilist_score": 65,
     "recently_finished": false,
     "genres": [
@@ -1596,7 +1591,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 24844,
+    "popularity": 24963,
     "anilist_score": 73,
     "recently_finished": false,
     "genres": [
@@ -1653,7 +1648,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 23846,
+    "popularity": 24096,
     "anilist_score": 74,
     "recently_finished": false,
     "genres": [
@@ -1699,8 +1694,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 22641,
-    "anilist_score": 70,
+    "popularity": 22850,
+    "anilist_score": 69,
     "recently_finished": false,
     "genres": [
       "Action",
@@ -1720,8 +1715,8 @@
     "mal_id": 63337,
     "name": "FX Senshi Kurumi-chan",
     "english_title": "FX Fighter Kurumi-chan",
-    "episode": 11,
-    "release_date": "2026-12-10",
+    "episode": 12,
+    "release_date": "2026-12-17",
     "next_airing_date": "2026-12-17",
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206401-8cAebkI0i8BA.png",
@@ -1745,7 +1740,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 21739,
+    "popularity": 21799,
     "anilist_score": 67,
     "recently_finished": false,
     "genres": [
@@ -1785,7 +1780,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 20606,
+    "popularity": 20825,
     "anilist_score": 67,
     "recently_finished": false,
     "genres": [
@@ -1826,7 +1821,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 20152,
+    "popularity": 20222,
     "anilist_score": 79,
     "recently_finished": false,
     "genres": [
@@ -1878,7 +1873,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19678,
+    "popularity": 19738,
     "anilist_score": 66,
     "recently_finished": false,
     "genres": [
@@ -1918,7 +1913,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 18786,
+    "popularity": 18829,
     "anilist_score": 78,
     "recently_finished": false,
     "genres": [
@@ -1969,7 +1964,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 17800,
+    "popularity": 17823,
     "anilist_score": 70,
     "recently_finished": false,
     "genres": [
@@ -2003,8 +1998,8 @@
     "english_title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200455-P3XStRQMJ7Di.png",
     "trailer": {
       "id": "e41RGxVwJRs",
@@ -2021,8 +2016,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 16514,
-    "anilist_score": 66,
+    "popularity": 16574,
+    "anilist_score": 67,
     "recently_finished": false,
     "genres": [
       "Comedy",
@@ -2044,8 +2039,8 @@
     "english_title": "My Girlfriend's Friend",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211877-yWQ2r7XmWvG6.jpg",
     "trailer": {
       "id": "E-stx_wwVSs",
@@ -2062,7 +2057,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 16038,
+    "popularity": 16070,
     "anilist_score": 48,
     "recently_finished": false,
     "genres": [
@@ -2108,7 +2103,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 15075,
+    "popularity": 15156,
     "anilist_score": 52,
     "recently_finished": false,
     "genres": [
@@ -2149,7 +2144,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 14737,
+    "popularity": 14795,
     "anilist_score": 70,
     "recently_finished": false,
     "genres": [
@@ -2190,7 +2185,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13424,
+    "popularity": 13501,
     "anilist_score": 58,
     "recently_finished": false,
     "genres": [
@@ -2233,7 +2228,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 12569,
+    "popularity": 12583,
     "anilist_score": 61,
     "recently_finished": false,
     "genres": [
@@ -2258,8 +2253,8 @@
     "english_title": "Mission: Yozakura Family Season 2 Part 2",
     "episode": 10,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 10,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 11,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213657-ORNXVEBCjXaz.jpg",
     "trailer": {
       "id": "059cJjeY19Y",
@@ -2281,7 +2276,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 11982,
+    "popularity": 12008,
     "anilist_score": 73,
     "recently_finished": false,
     "genres": [
@@ -2315,8 +2310,8 @@
     "english_title": "TANK CHAIR",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209499-S0sWFrCpft85.jpg",
     "trailer": {
       "id": "ihAvU833DHA",
@@ -2333,7 +2328,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 10731,
+    "popularity": 10757,
     "anilist_score": 61,
     "recently_finished": false,
     "genres": [
@@ -2373,7 +2368,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 8596,
+    "popularity": 8626,
     "anilist_score": 71,
     "recently_finished": false,
     "genres": [
@@ -2429,7 +2424,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8592,
+    "popularity": 8604,
     "anilist_score": 57,
     "recently_finished": false,
     "genres": [
@@ -2475,7 +2470,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8467,
+    "popularity": 8488,
     "anilist_score": 65,
     "recently_finished": false,
     "genres": [
@@ -2525,7 +2520,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8296,
+    "popularity": 8304,
     "anilist_score": 62,
     "recently_finished": false,
     "genres": [
@@ -2574,7 +2569,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 8110,
+    "popularity": 8160,
     "anilist_score": 51,
     "recently_finished": false,
     "genres": [
@@ -2597,8 +2592,8 @@
     "english_title": "Uncle's Obsession with Cute Things",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202079-nwBpDUms0Bab.png",
     "trailer": {
       "id": "YKgjylmYeoA",
@@ -2620,7 +2615,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 7022,
+    "popularity": 7045,
     "anilist_score": 63,
     "recently_finished": false,
     "genres": [
@@ -2642,8 +2637,8 @@
     "english_title": "From Far Away",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
     "trailer": {
       "id": "dLRKywRu3iM",
@@ -2660,7 +2655,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 6952,
+    "popularity": 6961,
     "anilist_score": 70,
     "recently_finished": false,
     "genres": [
@@ -2701,7 +2696,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 6048,
+    "popularity": 6089,
     "anilist_score": 58,
     "recently_finished": false,
     "genres": [
@@ -2741,7 +2736,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5491,
+    "popularity": 5528,
     "anilist_score": 54,
     "recently_finished": false,
     "genres": [
@@ -2763,8 +2758,8 @@
     "english_title": "Ace of the Diamond act II -Second Season-",
     "episode": 10,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 10,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 11,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213658-D3BPJaqawLxS.png",
     "trailer": {
       "id": "kLbI4teuPTc",
@@ -2781,7 +2776,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5353,
+    "popularity": 5375,
     "anilist_score": 83,
     "recently_finished": false,
     "genres": [
@@ -2811,8 +2806,8 @@
     "mal_id": 62615,
     "name": "Tetsuryou! meet with Tetsudou Musume",
     "english_title": "TETSURYO! Meet With Tetsudou Musume",
-    "episode": 10,
-    "release_date": "2026-12-10",
+    "episode": 11,
+    "release_date": "2026-12-17",
     "next_airing_date": "2026-12-17",
     "next_episode_number": 11,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199594-moYKzlfIH03U.jpg",
@@ -2836,7 +2831,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4767,
+    "popularity": 4775,
     "anilist_score": 60,
     "recently_finished": false,
     "genres": [
@@ -2855,8 +2850,8 @@
     "mal_id": 61227,
     "name": "Girls und Panzer: Motto Love Love Sakusen desu!",
     "english_title": null,
-    "episode": 10,
-    "release_date": "2026-12-10",
+    "episode": 11,
+    "release_date": "2026-12-17",
     "next_airing_date": "2026-12-17",
     "next_episode_number": 11,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg",
@@ -2869,7 +2864,7 @@
     "start_date": "2026-10-08",
     "end_date": "2026-12-24",
     "streaming_links": [],
-    "popularity": 4365,
+    "popularity": 4376,
     "anilist_score": 75,
     "recently_finished": false,
     "genres": [
@@ -2890,8 +2885,8 @@
     "english_title": "HOTEL INHUMANS Season 2",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-13",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-20",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
     "trailer": null,
     "site_url": "https://anilist.co/anime/199426",
@@ -2909,7 +2904,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4218,
+    "popularity": 4227,
     "anilist_score": 61,
     "recently_finished": false,
     "genres": [
@@ -2960,7 +2955,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3976,
+    "popularity": 3985,
     "anilist_score": 49,
     "recently_finished": false,
     "genres": [
@@ -3005,7 +3000,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3852,
+    "popularity": 3861,
     "anilist_score": 52,
     "recently_finished": false,
     "genres": [
@@ -3019,52 +3014,5 @@
     "season_year": 2026,
     "status": "RELEASING",
     "popularity_rank": 63
-  },
-  {
-    "id": 207084,
-    "mal_id": 63396,
-    "name": "Onee-chan Gokko",
-    "english_title": "Playing Sister",
-    "episode": 3,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 3,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207084-5ERIoIDjU76C.jpg",
-    "trailer": {
-      "id": "Asmti3OS0W0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/Asmti3OS0W0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/207084",
-    "start_date": "2026-01-31",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/watch?v=0q6uIpgQpGE",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/watch?v=RG_hkYEpGBM",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 2008,
-    "anilist_score": 70,
-    "recently_finished": false,
-    "genres": [
-      "Mystery",
-      "Psychological",
-      "Supernatural",
-      "Thriller"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 64
   }
 ]
