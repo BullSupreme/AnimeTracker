@@ -1296,14 +1296,18 @@ def main():
     # Fetch data from API
     api_data = fetch_current_anime()
     if not api_data:
-        print("Skipped updating anime data because AniList live data is unavailable.")
-        return
+        raise SystemExit(
+            "Anime update failed: AniList live data is unavailable. "
+            "Existing data was preserved; no fresh daily lineup was generated."
+        )
     
     # Process the data
     processed_data = process_anime_data(api_data)
     if not processed_data:
-        print("Processed dataset is empty. Preserving the existing anime data files.")
-        return
+        raise SystemExit(
+            "Anime update failed: the processed dataset is empty. "
+            "Existing data was preserved; no fresh daily lineup was generated."
+        )
 
     print(f"Processed {len(processed_data)} anime")
     
