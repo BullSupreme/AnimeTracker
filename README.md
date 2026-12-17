@@ -1,123 +1,91 @@
-# Anime Tracker
+<h1 align="center">
+  <img src="assets/brand/anime-tracker-favicon.png" width="48" alt=""><br>
+  AnimeTracker
+</h1>
 
-![Version](https://img.shields.io/badge/version-3.3-blue)
-![Release](https://img.shields.io/badge/release-stable-green)
-[![GitHub Pages](https://img.shields.io/badge/live-site-brightgreen)](https://bullsupreme.github.io/AnimeTracker/)
+<p align="center">
+  See what airs today, catch up on missed episodes, and plan next season.
+</p>
 
-A static anime tracking site generated from AniList data and deployed with GitHub Pages.
+<p align="center">
+  <a href="https://bullsupreme.github.io/AnimeTracker/"><img alt="Open AnimeTracker" src="https://img.shields.io/badge/Open_tracker-2563eb?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
+  <a href="https://github.com/BullSupreme/AnimeTracker/actions/workflows/update-anime-data.yml"><img alt="Daily release update status" src="https://img.shields.io/github/actions/workflow/status/BullSupreme/AnimeTracker/update-anime-data.yml?branch=main&amp;style=for-the-badge&amp;label=Releases&amp;logo=githubactions&amp;logoColor=white&amp;labelColor=202b41"></a>
+  <a href="https://github.com/BullSupreme/AnimeTracker/actions/workflows/update-all-anime-catalog.yml"><img alt="Monthly catalog update status" src="https://img.shields.io/github/actions/workflow/status/BullSupreme/AnimeTracker/update-all-anime-catalog.yml?branch=main&amp;style=for-the-badge&amp;label=Catalog&amp;logo=githubactions&amp;logoColor=white&amp;labelColor=202b41"></a>
+  <a href="https://anilist.co/"><img alt="Data from AniList" src="https://img.shields.io/badge/Data-AniList-0284c7?style=for-the-badge&amp;logo=anilist&amp;logoColor=white&amp;labelColor=202b41"></a>
+</p>
 
-[View Live Site](https://bullsupreme.github.io/AnimeTracker/)
+<p align="center">
+  <a href="https://bullsupreme.github.io/AnimeTracker/">Today's releases</a> &nbsp;·&nbsp;
+  <a href="https://bullsupreme.github.io/AnimeTracker/#calendar">Calendar</a> &nbsp;·&nbsp;
+  <a href="https://bullsupreme.github.io/AnimeTracker/all-anime.html">All Anime</a>
+</p>
 
-## Overview
+[![Today's releases with episode numbers, streaming links, and the Last 7 days sidebar](assets/screenshots/tracker-releases.jpg)](https://bullsupreme.github.io/AnimeTracker/)
 
-This repository is built around scheduled data fetches plus static HTML generation.
-The Python scripts pull anime data, process it into JSON, and generate the site pages used by GitHub Pages.
+## Follow the season
 
-## Features
+**Missed a day?** Open **Last 7 days** and select a date to see its full lineup without leaving the list. Turn on the heart filter to show just your favorites in the lineup.
 
-- Today and Tomorrow release lists for currently airing anime
-- Calendar view with `All Anime` and `Favorites Only` modes
-- Recently finished anime section
-- Upcoming seasonal anime preview section
-- Favorites saved in browser cookies
-- All-anime catalog page with client-side search, sorting, and season filters
-- AniList popularity badges and hover-driven card UI
-- Per-title custom link overrides stored locally in the browser
-- Static output with no server required for GitHub Pages hosting
+- **Today's and tomorrow's releases** include episode numbers, streaming links and trailers when available. Choose a grid, compact list, table or poster wall.
+- **Seasonal highlights** mark sequels and returning shows. Animated borders highlight the 15 most popular titles in each season. Gold marks your favorites.
+- **Between seasons**, check what finished in the last two weeks and preview the next season with its countdown.
+- **[All Anime](https://bullsupreme.github.io/AnimeTracker/all-anime.html)** lets you search and sort across seasons. Open a title for AniList and MyAnimeList ratings, score history from its original season, and community recommendations where available.
 
-## Generated Pages
+## Your release calendar
 
-- `index.html` - Main tracker page
-- `all-anime.html` - Full anime catalog page
+Browse the full schedule in **All Anime** or switch to **Favorites Only** to see just your picks. Select a day to open its lineup. The tracker keeps 30 days of release history, even as the upcoming schedule changes.
 
-## Project Structure
+[![December release calendar with All Anime selected and the Last 7 days sidebar open](assets/screenshots/tracker-calendar.jpg)](https://bullsupreme.github.io/AnimeTracker/#calendar)
 
-- `css/style.css` - Site styling
-- `js/script.js` - Main client-side behavior
-- `data/` - Generated JSON data files used by the site
-- `scripts/fetch_anime_data.py` - Fetches airing, recently finished, and upcoming seasonal data
-- `scripts/generate_html.py` - Builds `index.html`
-- `scripts/fetch_all_anime.py` - Maintains the full anime catalog
-- `scripts/generate_all_anime_html.py` - Builds `all-anime.html`
-- `.github/workflows/update-anime-data.yml` - Twice-daily data/site refresh
-- `.github/workflows/update-all-anime-catalog.yml` - Monthly catalog refresh
+### Back up your favorites
 
-## Automation
+Select the heart on any show to save it. The tracker and catalog share one list across seasons in the same browser profile. No account is required, and favorites have no scheduled expiration.
 
-GitHub Actions handles two scheduled jobs:
+**Save Favorites** downloads a JSON file with your entire list, including shows outside the current season. **Import** merges a backup with your existing picks and skips duplicates. Back up before clearing site data or switching browsers or devices.
 
-- `update-anime-data.yml` runs twice daily at `08:00` and `20:00` UTC
-- `update-all-anime-catalog.yml` runs monthly on the `1st` at `06:00` UTC
+## How updates work
 
-These workflows fetch fresh data, regenerate the static pages, and commit the updates back to the repository.
+GitHub Pages serves the generated HTML, CSS and JavaScript. Two GitHub Actions workflows refresh the data from AniList. Both can also be run manually from the **Actions** tab.
 
-## Local Usage
+| Workflow | Schedule (UTC) | What changes |
+| --- | --- | --- |
+| [Update Anime Data](.github/workflows/update-anime-data.yml) | Daily at 08:00 and 20:00 | Refreshes releases and calendar history, then rebuilds the tracker and catalog pages. |
+| [Update All Anime Catalog](.github/workflows/update-all-anime-catalog.yml) | First of each month at 06:00 | Updates the catalog incrementally and rebuilds All Anime. |
 
-Install dependencies:
+## Run locally
+
+The generated pages are included in the repository. From the project root, start a local server with Python:
 
 ```bash
-pip install -r requirements.txt
+python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Refresh the main site data and rebuild `index.html`:
+Open [the local tracker](http://127.0.0.1:8000/). Local favorites are separate from GitHub Pages favorites. Use a JSON backup to transfer them.
+
+<details>
+<summary>Refresh data and rebuild the pages</summary>
+
+The workflows use Python 3.11. Install the dependencies once:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Refresh the seasonal schedule and regenerate the pages:
 
 ```bash
 python scripts/fetch_anime_data.py
 python scripts/generate_html.py
-```
-
-Build or refresh the full catalog page:
-
-```bash
-python scripts/fetch_all_anime.py --full
 python scripts/generate_all_anime_html.py
 ```
 
-For regular local updates after the initial full catalog build, the incremental mode is enough:
+To refresh the catalog itself, run:
 
 ```bash
 python scripts/fetch_all_anime.py
 python scripts/generate_all_anime_html.py
 ```
 
-## Deployment Note
+Use `python scripts/fetch_all_anime.py --full` only when rebuilding the entire catalog. To change page markup, edit the [tracker generator](scripts/generate_html.py) or [catalog generator](scripts/generate_all_anime_html.py) so the next refresh keeps your changes.
 
-The clean version is intended for static hosting on GitHub Pages.
-If you run it outside that setup, you are responsible for scheduling the fetch/generation scripts yourself.
-
-## Version History
-
-### Version 3.3 (Current)
-
-- Removed Rankings page and external ranking data sources
-- Simplified the codebase by removing ranking workflows and scripts
-- Kept AniList popularity rank badges on anime cards
-- Streamlined server endpoints and removed ranking-related code
-
-### Version 3.2
-
-- Enhanced AniTrendz scraping with JS rendering via `requests-html`
-- Removed outdated hardcoded rankings in favor of current fetched data
-- Improved title matching using dynamic variations from `anime_data.json`
-- Fixed scheduled GitHub Actions push failures with `git pull --rebase`
-
-### Version 3.0 - 3.1
-
-- Enhanced UI with hover-only elements
-- Added calendar browsing
-- Added Favorites tab improvements
-- Added next-season anime preview support
-- Moved to GitHub Pages deployment with automated updates
-
-### Version 2.0
-
-- Refactored to a Python data pipeline with HTML, CSS, and JavaScript frontend
-- Added basic favorites with browser storage
-- Added a full current-season anime library using AniList API
-- Built a PyInstaller executable for friend distribution
-
-### Version 1.0
-
-- Started as a small CustomTkinter desktop app
-- Displayed weekly anime with streaming links
-- Used MyAnimeList API integration
+</details>
