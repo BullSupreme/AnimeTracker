@@ -1,208 +1,5 @@
 [
   {
-    "id": 207191,
-    "mal_id": 63409,
-    "name": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
-    "english_title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-    "episode": 7,
-    "release_date": "2026-11-16",
-    "next_airing_date": "2026-12-21",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg",
-    "trailer": {
-      "id": "hGRtocAh3iw",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/hGRtocAh3iw/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/207191",
-    "start_date": "2026-10-05",
-    "end_date": "2026-12-21",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 40679,
-    "anilist_score": 77,
-    "recently_finished": false,
-    "popularity_rank": 14,
-    "genres": [
-      "Fantasy",
-      "Romance"
-    ],
-    "is_adult": false,
-    "tags": [
-      {
-        "name": "Nudity",
-        "rank": 13
-      }
-    ],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING"
-  },
-  {
-    "id": 160803,
-    "mal_id": 54344,
-    "name": "Mahou Shoujo Ikusei Keikaku: restart",
-    "english_title": "MAGICAL GIRL RAISING PROJECT restart",
-    "episode": 7,
-    "release_date": "2026-11-16",
-    "next_airing_date": "2026-12-21",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160803-Rcr3IvhE7q9c.png",
-    "trailer": {
-      "id": "34ubb-j0kbI",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/34ubb-j0kbI/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/160803",
-    "start_date": "2026-10-06",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/@mahoiku2official",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      },
-      {
-        "site": "OceanVeil",
-        "url": "https://oceanveil.net/",
-        "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLTPDFXU5mBC8",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 8367,
-    "anilist_score": 62,
-    "recently_finished": false,
-    "popularity_rank": 52,
-    "genres": [
-      "Action",
-      "Fantasy",
-      "Mahou Shoujo",
-      "Thriller"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 21340,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Mahou Shoujo Ikusei Keikaku",
-          "english": "Magical Girl Raising Project"
-        },
-        "season": "FALL",
-        "seasonYear": 2016
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING"
-  },
-  {
-    "id": 204011,
-    "mal_id": 63098,
-    "name": "PSYЯEN",
-    "english_title": "PSYREN",
-    "episode": 4,
-    "release_date": "2026-11-16",
-    "next_airing_date": "2026-12-21",
-    "next_episode_number": 9,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
-    "trailer": {
-      "id": "fmUpSXFbSK0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/fmUpSXFbSK0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/204011",
-    "start_date": "2026-10-05",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 27170,
-    "anilist_score": 69,
-    "recently_finished": false,
-    "popularity_rank": 30,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Sci-Fi"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING"
-  },
-  {
-    "id": 209219,
-    "mal_id": 63712,
-    "name": "Tensei Goblin Dakedo Shitsumon Aru?",
-    "english_title": "So What's Wrong with Getting Reborn as a Goblin?",
-    "episode": 7,
-    "release_date": "2026-11-16",
-    "next_airing_date": "2026-12-21",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
-    "trailer": {
-      "id": "ynr8tFWrK4c",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/ynr8tFWrK4c/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/209219",
-    "start_date": "2026-10-05",
-    "end_date": "2026-12-21",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00384010/so-whats-wrong-with-getting-reborn-as-a-goblin",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 27541,
-    "anilist_score": 64,
-    "recently_finished": false,
-    "popularity_rank": 27,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Drama",
-      "Fantasy",
-      "Romance"
-    ],
-    "is_adult": false,
-    "tags": [
-      {
-        "name": "Nudity",
-        "rank": 26
-      }
-    ],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING"
-  },
-  {
     "id": 198727,
     "mal_id": 62484,
     "name": "Chitose-kun wa Ramune Bin no Naka Part 2",
@@ -227,7 +24,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19016,
+    "popularity": 19079,
     "anilist_score": 78,
     "recently_finished": false,
     "popularity_rank": 39,
@@ -283,7 +80,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8565,
+    "popularity": 8621,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 51,
@@ -328,7 +125,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3897,
+    "popularity": 3931,
     "anilist_score": 52,
     "recently_finished": false,
     "popularity_rank": 63,
@@ -383,7 +180,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8648,
+    "popularity": 8673,
     "anilist_score": 57,
     "recently_finished": false,
     "popularity_rank": 50,
@@ -424,8 +221,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 37667,
-    "anilist_score": 74,
+    "popularity": 37825,
+    "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 16,
     "genres": [
@@ -464,10 +261,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27394,
+    "popularity": 27481,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 28,
+    "popularity_rank": 29,
     "genres": [
       "Comedy",
       "Romance"
@@ -552,7 +349,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 62969,
+    "popularity": 63353,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 8,
@@ -594,8 +391,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3998,
-    "anilist_score": 49,
+    "popularity": 4032,
+    "anilist_score": 50,
     "recently_finished": false,
     "popularity_rank": 62,
     "genres": [
@@ -634,7 +431,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 39696,
+    "popularity": 39893,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 15,
@@ -733,7 +530,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 17901,
+    "popularity": 17976,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 40,
@@ -790,10 +587,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 27314,
+    "popularity": 27581,
     "anilist_score": 71,
     "recently_finished": false,
-    "popularity_rank": 29,
+    "popularity_rank": 28,
     "genres": [
       "Action",
       "Comedy",
@@ -831,7 +628,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28689,
+    "popularity": 28785,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 26,
@@ -974,8 +771,8 @@
     "english_title": null,
     "episode": 7,
     "release_date": "2026-11-19",
-    "next_airing_date": "2026-12-17",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-24",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg",
     "trailer": {
       "id": "AVIDW2dT2AM",
@@ -986,7 +783,7 @@
     "start_date": "2026-10-08",
     "end_date": "2026-12-24",
     "streaming_links": [],
-    "popularity": 4394,
+    "popularity": 4396,
     "anilist_score": 75,
     "recently_finished": false,
     "popularity_rank": 60,
@@ -1025,7 +822,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 26768,
+    "popularity": 26814,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 31,
@@ -1077,7 +874,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 46678,
+    "popularity": 46802,
     "anilist_score": 84,
     "recently_finished": false,
     "popularity_rank": 12,
@@ -1135,7 +932,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4792,
+    "popularity": 4827,
     "anilist_score": 60,
     "recently_finished": false,
     "popularity_rank": 59,
@@ -1219,7 +1016,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 6162,
+    "popularity": 6179,
     "anilist_score": 59,
     "recently_finished": false,
     "popularity_rank": 56,
@@ -1259,7 +1056,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 15312,
+    "popularity": 15359,
     "anilist_score": 52,
     "recently_finished": false,
     "popularity_rank": 43,
@@ -1300,7 +1097,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 69027,
+    "popularity": 69341,
     "anilist_score": 77,
     "recently_finished": false,
     "popularity_rank": 6,
@@ -1399,7 +1196,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 124238,
+    "popularity": 124513,
     "anilist_score": 85,
     "recently_finished": false,
     "popularity_rank": 1,
@@ -1450,7 +1247,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19849,
+    "popularity": 19895,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 38,
@@ -1495,7 +1292,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
       }
     ],
-    "popularity": 43750,
+    "popularity": 43826,
     "anilist_score": 78,
     "recently_finished": false,
     "popularity_rank": 13,
@@ -1563,7 +1360,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 25185,
+    "popularity": 25243,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 32,
@@ -1615,7 +1412,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 14920,
+    "popularity": 14941,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 44,
@@ -1656,7 +1453,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13610,
+    "popularity": 13635,
     "anilist_score": 58,
     "recently_finished": false,
     "popularity_rank": 45,
@@ -1699,7 +1496,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 120832,
+    "popularity": 121072,
     "anilist_score": 88,
     "recently_finished": false,
     "popularity_rank": 2,
@@ -1806,7 +1603,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 32421,
+    "popularity": 32520,
     "anilist_score": 62,
     "recently_finished": false,
     "popularity_rank": 21,
@@ -1843,7 +1640,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 8236,
+    "popularity": 8262,
     "anilist_score": 51,
     "recently_finished": false,
     "popularity_rank": 53,
@@ -1884,7 +1681,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 31686,
+    "popularity": 31759,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 22,
@@ -1927,7 +1724,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 8687,
+    "popularity": 8707,
     "anilist_score": 71,
     "recently_finished": false,
     "popularity_rank": 49,
@@ -1979,7 +1776,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 82402,
+    "popularity": 82429,
     "anilist_score": 82,
     "recently_finished": false,
     "popularity_rank": 5,
@@ -2021,7 +1818,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 20351,
+    "popularity": 20391,
     "anilist_score": 79,
     "recently_finished": false,
     "popularity_rank": 37,
@@ -2078,7 +1875,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 24491,
+    "popularity": 24586,
     "anilist_score": 74,
     "recently_finished": false,
     "popularity_rank": 33,
@@ -2119,7 +1916,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 65452,
+    "popularity": 65728,
     "anilist_score": 75,
     "recently_finished": false,
     "popularity_rank": 7,
@@ -2165,7 +1962,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 21036,
+    "popularity": 21103,
     "anilist_score": 67,
     "recently_finished": false,
     "popularity_rank": 36,
@@ -2211,7 +2008,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 23070,
+    "popularity": 23121,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 34,
@@ -2252,7 +2049,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5550,
+    "popularity": 5563,
     "anilist_score": 54,
     "recently_finished": false,
     "popularity_rank": 57,
@@ -2349,7 +2146,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 58286,
+    "popularity": 58401,
     "anilist_score": 83,
     "recently_finished": false,
     "popularity_rank": 10,
@@ -2406,7 +2203,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 31128,
+    "popularity": 31193,
     "anilist_score": 82,
     "recently_finished": false,
     "popularity_rank": 23,
@@ -2456,7 +2253,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 35952,
+    "popularity": 36055,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 18,
@@ -2507,7 +2304,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5453,
+    "popularity": 5474,
     "anilist_score": 83,
     "recently_finished": false,
     "popularity_rank": 58,
@@ -2562,7 +2359,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 35164,
+    "popularity": 35225,
     "anilist_score": 80,
     "recently_finished": false,
     "popularity_rank": 19,
@@ -2635,7 +2432,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4269,
+    "popularity": 4278,
     "anilist_score": 61,
     "recently_finished": false,
     "popularity_rank": 61,
@@ -2686,7 +2483,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 7039,
+    "popularity": 7059,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 55,
@@ -2727,7 +2524,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 16283,
+    "popularity": 16304,
     "anilist_score": 48,
     "recently_finished": false,
     "popularity_rank": 42,
@@ -2773,7 +2570,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 36377,
+    "popularity": 36484,
     "anilist_score": 68,
     "recently_finished": false,
     "popularity_rank": 17,
@@ -2822,7 +2619,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 7134,
+    "popularity": 7152,
     "anilist_score": 63,
     "recently_finished": false,
     "popularity_rank": 54,
@@ -2862,7 +2659,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 30409,
+    "popularity": 30625,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 24,
@@ -2902,7 +2699,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 10917,
+    "popularity": 10952,
     "anilist_score": 61,
     "recently_finished": false,
     "popularity_rank": 48,
@@ -3040,7 +2837,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 16860,
+    "popularity": 16894,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 41,
@@ -3086,8 +2883,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 12147,
-    "anilist_score": 73,
+    "popularity": 12172,
+    "anilist_score": 74,
     "recently_finished": false,
     "popularity_rank": 47,
     "genres": [
@@ -3138,7 +2935,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 40679,
+    "popularity": 40931,
     "anilist_score": 77,
     "recently_finished": false,
     "popularity_rank": 14,
@@ -3193,7 +2990,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8367,
+    "popularity": 8385,
     "anilist_score": 62,
     "recently_finished": false,
     "popularity_rank": 52,
@@ -3246,7 +3043,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27170,
+    "popularity": 27255,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 30,
@@ -3292,7 +3089,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 27541,
+    "popularity": 27688,
     "anilist_score": 64,
     "recently_finished": false,
     "popularity_rank": 27,
@@ -3341,7 +3138,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19016,
+    "popularity": 19079,
     "anilist_score": 78,
     "recently_finished": false,
     "popularity_rank": 39,
@@ -3397,7 +3194,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8565,
+    "popularity": 8621,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 51,
@@ -3442,7 +3239,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3897,
+    "popularity": 3931,
     "anilist_score": 52,
     "recently_finished": false,
     "popularity_rank": 63,
@@ -3497,7 +3294,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8648,
+    "popularity": 8673,
     "anilist_score": 57,
     "recently_finished": false,
     "popularity_rank": 50,
@@ -3538,8 +3335,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 37667,
-    "anilist_score": 74,
+    "popularity": 37825,
+    "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 16,
     "genres": [
@@ -3578,10 +3375,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27394,
+    "popularity": 27481,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 28,
+    "popularity_rank": 29,
     "genres": [
       "Comedy",
       "Romance"
@@ -3666,7 +3463,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 62969,
+    "popularity": 63353,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 8,
@@ -3708,8 +3505,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3998,
-    "anilist_score": 49,
+    "popularity": 4032,
+    "anilist_score": 50,
     "recently_finished": false,
     "popularity_rank": 62,
     "genres": [
@@ -3748,7 +3545,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 39696,
+    "popularity": 39893,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 15,
@@ -3847,7 +3644,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 17901,
+    "popularity": 17976,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 40,
@@ -3904,10 +3701,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 27314,
+    "popularity": 27581,
     "anilist_score": 71,
     "recently_finished": false,
-    "popularity_rank": 29,
+    "popularity_rank": 28,
     "genres": [
       "Action",
       "Comedy",
@@ -3945,7 +3742,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28689,
+    "popularity": 28785,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 26,
@@ -4088,8 +3885,8 @@
     "english_title": null,
     "episode": 8,
     "release_date": "2026-11-26",
-    "next_airing_date": "2026-12-17",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-24",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg",
     "trailer": {
       "id": "AVIDW2dT2AM",
@@ -4100,7 +3897,7 @@
     "start_date": "2026-10-08",
     "end_date": "2026-12-24",
     "streaming_links": [],
-    "popularity": 4394,
+    "popularity": 4396,
     "anilist_score": 75,
     "recently_finished": false,
     "popularity_rank": 60,
@@ -4139,7 +3936,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 26768,
+    "popularity": 26814,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 31,
@@ -4191,7 +3988,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 46678,
+    "popularity": 46802,
     "anilist_score": 84,
     "recently_finished": false,
     "popularity_rank": 12,
@@ -4249,7 +4046,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4792,
+    "popularity": 4827,
     "anilist_score": 60,
     "recently_finished": false,
     "popularity_rank": 59,
@@ -4333,7 +4130,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 6162,
+    "popularity": 6179,
     "anilist_score": 59,
     "recently_finished": false,
     "popularity_rank": 56,
@@ -4373,7 +4170,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 15312,
+    "popularity": 15359,
     "anilist_score": 52,
     "recently_finished": false,
     "popularity_rank": 43,
@@ -4414,7 +4211,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 69027,
+    "popularity": 69341,
     "anilist_score": 77,
     "recently_finished": false,
     "popularity_rank": 6,
@@ -4513,7 +4310,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 124238,
+    "popularity": 124513,
     "anilist_score": 85,
     "recently_finished": false,
     "popularity_rank": 1,
@@ -4564,7 +4361,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19849,
+    "popularity": 19895,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 38,
@@ -4609,7 +4406,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
       }
     ],
-    "popularity": 43750,
+    "popularity": 43826,
     "anilist_score": 78,
     "recently_finished": false,
     "popularity_rank": 13,
@@ -4677,7 +4474,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 25185,
+    "popularity": 25243,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 32,
@@ -4729,7 +4526,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 14920,
+    "popularity": 14941,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 44,
@@ -4770,7 +4567,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13610,
+    "popularity": 13635,
     "anilist_score": 58,
     "recently_finished": false,
     "popularity_rank": 45,
@@ -4813,7 +4610,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 120832,
+    "popularity": 121072,
     "anilist_score": 88,
     "recently_finished": false,
     "popularity_rank": 2,
@@ -4920,7 +4717,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 32421,
+    "popularity": 32520,
     "anilist_score": 62,
     "recently_finished": false,
     "popularity_rank": 21,
@@ -4957,7 +4754,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 8236,
+    "popularity": 8262,
     "anilist_score": 51,
     "recently_finished": false,
     "popularity_rank": 53,
@@ -4998,7 +4795,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 31686,
+    "popularity": 31759,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 22,
@@ -5041,7 +4838,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 8687,
+    "popularity": 8707,
     "anilist_score": 71,
     "recently_finished": false,
     "popularity_rank": 49,
@@ -5093,7 +4890,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 82402,
+    "popularity": 82429,
     "anilist_score": 82,
     "recently_finished": false,
     "popularity_rank": 5,
@@ -5135,7 +4932,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 20351,
+    "popularity": 20391,
     "anilist_score": 79,
     "recently_finished": false,
     "popularity_rank": 37,
@@ -5192,7 +4989,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 24491,
+    "popularity": 24586,
     "anilist_score": 74,
     "recently_finished": false,
     "popularity_rank": 33,
@@ -5233,7 +5030,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 65452,
+    "popularity": 65728,
     "anilist_score": 75,
     "recently_finished": false,
     "popularity_rank": 7,
@@ -5279,7 +5076,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 21036,
+    "popularity": 21103,
     "anilist_score": 67,
     "recently_finished": false,
     "popularity_rank": 36,
@@ -5325,7 +5122,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 23070,
+    "popularity": 23121,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 34,
@@ -5366,7 +5163,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5550,
+    "popularity": 5563,
     "anilist_score": 54,
     "recently_finished": false,
     "popularity_rank": 57,
@@ -5463,7 +5260,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 58286,
+    "popularity": 58401,
     "anilist_score": 83,
     "recently_finished": false,
     "popularity_rank": 10,
@@ -5520,7 +5317,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 31128,
+    "popularity": 31193,
     "anilist_score": 82,
     "recently_finished": false,
     "popularity_rank": 23,
@@ -5570,7 +5367,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 35952,
+    "popularity": 36055,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 18,
@@ -5621,7 +5418,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5453,
+    "popularity": 5474,
     "anilist_score": 83,
     "recently_finished": false,
     "popularity_rank": 58,
@@ -5676,7 +5473,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 35164,
+    "popularity": 35225,
     "anilist_score": 80,
     "recently_finished": false,
     "popularity_rank": 19,
@@ -5749,7 +5546,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4269,
+    "popularity": 4278,
     "anilist_score": 61,
     "recently_finished": false,
     "popularity_rank": 61,
@@ -5800,7 +5597,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 7039,
+    "popularity": 7059,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 55,
@@ -5841,7 +5638,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 16283,
+    "popularity": 16304,
     "anilist_score": 48,
     "recently_finished": false,
     "popularity_rank": 42,
@@ -5887,7 +5684,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 36377,
+    "popularity": 36484,
     "anilist_score": 68,
     "recently_finished": false,
     "popularity_rank": 17,
@@ -5936,7 +5733,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 7134,
+    "popularity": 7152,
     "anilist_score": 63,
     "recently_finished": false,
     "popularity_rank": 54,
@@ -5976,7 +5773,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 30409,
+    "popularity": 30625,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 24,
@@ -6016,7 +5813,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 10917,
+    "popularity": 10952,
     "anilist_score": 61,
     "recently_finished": false,
     "popularity_rank": 48,
@@ -6154,7 +5951,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 16860,
+    "popularity": 16894,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 41,
@@ -6200,8 +5997,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 12147,
-    "anilist_score": 73,
+    "popularity": 12172,
+    "anilist_score": 74,
     "recently_finished": false,
     "popularity_rank": 47,
     "genres": [
@@ -6252,7 +6049,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 40679,
+    "popularity": 40931,
     "anilist_score": 77,
     "recently_finished": false,
     "popularity_rank": 14,
@@ -6307,7 +6104,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8367,
+    "popularity": 8385,
     "anilist_score": 62,
     "recently_finished": false,
     "popularity_rank": 52,
@@ -6360,7 +6157,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27170,
+    "popularity": 27255,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 30,
@@ -6406,7 +6203,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 27541,
+    "popularity": 27688,
     "anilist_score": 64,
     "recently_finished": false,
     "popularity_rank": 27,
@@ -6455,7 +6252,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19016,
+    "popularity": 19079,
     "anilist_score": 78,
     "recently_finished": false,
     "popularity_rank": 39,
@@ -6511,7 +6308,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8565,
+    "popularity": 8621,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 51,
@@ -6556,7 +6353,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3897,
+    "popularity": 3931,
     "anilist_score": 52,
     "recently_finished": false,
     "popularity_rank": 63,
@@ -6611,7 +6408,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8648,
+    "popularity": 8673,
     "anilist_score": 57,
     "recently_finished": false,
     "popularity_rank": 50,
@@ -6652,8 +6449,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 37667,
-    "anilist_score": 74,
+    "popularity": 37825,
+    "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 16,
     "genres": [
@@ -6692,10 +6489,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27394,
+    "popularity": 27481,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 28,
+    "popularity_rank": 29,
     "genres": [
       "Comedy",
       "Romance"
@@ -6780,7 +6577,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 62969,
+    "popularity": 63353,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 8,
@@ -6822,8 +6619,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3998,
-    "anilist_score": 49,
+    "popularity": 4032,
+    "anilist_score": 50,
     "recently_finished": false,
     "popularity_rank": 62,
     "genres": [
@@ -6862,7 +6659,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 39696,
+    "popularity": 39893,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 15,
@@ -6961,7 +6758,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 17901,
+    "popularity": 17976,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 40,
@@ -7018,10 +6815,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 27314,
+    "popularity": 27581,
     "anilist_score": 71,
     "recently_finished": false,
-    "popularity_rank": 29,
+    "popularity_rank": 28,
     "genres": [
       "Action",
       "Comedy",
@@ -7059,7 +6856,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28689,
+    "popularity": 28785,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 26,
@@ -7202,8 +6999,8 @@
     "english_title": null,
     "episode": 9,
     "release_date": "2026-12-03",
-    "next_airing_date": "2026-12-17",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-24",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg",
     "trailer": {
       "id": "AVIDW2dT2AM",
@@ -7214,7 +7011,7 @@
     "start_date": "2026-10-08",
     "end_date": "2026-12-24",
     "streaming_links": [],
-    "popularity": 4394,
+    "popularity": 4396,
     "anilist_score": 75,
     "recently_finished": false,
     "popularity_rank": 60,
@@ -7253,7 +7050,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 26768,
+    "popularity": 26814,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 31,
@@ -7305,7 +7102,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 46678,
+    "popularity": 46802,
     "anilist_score": 84,
     "recently_finished": false,
     "popularity_rank": 12,
@@ -7363,7 +7160,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4792,
+    "popularity": 4827,
     "anilist_score": 60,
     "recently_finished": false,
     "popularity_rank": 59,
@@ -7447,7 +7244,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 6162,
+    "popularity": 6179,
     "anilist_score": 59,
     "recently_finished": false,
     "popularity_rank": 56,
@@ -7487,7 +7284,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 15312,
+    "popularity": 15359,
     "anilist_score": 52,
     "recently_finished": false,
     "popularity_rank": 43,
@@ -7528,7 +7325,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 69027,
+    "popularity": 69341,
     "anilist_score": 77,
     "recently_finished": false,
     "popularity_rank": 6,
@@ -7573,7 +7370,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 124238,
+    "popularity": 124513,
     "anilist_score": 85,
     "recently_finished": false,
     "popularity_rank": 1,
@@ -7624,7 +7421,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19849,
+    "popularity": 19895,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 38,
@@ -7669,7 +7466,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
       }
     ],
-    "popularity": 43750,
+    "popularity": 43826,
     "anilist_score": 78,
     "recently_finished": false,
     "popularity_rank": 13,
@@ -7737,7 +7534,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 25185,
+    "popularity": 25243,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 32,
@@ -7789,7 +7586,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 14920,
+    "popularity": 14941,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 44,
@@ -7830,7 +7627,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13610,
+    "popularity": 13635,
     "anilist_score": 58,
     "recently_finished": false,
     "popularity_rank": 45,
@@ -7873,7 +7670,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 120832,
+    "popularity": 121072,
     "anilist_score": 88,
     "recently_finished": false,
     "popularity_rank": 2,
@@ -7929,7 +7726,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 32421,
+    "popularity": 32520,
     "anilist_score": 62,
     "recently_finished": false,
     "popularity_rank": 21,
@@ -7966,7 +7763,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 8236,
+    "popularity": 8262,
     "anilist_score": 51,
     "recently_finished": false,
     "popularity_rank": 53,
@@ -8007,7 +7804,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 31686,
+    "popularity": 31759,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 22,
@@ -8050,7 +7847,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 8687,
+    "popularity": 8707,
     "anilist_score": 71,
     "recently_finished": false,
     "popularity_rank": 49,
@@ -8102,7 +7899,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 82402,
+    "popularity": 82429,
     "anilist_score": 82,
     "recently_finished": false,
     "popularity_rank": 5,
@@ -8144,7 +7941,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 20351,
+    "popularity": 20391,
     "anilist_score": 79,
     "recently_finished": false,
     "popularity_rank": 37,
@@ -8201,7 +7998,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 24491,
+    "popularity": 24586,
     "anilist_score": 74,
     "recently_finished": false,
     "popularity_rank": 33,
@@ -8242,7 +8039,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 65452,
+    "popularity": 65728,
     "anilist_score": 75,
     "recently_finished": false,
     "popularity_rank": 7,
@@ -8288,7 +8085,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 21036,
+    "popularity": 21103,
     "anilist_score": 67,
     "recently_finished": false,
     "popularity_rank": 36,
@@ -8334,7 +8131,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 23070,
+    "popularity": 23121,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 34,
@@ -8375,7 +8172,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5550,
+    "popularity": 5563,
     "anilist_score": 54,
     "recently_finished": false,
     "popularity_rank": 57,
@@ -8472,7 +8269,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 58286,
+    "popularity": 58401,
     "anilist_score": 83,
     "recently_finished": false,
     "popularity_rank": 10,
@@ -8529,7 +8326,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 31128,
+    "popularity": 31193,
     "anilist_score": 82,
     "recently_finished": false,
     "popularity_rank": 23,
@@ -8579,7 +8376,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 35952,
+    "popularity": 36055,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 18,
@@ -8630,7 +8427,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5453,
+    "popularity": 5474,
     "anilist_score": 83,
     "recently_finished": false,
     "popularity_rank": 58,
@@ -8685,7 +8482,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 35164,
+    "popularity": 35225,
     "anilist_score": 80,
     "recently_finished": false,
     "popularity_rank": 19,
@@ -8758,7 +8555,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4269,
+    "popularity": 4278,
     "anilist_score": 61,
     "recently_finished": false,
     "popularity_rank": 61,
@@ -8809,7 +8606,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 7039,
+    "popularity": 7059,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 55,
@@ -8850,7 +8647,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 16283,
+    "popularity": 16304,
     "anilist_score": 48,
     "recently_finished": false,
     "popularity_rank": 42,
@@ -8896,7 +8693,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 36377,
+    "popularity": 36484,
     "anilist_score": 68,
     "recently_finished": false,
     "popularity_rank": 17,
@@ -8945,7 +8742,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 7134,
+    "popularity": 7152,
     "anilist_score": 63,
     "recently_finished": false,
     "popularity_rank": 54,
@@ -8985,7 +8782,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 30409,
+    "popularity": 30625,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 24,
@@ -9025,7 +8822,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 10917,
+    "popularity": 10952,
     "anilist_score": 61,
     "recently_finished": false,
     "popularity_rank": 48,
@@ -9163,7 +8960,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 16860,
+    "popularity": 16894,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 41,
@@ -9209,8 +9006,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 12147,
-    "anilist_score": 73,
+    "popularity": 12172,
+    "anilist_score": 74,
     "recently_finished": false,
     "popularity_rank": 47,
     "genres": [
@@ -9261,7 +9058,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 40679,
+    "popularity": 40931,
     "anilist_score": 77,
     "recently_finished": false,
     "popularity_rank": 14,
@@ -9316,7 +9113,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8367,
+    "popularity": 8385,
     "anilist_score": 62,
     "recently_finished": false,
     "popularity_rank": 52,
@@ -9369,7 +9166,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27170,
+    "popularity": 27255,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 30,
@@ -9415,7 +9212,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 27541,
+    "popularity": 27688,
     "anilist_score": 64,
     "recently_finished": false,
     "popularity_rank": 27,
@@ -9464,7 +9261,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19016,
+    "popularity": 19079,
     "anilist_score": 78,
     "recently_finished": false,
     "popularity_rank": 39,
@@ -9520,7 +9317,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8565,
+    "popularity": 8621,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 51,
@@ -9565,7 +9362,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3897,
+    "popularity": 3931,
     "anilist_score": 52,
     "recently_finished": false,
     "popularity_rank": 63,
@@ -9620,7 +9417,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8648,
+    "popularity": 8673,
     "anilist_score": 57,
     "recently_finished": false,
     "popularity_rank": 50,
@@ -9661,8 +9458,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 37667,
-    "anilist_score": 74,
+    "popularity": 37825,
+    "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 16,
     "genres": [
@@ -9701,10 +9498,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27394,
+    "popularity": 27481,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 28,
+    "popularity_rank": 29,
     "genres": [
       "Comedy",
       "Romance"
@@ -9789,7 +9586,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 62969,
+    "popularity": 63353,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 8,
@@ -9831,8 +9628,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3998,
-    "anilist_score": 49,
+    "popularity": 4032,
+    "anilist_score": 50,
     "recently_finished": false,
     "popularity_rank": 62,
     "genres": [
@@ -9871,7 +9668,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 39696,
+    "popularity": 39893,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 15,
@@ -9923,7 +9720,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 17901,
+    "popularity": 17976,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 40,
@@ -9980,10 +9777,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 27314,
+    "popularity": 27581,
     "anilist_score": 71,
     "recently_finished": false,
-    "popularity_rank": 29,
+    "popularity_rank": 28,
     "genres": [
       "Action",
       "Comedy",
@@ -10021,7 +9818,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28689,
+    "popularity": 28785,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 26,
@@ -10164,8 +9961,8 @@
     "english_title": null,
     "episode": 10,
     "release_date": "2026-12-10",
-    "next_airing_date": "2026-12-17",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-24",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg",
     "trailer": {
       "id": "AVIDW2dT2AM",
@@ -10176,7 +9973,7 @@
     "start_date": "2026-10-08",
     "end_date": "2026-12-24",
     "streaming_links": [],
-    "popularity": 4394,
+    "popularity": 4396,
     "anilist_score": 75,
     "recently_finished": false,
     "popularity_rank": 60,
@@ -10215,7 +10012,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 26768,
+    "popularity": 26814,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 31,
@@ -10267,7 +10064,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 46678,
+    "popularity": 46802,
     "anilist_score": 84,
     "recently_finished": false,
     "popularity_rank": 12,
@@ -10325,7 +10122,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4792,
+    "popularity": 4827,
     "anilist_score": 60,
     "recently_finished": false,
     "popularity_rank": 59,
@@ -10409,7 +10206,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 6162,
+    "popularity": 6179,
     "anilist_score": 59,
     "recently_finished": false,
     "popularity_rank": 56,
@@ -10449,7 +10246,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 15312,
+    "popularity": 15359,
     "anilist_score": 52,
     "recently_finished": false,
     "popularity_rank": 43,
@@ -10490,7 +10287,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 69027,
+    "popularity": 69341,
     "anilist_score": 77,
     "recently_finished": false,
     "popularity_rank": 6,
@@ -10535,7 +10332,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 124238,
+    "popularity": 124513,
     "anilist_score": 85,
     "recently_finished": false,
     "popularity_rank": 1,
@@ -10586,7 +10383,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19849,
+    "popularity": 19895,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 38,
@@ -10631,7 +10428,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
       }
     ],
-    "popularity": 43750,
+    "popularity": 43826,
     "anilist_score": 78,
     "recently_finished": false,
     "popularity_rank": 13,
@@ -10699,7 +10496,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 25185,
+    "popularity": 25243,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 32,
@@ -10751,7 +10548,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 14920,
+    "popularity": 14941,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 44,
@@ -10792,7 +10589,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13610,
+    "popularity": 13635,
     "anilist_score": 58,
     "recently_finished": false,
     "popularity_rank": 45,
@@ -10835,7 +10632,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 120832,
+    "popularity": 121072,
     "anilist_score": 88,
     "recently_finished": false,
     "popularity_rank": 2,
@@ -10891,7 +10688,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 32421,
+    "popularity": 32520,
     "anilist_score": 62,
     "recently_finished": false,
     "popularity_rank": 21,
@@ -10928,7 +10725,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 8236,
+    "popularity": 8262,
     "anilist_score": 51,
     "recently_finished": false,
     "popularity_rank": 53,
@@ -10969,7 +10766,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 31686,
+    "popularity": 31759,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 22,
@@ -11012,7 +10809,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 8687,
+    "popularity": 8707,
     "anilist_score": 71,
     "recently_finished": false,
     "popularity_rank": 49,
@@ -11064,7 +10861,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 82402,
+    "popularity": 82429,
     "anilist_score": 82,
     "recently_finished": false,
     "popularity_rank": 5,
@@ -11106,7 +10903,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 20351,
+    "popularity": 20391,
     "anilist_score": 79,
     "recently_finished": false,
     "popularity_rank": 37,
@@ -11163,7 +10960,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 24491,
+    "popularity": 24586,
     "anilist_score": 74,
     "recently_finished": false,
     "popularity_rank": 33,
@@ -11204,7 +11001,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 65452,
+    "popularity": 65728,
     "anilist_score": 75,
     "recently_finished": false,
     "popularity_rank": 7,
@@ -11250,7 +11047,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 21036,
+    "popularity": 21103,
     "anilist_score": 67,
     "recently_finished": false,
     "popularity_rank": 36,
@@ -11296,7 +11093,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 23070,
+    "popularity": 23121,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 34,
@@ -11337,7 +11134,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5550,
+    "popularity": 5563,
     "anilist_score": 54,
     "recently_finished": false,
     "popularity_rank": 57,
@@ -11377,7 +11174,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 58286,
+    "popularity": 58401,
     "anilist_score": 83,
     "recently_finished": false,
     "popularity_rank": 10,
@@ -11434,7 +11231,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 31128,
+    "popularity": 31193,
     "anilist_score": 82,
     "recently_finished": false,
     "popularity_rank": 23,
@@ -11484,7 +11281,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 35952,
+    "popularity": 36055,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 18,
@@ -11535,7 +11332,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5453,
+    "popularity": 5474,
     "anilist_score": 83,
     "recently_finished": false,
     "popularity_rank": 58,
@@ -11590,7 +11387,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 35164,
+    "popularity": 35225,
     "anilist_score": 80,
     "recently_finished": false,
     "popularity_rank": 19,
@@ -11663,7 +11460,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4269,
+    "popularity": 4278,
     "anilist_score": 61,
     "recently_finished": false,
     "popularity_rank": 61,
@@ -11714,7 +11511,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 7039,
+    "popularity": 7059,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 55,
@@ -11755,7 +11552,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 16283,
+    "popularity": 16304,
     "anilist_score": 48,
     "recently_finished": false,
     "popularity_rank": 42,
@@ -11801,7 +11598,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 36377,
+    "popularity": 36484,
     "anilist_score": 68,
     "recently_finished": false,
     "popularity_rank": 17,
@@ -11850,7 +11647,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 7134,
+    "popularity": 7152,
     "anilist_score": 63,
     "recently_finished": false,
     "popularity_rank": 54,
@@ -11890,7 +11687,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 30409,
+    "popularity": 30625,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 24,
@@ -11930,7 +11727,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 10917,
+    "popularity": 10952,
     "anilist_score": 61,
     "recently_finished": false,
     "popularity_rank": 48,
@@ -11970,7 +11767,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 16860,
+    "popularity": 16894,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 41,
@@ -12016,8 +11813,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 12147,
-    "anilist_score": 73,
+    "popularity": 12172,
+    "anilist_score": 74,
     "recently_finished": false,
     "popularity_rank": 47,
     "genres": [
@@ -12068,7 +11865,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 40679,
+    "popularity": 40931,
     "anilist_score": 77,
     "recently_finished": false,
     "popularity_rank": 14,
@@ -12123,7 +11920,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8367,
+    "popularity": 8385,
     "anilist_score": 62,
     "recently_finished": false,
     "popularity_rank": 52,
@@ -12176,7 +11973,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27170,
+    "popularity": 27255,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 30,
@@ -12222,7 +12019,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 27541,
+    "popularity": 27688,
     "anilist_score": 64,
     "recently_finished": false,
     "popularity_rank": 27,
@@ -12271,7 +12068,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19016,
+    "popularity": 19079,
     "anilist_score": 78,
     "recently_finished": false,
     "popularity_rank": 39,
@@ -12327,7 +12124,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8565,
+    "popularity": 8621,
     "anilist_score": 65,
     "recently_finished": false,
     "popularity_rank": 51,
@@ -12372,7 +12169,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3897,
+    "popularity": 3931,
     "anilist_score": 52,
     "recently_finished": false,
     "popularity_rank": 63,
@@ -12427,7 +12224,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8648,
+    "popularity": 8673,
     "anilist_score": 57,
     "recently_finished": false,
     "popularity_rank": 50,
@@ -12468,8 +12265,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 37667,
-    "anilist_score": 74,
+    "popularity": 37825,
+    "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 16,
     "genres": [
@@ -12508,10 +12305,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27394,
+    "popularity": 27481,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 28,
+    "popularity_rank": 29,
     "genres": [
       "Comedy",
       "Romance"
@@ -12553,7 +12350,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 62969,
+    "popularity": 63353,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 8,
@@ -12595,8 +12392,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3998,
-    "anilist_score": 49,
+    "popularity": 4032,
+    "anilist_score": 50,
     "recently_finished": false,
     "popularity_rank": 62,
     "genres": [
@@ -12635,7 +12432,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 39696,
+    "popularity": 39893,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 15,
@@ -12687,7 +12484,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 17901,
+    "popularity": 17976,
     "anilist_score": 70,
     "recently_finished": false,
     "popularity_rank": 40,
@@ -12744,10 +12541,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 27314,
+    "popularity": 27581,
     "anilist_score": 71,
     "recently_finished": false,
-    "popularity_rank": 29,
+    "popularity_rank": 28,
     "genres": [
       "Action",
       "Comedy",
@@ -12785,7 +12582,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28689,
+    "popularity": 28785,
     "anilist_score": 69,
     "recently_finished": false,
     "popularity_rank": 26,
@@ -12810,6 +12607,188 @@
         "seasonYear": 2021
       }
     ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING"
+  },
+  {
+    "id": 188034,
+    "mal_id": 61227,
+    "name": "Girls und Panzer: Motto Love Love Sakusen desu!",
+    "english_title": null,
+    "episode": 11,
+    "release_date": "2026-12-17",
+    "next_airing_date": "2026-12-24",
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg",
+    "trailer": {
+      "id": "AVIDW2dT2AM",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/AVIDW2dT2AM/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/188034",
+    "start_date": "2026-10-08",
+    "end_date": "2026-12-24",
+    "streaming_links": [],
+    "popularity": 4396,
+    "anilist_score": 75,
+    "recently_finished": false,
+    "popularity_rank": 60,
+    "genres": [
+      "Comedy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING"
+  },
+  {
+    "id": 212503,
+    "mal_id": 64254,
+    "name": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+    "english_title": "The Iceblade Sorcerer Shall Rule the World II",
+    "episode": 11,
+    "release_date": "2026-12-17",
+    "next_airing_date": "2026-12-17",
+    "next_episode_number": 11,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
+    "trailer": {
+      "id": "oxkxyAcKv2g",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/oxkxyAcKv2g/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/212503",
+    "start_date": "2026-10-09",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 26814,
+    "anilist_score": 65,
+    "recently_finished": false,
+    "popularity_rank": 31,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 148116,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu",
+          "english": "The Iceblade Sorcerer Shall Rule the World"
+        },
+        "season": "WINTER",
+        "seasonYear": 2023
+      }
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING"
+  },
+  {
+    "id": 213805,
+    "mal_id": 64534,
+    "name": "Koori no Jouheki 2nd Season",
+    "english_title": "The Ramparts of Ice Season 2",
+    "episode": 12,
+    "release_date": "2026-12-17",
+    "next_airing_date": "2026-12-17",
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
+    "trailer": {
+      "id": "VvzeL7UMCE8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/VvzeL7UMCE8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213805",
+    "start_date": "2026-10-02",
+    "end_date": "2026-12-24",
+    "streaming_links": [
+      {
+        "site": "Netflix",
+        "url": "https://www.netflix.com/title/82031882",
+        "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
+      }
+    ],
+    "popularity": 46802,
+    "anilist_score": 84,
+    "recently_finished": false,
+    "popularity_rank": 12,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 186497,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Koori no Jouheki",
+          "english": "The Ramparts of Ice"
+        },
+        "season": "SPRING",
+        "seasonYear": 2026
+      }
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING"
+  },
+  {
+    "id": 199594,
+    "mal_id": 62615,
+    "name": "Tetsuryou! meet with Tetsudou Musume",
+    "english_title": "TETSURYO! Meet With Tetsudou Musume",
+    "episode": 11,
+    "release_date": "2026-12-17",
+    "next_airing_date": "2026-12-17",
+    "next_episode_number": 11,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199594-moYKzlfIH03U.jpg",
+    "trailer": {
+      "id": "GixEiC7k9_4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/GixEiC7k9_4/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/199594",
+    "start_date": "2026-10-09",
+    "end_date": "2026-12-25",
+    "streaming_links": [
+      {
+        "site": "HIDIVE",
+        "url": "https://www.hidive.com/season/39542",
+        "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
+      },
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLJaKlqcb9GkQ",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      }
+    ],
+    "popularity": 4827,
+    "anilist_score": 60,
+    "recently_finished": false,
+    "popularity_rank": 59,
+    "genres": [
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING"
