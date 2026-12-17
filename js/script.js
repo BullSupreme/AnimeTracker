@@ -27,9 +27,8 @@ document.addEventListener('DOMContentLoaded', () => {
         return link;
     }
 
-    // Initialize favorites from cookie
-    const favoritesCookie = getCookie('favorites') || '[]';
-    let favorites = JSON.parse(favoritesCookie);
+    const favorites = window.animeFavorites;
+    window.addEventListener('anime:favorites-changed', updateFavoriteStates);
 
     // Tab navigation
     const navTabs = document.querySelectorAll('.nav-tab');
@@ -298,7 +297,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Initialize calendar function
     function initializeCalendar() {
-        renderCalendar(false);
+        renderCalendar(document.querySelector('.calendar-tab.active')?.dataset.calendarTab === 'favorites');
     }
 
     // Render calendar
@@ -360,7 +359,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const addToCalendar = (list, nextAiringOnly = false) => {
             if (!Array.isArray(list)) return;
             list.forEach(anime => {
-                if (favoritesOnly && !favorites.includes(anime.id.toString())) return;
+                if (favoritesOnly && !favorites.has(anime.id)) return;
                 const dates = [];
                 // For otherAnime: only use next_airing_date in live data. Historical release dates come from calendarHistory.
                 if (!nextAiringOnly && anime.release_date && anime.release_date !== 'TBD') {
@@ -453,7 +452,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const streamingLinks = getStreamingLinks(anime);
                 
                 // Add favorite class if anime is favorited
-                if (favorites.includes(anime.id.toString())) {
+                if (favorites.has(anime.id)) {
                     animeDiv.classList.add('favorite');
                 }
                 
@@ -590,7 +589,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="expanded-day-anime-grid">
                     ${animeList.map(anime => {
                         const customLink = window.customLinks[anime.name] || anime.site_url;
-                        const isFavorite = favorites.includes(anime.id.toString());
+                        const isFavorite = favorites.has(anime.id);
                         const streamingLinks = getStreamingLinks(anime);
                         
                         return `
@@ -598,7 +597,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                 <div class="expanded-anime-poster">
                                     <img src="${anime.poster_url}" alt="${anime.name}">
                                     <div class="expanded-anime-overlay">
-                                        <button class="expanded-favorite-btn ${isFavorite ? 'active' : ''}" onclick="event.stopPropagation(); toggleFavorite('${anime.id}')">
+                                        <button class="expanded-favorite-btn ${isFavorite ? 'active' : ''}" onclick="event.stopPropagation(); animeFavorites.toggle('${anime.id}')">
                                             <span class="favorite-icon" aria-hidden="true"></span>
                                         </button>
                                     </div>
@@ -640,7 +639,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function showAnimeModal(anime) {
         const customLink = window.customLinks[anime.name] || anime.site_url;
-        const isFavorite = favorites.includes(anime.id.toString());
+        const isFavorite = favorites.has(anime.id);
         const nineAnimeUrl = window.nineAnimeUrls && window.nineAnimeUrls[anime.id.toString()];
         const streamingLinks = getStreamingLinks(anime);
 
@@ -687,13 +686,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const modalFavoriteBtn = modalBody.querySelector('.modal-favorite-btn');
         modalFavoriteBtn.addEventListener('click', () => {
             const animeId = modalFavoriteBtn.getAttribute('data-anime-id');
-            toggleFavorite(animeId);
-            
-            // Update modal button state
-            const isFav = favorites.includes(animeId);
-            modalFavoriteBtn.classList.toggle('active', isFav);
-            modalFavoriteBtn.querySelector('.favorite-icon').textContent = '';
-            modalFavoriteBtn.querySelector('.favorite-text').textContent = isFav ? 'Favorited' : 'Add to Favorites';
+            favorites.toggle(animeId);
         });
         
         modal.classList.add('active');
@@ -709,31 +702,28 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Toggle favorite function
-    function toggleFavorite(animeId) {
-        const id = animeId.toString();
-        if (favorites.includes(id)) {
-            favorites = favorites.filter(fav => fav !== id);
-        } else {
-            favorites.push(id);
-        }
-        setCookie('favorites', JSON.stringify(favorites), 30);
-        updateFavoriteStates();
-    }
-
     // Update favorite states across all cards
     function updateFavoriteStates() {
-        document.querySelectorAll('.anime-card').forEach(card => {
+        document.querySelectorAll('.anime-card, .expanded-anime-card').forEach(card => {
             const animeId = card.getAttribute('data-anime-id');
-            const isFavorite = favorites.includes(animeId);
+            const isFavorite = favorites.has(animeId);
             const favoriteIcon = card.querySelector('.favorite-icon');
             
             card.classList.toggle('favorite', isFavorite);
+            card.querySelector('.expanded-favorite-btn')?.classList.toggle('active', isFavorite);
             if (favoriteIcon) {
                 favoriteIcon.textContent = '';
             }
         });
         
+        const modalButton = modalBody.querySelector('.modal-favorite-btn');
+        if (modalButton) {
+            const active = favorites.has(modalButton.dataset.animeId);
+            modalButton.classList.toggle('active', active);
+            modalButton.querySelector('.favorite-text').textContent = active ? 'Favorited' : 'Add to Favorites';
+        }
+        if (document.getElementById('calendar-view').classList.contains('active')) initializeCalendar();
+
         // Re-apply current list filter if favorites view is active
         const activeListTab = document.querySelector('.list-tab.active');
         if (activeListTab && activeListTab.getAttribute('data-list-tab') === 'favorites') {
@@ -753,7 +743,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             const animeId = card.getAttribute('data-anime-id');
-            const isFavorite = favorites.includes(animeId);
+            const isFavorite = favorites.has(animeId);
 
             card.classList.toggle('is-filtered-out', favoritesOnly && !isFavorite);
             card.style.removeProperty('display');
@@ -896,7 +886,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Update favorite state
         const favoriteIcon = card.querySelector('.favorite-icon');
-        if (favorites.includes(animeId)) {
+        if (favorites.has(animeId)) {
             card.classList.add('favorite');
             if (favoriteIcon) favoriteIcon.textContent = '';
         }
@@ -944,7 +934,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const button = event.target.closest('.anime-card .favorite-btn[data-anime-id]');
         if (!button) return;
         event.stopPropagation();
-        toggleFavorite(button.dataset.animeId);
+        favorites.toggle(button.dataset.animeId);
     });
 
     // Update favicon function

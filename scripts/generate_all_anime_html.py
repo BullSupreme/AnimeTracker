@@ -459,6 +459,7 @@ def generate_html(catalog):
         </div>
     </div>
 
+    <script src="js/favorites.js"></script>
     <script>
     // ============================================================
     // EMBEDDED CATALOG DATA
@@ -470,54 +471,10 @@ def generate_html(catalog):
     // ============================================================
     const CATALOG_TOTAL = ALL_ANIME_DATA.length;
 
-    let favorites = [];
-    try {{
-        const raw = document.cookie.split('; ').find(r => r.startsWith('favorites='));
-        if (raw) favorites = JSON.parse(decodeURIComponent(raw.split('=')[1]));
-    }} catch(e) {{ favorites = []; }}
-
     let contextTarget = null;
-
-    // ============================================================
-    // COOKIE HELPERS
-    // ============================================================
-    function getCookie(name) {{
-        const match = document.cookie.split('; ').find(r => r.startsWith(name + '='));
-        return match ? decodeURIComponent(match.split('=')[1]) : null;
-    }}
-
-    function setCookie(name, value, days) {{
-        const d = new Date();
-        d.setTime(d.getTime() + days * 24 * 60 * 60 * 1000);
-        document.cookie = name + '=' + encodeURIComponent(value) + '; expires=' + d.toUTCString() + '; path=/';
-    }}
-
-    // ============================================================
-    // FAVORITES
-    // ============================================================
-    function saveFavorites() {{
-        setCookie('favorites', JSON.stringify(favorites), 30);
-    }}
-
-    function isFavorite(id) {{
-        return favorites.includes(String(id));
-    }}
-
-    function toggleFavorite(id) {{
-        const sid = String(id);
-        if (favorites.includes(sid)) {{
-            favorites = favorites.filter(f => f !== sid);
-        }} else {{
-            favorites.push(sid);
-        }}
-        saveFavorites();
-        // Update all cards with this id
-        document.querySelectorAll(`[data-anime-id="${{sid}}"] .favorite-icon`).forEach(icon => {{
-            icon.textContent = '';
-            icon.closest('.favorite-btn').classList.toggle('active', isFavorite(sid));
-        }});
-        updateFavoriteStates();
-    }}
+    const isFavorite = window.animeFavorites.has;
+    const toggleFavorite = window.animeFavorites.toggle;
+    window.addEventListener('anime:favorites-changed', updateFavoriteStates);
 
     // ============================================================
     // FILTERING & SORTING

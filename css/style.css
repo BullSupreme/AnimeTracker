@@ -131,6 +131,75 @@ header h1 {
     display: flex;
     align-items: center;
     justify-content: flex-end;
+    gap: 1rem;
+    position: relative;
+}
+
+.header-right .anime-count {
+    margin-top: 0;
+    white-space: nowrap;
+}
+
+.favorites-backup {
+    display: flex;
+    gap: 4px;
+}
+
+.favorites-backup button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 6px 8px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.favorites-backup svg {
+    width: 15px;
+    height: 15px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.favorites-backup button:hover,
+.favorites-backup button:focus-visible {
+    border-color: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.favorites-status {
+    position: fixed;
+    z-index: 2000;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: calc(100% - 2rem);
+    padding: 0.6rem 1rem;
+    background: var(--bg-card);
+    border: 1px solid var(--accent-success);
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+    font-size: 0.875rem;
+}
+
+.favorites-status.error { border-color: var(--accent-danger); }
+
+@media (max-width: 768px) {
+    .header-right { flex-direction: column; align-items: flex-end; gap: 2px; }
+    .header-right .favorites-backup span { display: none; }
+    .header-right .favorites-backup button { width: 32px; height: 30px; }
 }
 
 .anime-count {

@@ -117,6 +117,7 @@ const { chromium } = require('playwright');
         assert.equal(await dialog.locator('.catalog-recommendation b').count(), 0);
         await dialog.locator('[data-detail-favorite]').click();
         assert(await first.evaluate(card => card.classList.contains('favorite')));
+        assert.equal(await dialog.locator('[data-detail-favorite]').textContent(), 'Favorited');
         if (process.env.CATALOG_SCREENSHOTS) {
             const screenshot = path.join(process.env.CATALOG_SCREENSHOTS, 'catalog-discovery-desktop.png');
             await page.screenshot({ path: screenshot }); console.log(screenshot);

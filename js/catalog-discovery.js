@@ -64,6 +64,12 @@
     dialog.innerHTML = `<div class="catalog-dialog-bar"><div><button type="button" data-detail-back hidden>Back</button><span>Explore anime</span></div><button type="button" data-detail-close>Close</button></div><div class="catalog-detail-body"></div>`;
     document.body.appendChild(dialog);
     const body = dialog.querySelector('.catalog-detail-body');
+    window.addEventListener('anime:favorites-changed', () => {
+        const button = body.querySelector('[data-detail-favorite]');
+        if (button && currentAnime) {
+            button.textContent = app.isFavorite(currentAnime.id) ? 'Favorited' : 'Add to favorites';
+        }
+    });
     dialog.querySelector('[data-detail-close]').addEventListener('click', () => dialog.close());
     dialog.addEventListener('close', () => { detailRequest++; currentAnime = null; detailHistory.length = 0; });
     const backButton = dialog.querySelector('[data-detail-back]');
@@ -167,10 +173,7 @@
             <div class="catalog-rating"><small>MyAnimeList community rating</small><strong data-mal-score>${escape(score(anime.mal_score, 10))}</strong><span data-mal-note>${malID ? 'Loading via Jikan...' : 'No linked MAL entry'}</span></div></div>
             <section class="catalog-detail-section"><h3>Score history</h3><div data-history><p class="catalog-detail-note">${aniID ? 'Loading original release-season scores...' : 'Score history requires a linked AniList entry.'}</p></div></section>
             <section class="catalog-detail-section"><h3>More like this</h3><p class="catalog-detail-note">Community recommendations from AniList, not generated guesses.</p><div data-recommendations><p class="catalog-detail-note">${aniID ? 'Loading recommendations...' : 'Recommendations require a linked AniList entry.'}</p></div></section>`;
-        body.querySelector('[data-detail-favorite]').addEventListener('click', event => {
-            app.toggleFavorite(anime.id);
-            event.currentTarget.textContent = app.isFavorite(anime.id) ? 'Favorited' : 'Add to favorites';
-        });
+        body.querySelector('[data-detail-favorite]').addEventListener('click', () => app.toggleFavorite(anime.id));
         if (!dialog.open) dialog.showModal();
         else (backButton.hidden ? dialog.querySelector('[data-detail-close]') : backButton).focus({ preventScroll: true });
         dialog.scrollTop = 0;

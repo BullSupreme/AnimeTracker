@@ -19,7 +19,8 @@ const { chromium } = require('playwright');
     let browser;
     try {
         browser = await chromium.launch({ headless: true, executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined });
-        const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
+        const context = await browser.newContext({ viewport: { width: 1920, height: 1080 } });
+        const page = await context.newPage();
         const errors = [];
         page.on('pageerror', error => errors.push(error.stack));
         await page.route('https://**', route => process.env.RECENT_DAYS_SCREENSHOTS ? route.continue() : route.abort());
@@ -68,7 +69,7 @@ const { chromium } = require('playwright');
         const id = await first.getAttribute('data-anime-id');
         await first.locator('.favorite-btn').click();
         assert(await first.evaluate(card => card.classList.contains('favorite')));
-        assert((await page.context().cookies()).some(cookie => cookie.name === 'favorites' && decodeURIComponent(cookie.value).includes(id)));
+        assert(await page.evaluate(id => JSON.parse(localStorage.getItem('animeTracker.favorites')).includes(id), id));
         assert((await first.locator('.main-link-btn').getAttribute('href')).includes('anilist.co'));
         const allCount = await visiblePanel.locator('.anime-card').count();
         // The popup covers the controls visually; invoke the actual filter button handler.
@@ -171,6 +172,67 @@ const { chromium } = require('playwright');
         const toggleBox = await page.locator('#recent-days-toggle').boundingBox();
         const controlsBox = await page.locator('.section-title-controls').first().boundingBox();
         assert(controlsBox.y >= toggleBox.y + toggleBox.height);
+
+        // Simulate an upgrade from the 30-day cookie, then its expiry.
+        const cards = page.locator('#list-view .anime-card[data-anime-id]');
+        const legacyID = await cards.first().getAttribute('data-anime-id');
+        await page.evaluate(id => {
+            localStorage.removeItem('animeTracker.favorites');
+            document.cookie = 'favorites=' + encodeURIComponent(JSON.stringify([Number(id), id])) + '; path=/';
+        }, legacyID);
+        await page.reload();
+        assert(await cards.first().evaluate(card => card.classList.contains('favorite')));
+        await page.context().clearCookies({ name: 'favorites' });
+        await page.reload();
+        assert(await cards.first().evaluate(card => card.classList.contains('favorite')));
+        const catalog = await context.newPage();
+        catalog.on('pageerror', error => errors.push(error.stack));
+        await catalog.route('https://**/*', route => route.abort());
+        await catalog.goto(new URL('all-anime.html', page.url()).href, { waitUntil: 'domcontentloaded' });
+        assert(await catalog.evaluate(id => window.catalogDiscovery.isFavorite(id), legacyID));
+        await catalog.evaluate(id => window.catalogDiscovery.toggleFavorite(id), legacyID);
+        await page.waitForFunction(() => !document.querySelector('#list-view .anime-card').classList.contains('favorite'));
+        await page.evaluate(id => {
+            document.cookie = 'favorites=' + encodeURIComponent(JSON.stringify([id])) + '; path=/';
+        }, legacyID);
+        await page.reload();
+        assert(!(await cards.first().evaluate(card => card.classList.contains('favorite'))));
+        await cards.first().locator('.favorite-btn').evaluate(button => button.click());
+        await catalog.waitForFunction(id => window.catalogDiscovery.isFavorite(id), legacyID);
+        const upcoming = page.locator('#list-view .upcoming-card').first();
+        const upcomingID = await upcoming.getAttribute('data-anime-id');
+        const importFile = async (tab, buffer) => {
+            const picker = tab.waitForEvent('filechooser');
+            await tab.getByRole('button', { name: 'Import favorites' }).click();
+            await (await picker).setFiles({ name: 'favorites.json', mimeType: 'application/json', buffer });
+        };
+        const downloadBackup = async tab => {
+            const pending = tab.waitForEvent('download');
+            await tab.getByRole('button', { name: 'Save favorites' }).click();
+            const download = await pending;
+            assert.match(download.suggestedFilename(), /\.json$/);
+            return fs.readFileSync(await download.path());
+        };
+        const extra = Array.from({ length: 1000 }, (_, i) => String(900000 + i));
+        await importFile(page, Buffer.from(JSON.stringify([...extra, upcomingID, Number(upcomingID)])));
+        await page.locator('.favorites-status').filter({ hasText: '1002 favorites total' }).waitFor();
+        assert(await upcoming.evaluate(card => card.classList.contains('favorite')));
+        const backup = await downloadBackup(page);
+        const expected = [legacyID, ...extra, upcomingID];
+        assert.deepEqual(JSON.parse(backup).favorites, expected);
+        await page.evaluate(() => localStorage.removeItem('animeTracker.favorites'));
+        await page.context().clearCookies({ name: 'favorites' });
+        await catalog.reload({ waitUntil: 'domcontentloaded' });
+        assert(!(await catalog.evaluate(id => window.catalogDiscovery.isFavorite(id), legacyID)));
+        await importFile(catalog, backup);
+        await catalog.locator('.favorites-status').filter({ hasText: '1002 favorites total' }).waitFor();
+        await page.waitForFunction(() => document.querySelector('#list-view .upcoming-card').classList.contains('favorite'));
+        await importFile(catalog, Buffer.from('{"version":1,"favorites":[123,null]}'));
+        await catalog.locator('.favorites-status.error').waitFor();
+        assert.deepEqual(JSON.parse(await downloadBackup(catalog)).favorites, expected);
+        await page.reload();
+        assert(await upcoming.evaluate(card => card.classList.contains('favorite')));
+        await catalog.close();
         assert.deepEqual(errors, []);
         console.log('Browser checks passed: seven days, wide-screen layout, day switching, favorites-only popups, empty state, live filtering, links, table isolation, Escape, mobile, saved visibility, and zoom-width overlap checks');
     } finally {

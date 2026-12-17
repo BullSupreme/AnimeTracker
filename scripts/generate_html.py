@@ -1011,6 +1011,7 @@ def generate_html():
             window.todayDate = \"""" + today_date + """\";
             window.tomorrowDate = \"""" + tomorrow_date + """\";
         </script>
+        <script src="js/favorites.js"></script>
         <script src="js/script.js"></script>
         <script src="js/season-countdown.js"></script>
         <script src="js/recent-days.js"></script>
