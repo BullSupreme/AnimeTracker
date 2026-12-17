@@ -383,7 +383,7 @@ def generate_html():
         <link rel="stylesheet" href="css/season-rarity.css">
         <link rel="stylesheet" href="css/content-warnings.css">
         <link rel="stylesheet" href="css/continuation.css">
-        <link rel="stylesheet" href="css/recent-days.css">
+        <link rel="stylesheet" href="css/recent-days.css?v=backdrop">
     </head>
     <body>
         <header>
@@ -875,7 +875,7 @@ def generate_html():
         <script src="js/favorites.js"></script>
         <script src="js/script.js?v=aniwave-direct"></script>
         <script src="js/season-countdown.js"></script>
-        <script src="js/recent-days.js"></script>
+        <script src="js/recent-days.js?v=backdrop"></script>
     </body>
 </html>"""
     

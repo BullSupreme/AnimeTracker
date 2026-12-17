@@ -64,6 +64,16 @@
 .recent-day-posters img { width: 23px; height: 34px; object-fit: cover; border-radius: 3px; }
 .recent-day-more, .recent-day-empty { font-size: 10px; color: var(--text-dim); }
 
+.recent-day-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 119;
+    background: rgba(5, 9, 20, 0.48);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    touch-action: none;
+}
+
 .recent-day-popup {
     position: fixed;
     top: var(--recent-days-top);
@@ -71,6 +81,7 @@
     right: max(16px, calc((100vw - 1400px) / 2));
     max-height: calc(100dvh - var(--recent-days-top) - 16px);
     overflow-y: auto;
+    overscroll-behavior: contain;
     border: 1px solid var(--border-color);
     border-radius: 12px;
     padding: 16px;

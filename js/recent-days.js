@@ -7,6 +7,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const panels = [...popup.querySelectorAll('[data-recent-lineup]')];
     const title = popup.querySelector('h2');
     const close = popup.querySelector('.recent-day-close');
+    const backdrop = document.createElement('div');
+    backdrop.className = 'recent-day-backdrop';
+    backdrop.hidden = true;
+    popup.before(backdrop);
     let selected = null;
     function syncFavoritesFilter() {
         const favoritesOnly = document.querySelector('.list-tab.active')?.dataset.listTab === 'favorites';
@@ -41,6 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function closePopup() {
         popup.hidden = true;
+        backdrop.hidden = true;
         popup.querySelectorAll('.trailer-close-btn').forEach(button => button.click());
         buttons.forEach(button => button.setAttribute('aria-expanded', 'false'));
         selected?.focus();
@@ -78,11 +83,13 @@ document.addEventListener('DOMContentLoaded', () => {
         panels.forEach(panel => { panel.hidden = panel.dataset.recentLineup !== button.dataset.recentDay; });
         buttons.forEach(day => day.setAttribute('aria-expanded', String(day === button)));
         title.textContent = button.dataset.dayTitle;
+        backdrop.hidden = false;
         popup.hidden = false;
         popup.scrollTop = 0;
         close.focus({ preventScroll: true });
     }));
     close.addEventListener('click', closePopup);
+    backdrop.addEventListener('click', closePopup);
     document.addEventListener('keydown', event => {
         if (event.key === 'Escape' && !popup.hidden && !document.querySelector('#anime-modal.active')) {
             closePopup();
