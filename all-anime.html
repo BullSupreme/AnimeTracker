@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>All Anime - Anime Tracker</title>
     <link rel="icon" href="assets/brand/anime-tracker-favicon.png" type="image/png" sizes="64x64">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=aniwave">
     <link rel="stylesheet" href="css/season-rarity.css">
     <link rel="stylesheet" href="css/content-warnings.css">
     <link rel="stylesheet" href="css/continuation.css">
@@ -491,7 +491,7 @@
             <span class="context-icon"><img class="ui-icon" src="assets/icons/list.png" alt="AniList" loading="lazy"></span> Open on AniList
         </div>
         <div class="context-item" id="ctx-aniwave">
-            <span class="context-icon"><img class="ui-icon" src="assets/icons/play.png" alt="AniWave" loading="lazy"></span> Search on AniWave
+            <span class="context-icon"><img class="ui-icon" src="assets/icons/play.png" alt="AniWave" loading="lazy"></span> Open on AniWave
         </div>
         <div class="context-separator"></div>
         <div class="context-item" id="ctx-favorite">
@@ -499,7 +499,8 @@
         </div>
     </div>
 
-    <script src="js/aniwave.js"></script>
+    <script src="data/aniwave_links.js"></script>
+    <script src="js/aniwave.js?v=direct"></script>
     <script src="js/favorites.js"></script>
     <script>
     // ============================================================
@@ -858,7 +859,7 @@
     // INIT
     // ============================================================
     document.getElementById('catalog-stats').textContent =
-        `${CATALOG_TOTAL.toLocaleString()} anime in catalog · Updated 2026-12-16`;
+        `${CATALOG_TOTAL.toLocaleString()} anime in catalog · Updated 2026-12-17`;
 
     renderAnime();
     window.catalogDiscovery = { catalog: ALL_ANIME_DATA, toggleFavorite, isFavorite };

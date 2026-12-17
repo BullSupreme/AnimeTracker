@@ -23,6 +23,17 @@ const { chromium } = require('playwright');
         const page = await context.newPage();
         const errors = [];
         page.on('pageerror', error => errors.push(error.stack));
+        await context.route('https://**', route => route.fulfill({ contentType: 'text/html', body: 'Search' }));
+        async function checkClick(link) {
+            const expected = await link.getAttribute('href');
+            const [tab] = await Promise.all([
+                context.waitForEvent('page', { timeout: 5000 }),
+                link.click()
+            ]);
+            assert.equal(tab.url(), expected);
+            assert.equal(context.pages().length, 2);
+            await tab.close();
+        }
         await page.route('https://**', route => process.env.RECENT_DAYS_SCREENSHOTS ? route.continue() : route.abort());
         await page.goto(`http://127.0.0.1:${server.address().port}/index.html`, { waitUntil: 'domcontentloaded' });
         const invalidLinks = await page.locator('.anime-card[data-anime-id]').evaluateAll(cards =>
@@ -30,12 +41,20 @@ const { chromium } = require('playwright');
                 const title = card.querySelector('.anime-english-title')?.textContent.trim()
                     || card.querySelector('.anime-title').textContent.trim();
                 const link = card.querySelector('.aniwave-btn');
+                const slug = window.aniWaveLinks[card.dataset.animeId];
+                if (slug) return link?.pathname !== '/watch/' + slug;
                 return link?.textContent !== 'AniWave' || link.pathname !== '/search'
                     || new URL(link.href).searchParams.get('keyword') !== title;
             }).map(card => card.dataset.animeId)
         );
         assert.deepEqual(invalidLinks, []);
+        const [direct, slug] = await page.evaluate(() => {
+            const [id, path] = Object.entries(window.aniWaveLinks)[0];
+            return [aniWaveUrl({ id, name: 'Title', english_title: 'English' }), path];
+        });
+        assert.equal(new URL(direct).pathname, '/watch/' + slug);
         const originalLink = await page.locator('#list-view .aniwave-btn').first().getAttribute('href');
+        await checkClick(page.locator('#list-view .aniwave-btn:visible').first());
         const logo = page.getByRole('heading', { name: 'AnimeTracker', exact: true }).locator('img');
         assert(await logo.evaluate(img => img.complete && img.naturalWidth > 0));
         const favicon = 'assets/brand/anime-tracker-favicon.png';
@@ -69,6 +88,7 @@ const { chromium } = require('playwright');
         const visiblePanel = popup.locator('[data-recent-lineup]:visible');
         assert.equal(await visiblePanel.getAttribute('data-recent-lineup'), dates[1]);
         assert(await visiblePanel.locator('.anime-card').count() > 0);
+        await checkClick(visiblePanel.locator('.aniwave-btn').first());
         if (process.env.RECENT_DAYS_SCREENSHOTS) {
             await page.waitForFunction(() => [...document.querySelectorAll('[data-recent-lineup]:not([hidden]) .anime-poster')].slice(0, 3).every(img => img.complete && img.naturalWidth > 0), null, { timeout: 10000 }).catch(() => {});
             await visiblePanel.locator('.anime-grid').evaluate(el => Promise.all(el.getAnimations().map(animation => animation.finished)));
@@ -127,6 +147,7 @@ const { chromium } = require('playwright');
         await page.keyboard.press('Escape');
         assert(!(await popup.isVisible()));
         assert(await rail.isVisible());
+        await checkClick(page.locator('#list-view .table-cell-streaming .aniwave-btn:visible').first());
         if (process.env.TABLE_PREVIEW_PATH) {
             await page.screenshot({ path: process.env.TABLE_PREVIEW_PATH });
         }

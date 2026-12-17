@@ -115,7 +115,7 @@ def generate_html(catalog):
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>All Anime - Anime Tracker</title>
     <link rel="icon" href="assets/brand/anime-tracker-favicon.png" type="image/png" sizes="64x64">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=aniwave">
     <link rel="stylesheet" href="css/season-rarity.css">
     <link rel="stylesheet" href="css/content-warnings.css">
     <link rel="stylesheet" href="css/continuation.css">
@@ -451,7 +451,7 @@ def generate_html(catalog):
             <span class="context-icon">{icon_img('list', 'AniList')}</span> Open on AniList
         </div>
         <div class="context-item" id="ctx-aniwave">
-            <span class="context-icon">{icon_img('play', 'AniWave')}</span> Search on AniWave
+            <span class="context-icon">{icon_img('play', 'AniWave')}</span> Open on AniWave
         </div>
         <div class="context-separator"></div>
         <div class="context-item" id="ctx-favorite">
@@ -459,7 +459,8 @@ def generate_html(catalog):
         </div>
     </div>
 
-    <script src="js/aniwave.js"></script>
+    <script src="data/aniwave_links.js"></script>
+    <script src="js/aniwave.js?v=direct"></script>
     <script src="js/favorites.js"></script>
     <script>
     // ============================================================

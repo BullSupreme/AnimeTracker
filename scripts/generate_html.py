@@ -377,7 +377,7 @@ def generate_html():
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Anime Tracker</title>
-        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/style.css?v=aniwave">
         <link rel="stylesheet" href="css/brand.css">
         <link rel="icon" href="assets/brand/anime-tracker-favicon.png" type="image/png" sizes="64x64">
         <link rel="stylesheet" href="css/season-rarity.css">
@@ -870,9 +870,10 @@ def generate_html():
             window.todayDate = \"""" + today_date + """\";
             window.tomorrowDate = \"""" + tomorrow_date + """\";
         </script>
-        <script src="js/aniwave.js"></script>
+        <script src="data/aniwave_links.js"></script>
+        <script src="js/aniwave.js?v=direct"></script>
         <script src="js/favorites.js"></script>
-        <script src="js/script.js"></script>
+        <script src="js/script.js?v=aniwave-direct"></script>
         <script src="js/season-countdown.js"></script>
         <script src="js/recent-days.js"></script>
     </body>

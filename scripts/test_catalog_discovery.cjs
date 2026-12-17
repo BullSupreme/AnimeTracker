@@ -100,12 +100,15 @@ const { chromium } = require('playwright');
         }
         const first = page.locator('#anime-grid .anime-card').first();
         const firstID = Number(await first.getAttribute('data-anime-id'));
-        const search = new URL(await first.locator('.aniwave-btn').getAttribute('href'));
-        assert.equal(search.pathname, '/search');
-        assert.equal(search.searchParams.get('keyword'), await first.evaluate(card => card.dataset.english || card.dataset.name));
+        const destination = new URL(await first.locator('.aniwave-btn').getAttribute('href'));
+        const slug = await page.evaluate(id => window.aniWaveLinks[id], firstID);
+        if (slug) assert.equal(destination.pathname, '/watch/' + slug);
+        else assert.equal(destination.searchParams.get('keyword'), await first.evaluate(card => card.dataset.english || card.dataset.name));
         const title = 'Example & Co. Part 2: 2nd Cour?!';
         const fallback = await page.evaluate(name => aniWaveUrl({ name, english_title: ' ' }), title);
         assert.equal(new URL(fallback).searchParams.get('keyword'), title);
+        const english = await page.evaluate(() => aniWaveUrl({ id: -1, name: 'Romaji', english_title: 'English' }));
+        assert.equal(new URL(english).searchParams.get('keyword'), 'English');
         assert.equal(await page.locator('.score-badge').count(), 0);
         assert.equal(await page.locator('.catalog-discovery-controls, #discovery-source, #discovery-genre, #discovery-status, #discovery-favorites').count(), 0);
         await first.locator('.catalog-explore-btn').click();

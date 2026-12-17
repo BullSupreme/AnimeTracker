@@ -9,6 +9,8 @@ on:
 permissions:
   contents: write
 
+concurrency: anime-tracker-data
+
 jobs:
   update-data:
     runs-on: ubuntu-latest
@@ -16,6 +18,8 @@ jobs:
     steps:
     - name: Checkout repository
       uses: actions/checkout@v6
+      with:
+        ref: ${{ github.ref_name }}
       
     - name: Set up Python
       uses: actions/setup-python@v6
@@ -38,6 +42,11 @@ jobs:
         if [ -f data/all_anime_catalog.json ]; then
           python3 scripts/generate_all_anime_html.py
         fi
+
+    - name: Verify AniWave links survived regeneration
+      run: |
+        git diff --exit-code HEAD -- data/aniwave_links.js
+        python scripts/test_aniwave.py
 
     - name: Commit and push changes
       run: |

@@ -3,6 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.anime-card .aniwave-btn').forEach(link => {
         const card = link.closest('.anime-card');
         link.href = aniWaveUrl({
+            id: card.dataset.animeId,
             english_title: card.querySelector('.anime-english-title')?.textContent,
             name: card.querySelector('.anime-title')?.textContent
         });

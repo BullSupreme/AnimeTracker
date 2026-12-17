@@ -1,0 +1,41 @@
+name: Update AniWave Links
+
+on:
+  schedule:
+    - cron: '23 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: anime-tracker-data
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Refresh current and upcoming links
+        run: python scripts/update_aniwave.py
+      - name: Check links and page integration
+        run: python scripts/test_aniwave.py
+      - name: Publish changed links
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/aniwave_links.js
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh AniWave series links"
+          git pull --rebase
+          git push
+          # Bot pushes do not trigger a branch-based GitHub Pages build.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

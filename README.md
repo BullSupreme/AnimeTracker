@@ -52,7 +52,9 @@ GitHub Pages serves the generated HTML, CSS and JavaScript. Two GitHub Actions w
 | [Update Anime Data](.github/workflows/update-anime-data.yml) | Daily at 08:00 and 20:00 | Refreshes releases and calendar history, then rebuilds the tracker and catalog pages. |
 | [Update All Anime Catalog](.github/workflows/update-all-anime-catalog.yml) | First of each month at 06:00 | Updates the catalog incrementally and rebuilds All Anime. |
 
-If AniWave changes domains, update `ANIWAVE_HOME` in [js/aniwave.js](js/aniwave.js). Both pages use that address without needing to regenerate the HTML.
+[Update AniWave Links](.github/workflows/update-aniwave.yml) runs Mondays at 06:23 UTC, or manually from Actions. It checks airing and upcoming listings, keeps previously matched links, and updates only [the link list](data/aniwave_links.js). The AniWave button searches by English title (main title if unavailable) unless a direct series link has been matched.
+
+If AniWave moves, change the domain in `ANIWAVE_HOME` in [js/aniwave.js](js/aniwave.js), keeping `/home`. Both pages and the weekly job use that address.
 
 ## Run locally
 
