@@ -385,8 +385,8 @@ def generate_html(catalog):
             .all-anime-grid {{ grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }}
         }}
 
-        /* Override nine-anime-btn to purple for All Anime page */
-        .nine-anime-btn {{
+        /* Override aniwave-btn to purple for All Anime page */
+        .aniwave-btn {{
             background: #8b5cf6;
             color: white;
             border: none;
@@ -399,7 +399,7 @@ def generate_html(catalog):
             white-space: nowrap;
         }}
 
-        .nine-anime-btn:hover {{
+        .aniwave-btn:hover {{
             background: #7c3aed;
         }}
     </style>
@@ -450,8 +450,8 @@ def generate_html(catalog):
         <div class="context-item" id="ctx-anilist">
             <span class="context-icon">{icon_img('list', 'AniList')}</span> Open on AniList
         </div>
-        <div class="context-item" id="ctx-9anime">
-            <span class="context-icon">{icon_img('play', '9anime')}</span> Search on 9anime
+        <div class="context-item" id="ctx-aniwave">
+            <span class="context-icon">{icon_img('play', 'AniWave')}</span> Search on AniWave
         </div>
         <div class="context-separator"></div>
         <div class="context-item" id="ctx-favorite">
@@ -459,6 +459,7 @@ def generate_html(catalog):
         </div>
     </div>
 
+    <script src="js/aniwave.js"></script>
     <script src="js/favorites.js"></script>
     <script>
     // ============================================================
@@ -518,40 +519,6 @@ def generate_html(catalog):
         }}
 
         return data;
-    }}
-
-    // ============================================================
-    // 9ANIME SEARCH CLEANUP
-    // ============================================================
-    function sanitize9AnimeSearchTitle(title) {{
-        if (!title) return '';
-
-        let searchTitle = String(title).trim().replace(/\\s+/g, ' ');
-        const trailingSymbols = "!\\"#$%&'*+,./:;<=>?@^_`{{|}}~-";
-        const stripTrailingSymbols = value => {{
-            let result = value.trim();
-            while (result) {{
-                const last = result[result.length - 1];
-                if (last.trim() && !trailingSymbols.includes(last)) break;
-                result = result.slice(0, -1).trimEnd();
-            }}
-            return result.trim();
-        }};
-
-        searchTitle = stripTrailingSymbols(searchTitle);
-        searchTitle = searchTitle.replace(/\\s*-\\s*(?:kun|chan|san|sama|senpai|sensei|dono)$/i, '').trim();
-        searchTitle = stripTrailingSymbols(searchTitle);
-        searchTitle = searchTitle.replace(/(?:^|\\s)(?:s|season|series|part|cour)\\d+(?:st|nd|rd|th)?$/i, '').trim();
-        searchTitle = searchTitle.replace(/(?<=[a-z])\\d+(?:st|nd|rd|th)?$/i, '').trim();
-
-        return stripTrailingSymbols(searchTitle);
-    }}
-
-    function create9AnimeSearchUrl(title) {{
-        const searchTitle = sanitize9AnimeSearchTitle(title);
-        if (!searchTitle) return 'https://9anime.me.uk/';
-        const nineAnimeQuery = new URLSearchParams({{ s: searchTitle }}).toString();
-        return `https://9anime.me.uk/?${{nineAnimeQuery}}`;
     }}
 
     // ============================================================
@@ -647,7 +614,6 @@ def generate_html(catalog):
         const rarityAttrs = seasonal && seasonal.tier
             ? ` data-rarity="${{seasonal.tier}}" data-season-rank="${{seasonal.rank}}" data-rarity-label="${{seasonal.tier}} #${{seasonal.rank}}" data-rarity-title="${{seasonal.season}} ${{seasonal.year}} popularity rank #${{seasonal.rank}}"`
             : '';
-        const nineAnimeUrl = create9AnimeSearchUrl(eng || name);
         const trailer = getSupportedTrailer(anime.trailer);
         const trailerAttrs = trailer
             ? ` data-trailer-site="${{escapeAttr(trailer.site)}}" data-trailer-id="${{escapeAttr(trailer.id)}}"`
@@ -720,7 +686,7 @@ def generate_html(catalog):
                 <div class="episode-info">
                     <span class="episode-badge">${{episodeLabel}}</span>
                     <a href="${{escapeAttr(siteUrl)}}" target="_blank" class="main-link-btn" onclick="event.stopPropagation()">anilist.co</a>
-                    <a href="${{escapeAttr(nineAnimeUrl)}}" target="_blank" class="nine-anime-btn" onclick="event.stopPropagation()">9anime</a>
+                    <a href="${{escapeAttr(aniWaveUrl(anime))}}" target="_blank" rel="noopener noreferrer" class="aniwave-btn" onclick="event.stopPropagation()">AniWave</a>
                 </div>
                 <div class="score-genre-row">
                     ${{seasonLabel}}
@@ -804,11 +770,9 @@ def generate_html(catalog):
         document.getElementById('context-menu').style.display = 'none';
     }});
 
-    document.getElementById('ctx-9anime').addEventListener('click', () => {{
-        if (contextTarget) {{
-            const eng = contextTarget.dataset.english || contextTarget.dataset.name;
-            window.open(create9AnimeSearchUrl(eng), '_blank');
-        }}
+    document.getElementById('ctx-aniwave').addEventListener('click', () => {{
+        const link = contextTarget?.querySelector('.aniwave-btn');
+        if (link) window.open(link.href, '_blank', 'noopener,noreferrer');
         document.getElementById('context-menu').style.display = 'none';
     }});
 

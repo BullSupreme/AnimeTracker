@@ -25,6 +25,17 @@ const { chromium } = require('playwright');
         page.on('pageerror', error => errors.push(error.stack));
         await page.route('https://**', route => process.env.RECENT_DAYS_SCREENSHOTS ? route.continue() : route.abort());
         await page.goto(`http://127.0.0.1:${server.address().port}/index.html`, { waitUntil: 'domcontentloaded' });
+        const invalidLinks = await page.locator('.anime-card[data-anime-id]').evaluateAll(cards =>
+            cards.filter(card => {
+                const title = card.querySelector('.anime-english-title')?.textContent.trim()
+                    || card.querySelector('.anime-title').textContent.trim();
+                const link = card.querySelector('.aniwave-btn');
+                return link?.textContent !== 'AniWave' || link.pathname !== '/search'
+                    || new URL(link.href).searchParams.get('keyword') !== title;
+            }).map(card => card.dataset.animeId)
+        );
+        assert.deepEqual(invalidLinks, []);
+        const originalLink = await page.locator('#list-view .aniwave-btn').first().getAttribute('href');
         const logo = page.getByRole('heading', { name: 'AnimeTracker', exact: true }).locator('img');
         assert(await logo.evaluate(img => img.complete && img.naturalWidth > 0));
         const favicon = 'assets/brand/anime-tracker-favicon.png';
@@ -85,6 +96,7 @@ const { chromium } = require('playwright');
         assert.equal(await visiblePanel.locator('.anime-card:visible').count(), allCount);
         await first.locator('.favorite-btn').click();
         await page.selectOption('#layout-selector', 'table');
+        assert.equal(await page.locator('#list-view .table-cell-streaming .aniwave-btn').first().getAttribute('href'), originalLink);
         for (const width of [1920, 1280, 900]) {
             await page.setViewportSize({ width, height: 1080 });
             const rows = page.locator('#list-view .anime-card:visible');

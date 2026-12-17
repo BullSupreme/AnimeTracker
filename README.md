@@ -52,6 +52,8 @@ GitHub Pages serves the generated HTML, CSS and JavaScript. Two GitHub Actions w
 | [Update Anime Data](.github/workflows/update-anime-data.yml) | Daily at 08:00 and 20:00 | Refreshes releases and calendar history, then rebuilds the tracker and catalog pages. |
 | [Update All Anime Catalog](.github/workflows/update-all-anime-catalog.yml) | First of each month at 06:00 | Updates the catalog incrementally and rebuilds All Anime. |
 
+If AniWave changes domains, update `ANIWAVE_HOME` in [js/aniwave.js](js/aniwave.js). Both pages use that address without needing to regenerate the HTML.
+
 ## Run locally
 
 The generated pages are included in the repository. From the project root, start a local server with Python:

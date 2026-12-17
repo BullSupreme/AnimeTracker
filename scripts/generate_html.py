@@ -29,7 +29,7 @@ try:
 except ImportError:
     from season_rankings import build_season_rankings, rarity_attrs
 
-NINE_ANIME_SEARCH_BASE = "https://9anime.me.uk/"
+ANIWAVE_BUTTON = '<a target="_blank" rel="noopener noreferrer" class="aniwave-btn">AniWave</a>'
 PRIME_VIDEO_SEARCH_BASE = "https://www.primevideo.com/region/na/search/ref=atv_nb_sug"
 PRIME_VIDEO_ICON = "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
 ICON_BASE = "assets/icons"
@@ -52,7 +52,7 @@ def choose_streaming_search_title(anime_name, english_title):
 
 
 def create_prime_video_search_url(anime_name, english_title):
-    search_title = sanitize_9anime_search_title(choose_streaming_search_title(anime_name, english_title))
+    search_title = sanitize_prime_search_title(choose_streaming_search_title(anime_name, english_title))
     if not search_title:
         return ""
 
@@ -154,7 +154,7 @@ def icon_img(name, label="", extra_class=""):
     return f'<img class="{classes}" src="{ICON_BASE}/{escape_attr(name)}.png" alt="{alt}" loading="lazy">'
 
 
-def build_recent_days_ui(days, rankings, manual_links, custom_links, nine_links):
+def build_recent_days_ui(days, rankings, manual_links, custom_links):
     buttons, panels = [], []
     for offset, day in enumerate(days):
         day_date = datetime.strptime(day['date'], '%Y-%m-%d')
@@ -180,8 +180,6 @@ def build_recent_days_ui(days, rankings, manual_links, custom_links, nine_links)
             english = anime.get('english_title') or ''
             site = anime.get('site_url') or f'https://anilist.co/anime/{anime["id"]}'
             link = custom_links.get(name) or site
-            nine = find_9anime_link(name, english, nine_links)
-            nine_button = f'<a href="{escape_attr(nine)}" target="_blank" rel="noopener noreferrer" class="nine-anime-btn">9anime</a>' if nine else ''
             streams = normalize_streaming_links(anime.get('streaming_links'), name, english)
             streams += normalize_streaming_links(manual_links.get(name), name, english)
             seen = set()
@@ -209,7 +207,7 @@ def build_recent_days_ui(days, rankings, manual_links, custom_links, nine_links)
                     {stream_html}</div>
                 <div class="card-info">{english_html}<h3 class="anime-title">{html_lib.escape(name)}</h3>
                     <div class="episode-info"><span class="episode-badge">Episode {escape_attr(anime.get('episode') or '?')}</span>
-                        <a href="{escape_attr(site)}" target="_blank" rel="noopener noreferrer" class="main-link-btn">anilist.co</a>{nine_button}
+                        <a href="{escape_attr(site)}" target="_blank" rel="noopener noreferrer" class="main-link-btn">anilist.co</a>{ANIWAVE_BUTTON}
                     </div>
                 </div>
             </div>'''.splitlines()))
@@ -223,19 +221,8 @@ def build_recent_days_ui(days, rankings, manual_links, custom_links, nine_links)
         + ''.join(panels) + '</section>')
 
 
-def normalize_title(title):
-    """Normalize anime title for fuzzy matching"""
-    if not title:
-        return ""
-    # Remove common variations and normalize
-    title = title.lower()
-    # Remove special characters and extra spaces
-    title = title.replace("'", "").replace(":", "").replace("-", " ")
-    title = " ".join(title.split())  # Normalize whitespace
-    return title
-
-def sanitize_9anime_search_title(title):
-    """Clean AniList titles that produce poor 9anime search results."""
+def sanitize_prime_search_title(title):
+    """Clean AniList titles for Prime Video searches."""
     if not title:
         return ""
 
@@ -266,72 +253,6 @@ def sanitize_9anime_search_title(title):
     search_title = re.sub(r"(?i)(?<=[a-z])\d+(?:st|nd|rd|th)?$", "", search_title).strip()
 
     return strip_trailing_symbols(search_title)
-
-def create_9anime_search_url(english_title):
-    """Create a 9anime.me.uk search URL from the title."""
-    if not english_title:
-        return ""
-
-    search_title = sanitize_9anime_search_title(english_title)
-    if not search_title:
-        return ""
-
-    from urllib.parse import urlencode
-    return f"{NINE_ANIME_SEARCH_BASE}?{urlencode({'s': search_title})}"
-
-def normalize_9anime_url(url):
-    """Map legacy 9anime domains to the current base domain."""
-    if not url:
-        return ""
-    for legacy_base in ("https://9animetv.to/", "https://9anime.to/"):
-        if url.startswith(legacy_base):
-            return url.replace(legacy_base, NINE_ANIME_SEARCH_BASE, 1)
-    return url
-
-def find_9anime_link(anime_name, english_title, nine_anime_links):
-    """Find 9anime link using fuzzy title matching, fallback to search URL"""
-    # Try exact match first (original and English titles)
-    for title in [anime_name, english_title]:
-        if title and title in nine_anime_links:
-            return normalize_9anime_url(nine_anime_links[title])
-
-    # Normalize titles for fuzzy matching
-    normalized_anime = normalize_title(anime_name)
-    normalized_english = normalize_title(english_title) if english_title else ""
-
-    # Try fuzzy matching on all 9anime link keys
-    for link_title, link_url in nine_anime_links.items():
-        normalized_link = normalize_title(link_title)
-
-        # Check if normalized titles match
-        if normalized_anime == normalized_link or normalized_english == normalized_link:
-            return normalize_9anime_url(link_url)
-
-        # Check if one title contains the other (for partial matches)
-        # This helps with "Boku no Hero Academia" vs "My Hero Academia"
-        if (normalized_anime and normalized_link and
-            (normalized_anime in normalized_link or normalized_link in normalized_anime)):
-            # Additional check: ensure they share significant words
-            words_anime = set(normalized_anime.split())
-            words_link = set(normalized_link.split())
-            # Remove common filler words
-            filler_words = {'the', 'a', 'an', 'and', 'or', 'of', 'to', 'in', 'is', 'are', 'was', 'were'}
-            words_anime -= filler_words
-            words_link -= filler_words
-
-            # If they share at least 60% of words, consider it a match
-            if words_anime and words_link:
-                intersection = len(words_anime & words_link)
-                union = len(words_anime | words_link)
-                if intersection / union >= 0.6:
-                    return normalize_9anime_url(link_url)
-
-    # Fallback: Create a 9anime search URL — prefer English title, fall back to Japanese
-    search_title = english_title or anime_name
-    if search_title:
-        return create_9anime_search_url(search_title)
-
-    return ""
 
 def load_data():
     """Load anime data and metadata"""
@@ -373,17 +294,10 @@ def load_data():
             with open(calendar_history_path, 'r', encoding='utf-8') as f:
                 calendar_history = normalize_anime_list(json.load(f))
 
-        # Load 9anime links
-        nine_anime_links = {}
-        nine_anime_path = 'data/9anime_links.json'
-        if os.path.exists(nine_anime_path):
-            with open(nine_anime_path, 'r', encoding='utf-8') as f:
-                nine_anime_links = json.load(f)
-
-        return anime_data, other_anime_sorted, metadata, upcoming_anime, manual_streaming_links, recently_finished_anime, calendar_history, nine_anime_links
+        return anime_data, other_anime_sorted, metadata, upcoming_anime, manual_streaming_links, recently_finished_anime, calendar_history
     except FileNotFoundError as e:
         print(f"Data file not found: {e}")
-        return [], [], {}, [], {}, [], [], {}
+        return [], [], {}, [], {}, [], []
 
 def get_season_icon(season):
     """Get icon asset name for a given season."""
@@ -423,7 +337,7 @@ def filter_recently_finished(anime_list, today_date, days=14):
 
 def generate_html():
     """Generate static HTML file"""
-    anime_data, other_anime_sorted, metadata, upcoming_anime, manual_streaming_links, recently_finished_anime, calendar_history, nine_anime_links = load_data()
+    anime_data, other_anime_sorted, metadata, upcoming_anime, manual_streaming_links, recently_finished_anime, calendar_history = load_data()
     today_date = metadata.get('today_date', datetime.now().strftime('%Y-%m-%d'))
     airing_today = datetime.strptime(today_date, '%Y-%m-%d').date()
     # Apply the same rule to saved snapshots, including after a failed API refresh.
@@ -442,15 +356,6 @@ def generate_html():
         print("No anime data found")
         return
 
-    # Build a map of anime_id -> 9anime URL for use in JS modal
-    nine_anime_by_id = {}
-    for anime in anime_data + other_anime_sorted + recently_finished_anime:
-        aid = anime.get('id')
-        if aid:
-            url = find_9anime_link(anime.get('name', ''), anime.get('english_title', ''), nine_anime_links)
-            if url:
-                nine_anime_by_id[str(aid)] = url
-
     for anime in anime_data + other_anime_sorted + recently_finished_anime + upcoming_anime:
         anime['continuation_badges'] = get_continuation_badges(anime, datetime.strptime(today_date, '%Y-%m-%d').date())
     tomorrow_date = metadata.get('tomorrow_date', (datetime.now() + timedelta(days=1)).strftime('%Y-%m-%d'))
@@ -464,7 +369,7 @@ def generate_html():
             custom_links = json.load(f)
 
     recent_days = build_recent_days(calendar_history, anime_data + other_anime_sorted + recently_finished_anime, today_date)
-    recent_days_html = build_recent_days_ui(recent_days, season_rankings, manual_streaming_links, custom_links, nine_anime_links)
+    recent_days_html = build_recent_days_ui(recent_days, season_rankings, manual_streaming_links, custom_links)
     
     html_content = f"""<!DOCTYPE html>
 <html lang="en">
@@ -574,21 +479,12 @@ def generate_html():
             if anime.get('english_title'):
                 html_content += f"""                                <div class="anime-english-title">{anime['english_title']}</div>"""
 
-            # Check if 9anime link exists for Today's section
-            nine_anime_url = find_9anime_link(anime['name'], anime.get('english_title'), nine_anime_links)
-            nine_anime_button = ''
-            if nine_anime_url:
-                nine_anime_button = f"""
-                                    <a href="{nine_anime_url}" target="_blank" class="nine-anime-btn">
-                                        9anime
-                                    </a>"""
-
             html_content += f"""                                <h3 class="anime-title">{anime['name']}</h3>
                                 <div class="episode-info">
                                     <span class="episode-badge">Episode {anime['episode']}</span>
                                     <a href="{custom_link}" target="_blank" class="main-link-btn">
                                         {link_domain}
-                                    </a>{nine_anime_button}
+                                    </a>{ANIWAVE_BUTTON}
                                 </div>
                             </div>
                         </div>"""
@@ -660,21 +556,12 @@ def generate_html():
             if anime.get('english_title'):
                 html_content += f"""                                <div class="anime-english-title">{anime['english_title']}</div>"""
 
-            # Check if 9anime link exists for Tomorrow's section
-            nine_anime_url = find_9anime_link(anime['name'], anime.get('english_title'), nine_anime_links)
-            nine_anime_button = ''
-            if nine_anime_url:
-                nine_anime_button = f"""
-                                    <a href="{nine_anime_url}" target="_blank" class="nine-anime-btn">
-                                        9anime
-                                    </a>"""
-
             html_content += f"""                                <h3 class="anime-title">{anime['name']}</h3>
                                 <div class="episode-info">
                                     <span class="episode-badge">Episode {anime['episode']}</span>
                                     <a href="{custom_link}" target="_blank" class="main-link-btn">
                                         {link_domain}
-                                    </a>{nine_anime_button}
+                                    </a>{ANIWAVE_BUTTON}
                                 </div>
                             </div>
                         </div>"""
@@ -760,21 +647,12 @@ def generate_html():
                 release_date_display = anime.get('release_date', 'Ongoing')
                 episode_display = f"Episode {anime['episode']}"
 
-            # Check if 9anime link exists for Other Anime section
-            nine_anime_url = find_9anime_link(anime['name'], anime.get('english_title'), nine_anime_links)
-            nine_anime_button = ''
-            if nine_anime_url:
-                nine_anime_button = f"""
-                                    <a href="{nine_anime_url}" target="_blank" class="nine-anime-btn">
-                                        9anime
-                                    </a>"""
-
             html_content += f"""                                <h3 class="anime-title">{anime['name']}</h3>
                                 <div class="episode-info">
                                     <span class="episode-badge">{episode_display}</span>
                                     <a href="{custom_link}" target="_blank" class="main-link-btn">
                                         {link_domain}
-                                    </a>{nine_anime_button}
+                                    </a>{ANIWAVE_BUTTON}
                                     <span class="release-date">{release_date_display}</span>
                                 </div>
                             </div>
@@ -849,21 +727,12 @@ def generate_html():
             if anime.get('english_title'):
                 html_content += f"""                                <div class="anime-english-title">{anime['english_title']}</div>"""
 
-            # Check if 9anime link exists for Recently Finished section
-            nine_anime_url = find_9anime_link(anime['name'], anime.get('english_title'), nine_anime_links)
-            nine_anime_button = ''
-            if nine_anime_url:
-                nine_anime_button = f"""
-                                    <a href="{nine_anime_url}" target="_blank" class="nine-anime-btn">
-                                        9anime
-                                    </a>"""
-
             html_content += f"""                                <h3 class="anime-title">{anime['name']}</h3>
                                 <div class="episode-info">
                                     <span class="episode-badge">Total: {total_episodes} Episodes</span>
                                     <a href="{custom_link}" target="_blank" class="main-link-btn">
                                         {link_domain}
-                                    </a>{nine_anime_button}
+                                    </a>{ANIWAVE_BUTTON}
                                     <span class="release-date">{end_date_display}</span>
                                 </div>
                             </div>
@@ -914,21 +783,12 @@ def generate_html():
             if anime.get('english_title'):
                 html_content += f"""                                <div class="anime-english-title">{anime['english_title']}</div>"""
 
-            # Check if 9anime link exists for Upcoming Anime section
-            nine_anime_url = find_9anime_link(anime['name'], anime.get('english_title'), nine_anime_links)
-            nine_anime_button = ''
-            if nine_anime_url:
-                nine_anime_button = f"""
-                                    <a href="{nine_anime_url}" target="_blank" class="nine-anime-btn">
-                                        9anime
-                                    </a>"""
-
             html_content += f"""                                <h3 class="anime-title">{anime['name']}</h3>
                                 <div class="episode-info">
                                     <span class="episode-badge">Episode 1</span>
                                     <a href="{anime['site_url']}" target="_blank" class="main-link-btn">
                                         anilist.co
-                                    </a>{nine_anime_button}
+                                    </a>{ANIWAVE_BUTTON}
                                     <span class="release-date">{anime.get('release_date', 'TBD')}</span>
                                 </div>
                                 <div class="anime-details">
@@ -1006,11 +866,11 @@ def generate_html():
             window.otherAnime = """ + json.dumps(other_anime_sorted) + """;
             window.recentlyFinished = """ + json.dumps(recently_finished_anime) + """;
             window.calendarHistory = """ + json.dumps(calendar_history) + """;
-            window.nineAnimeUrls = """ + json.dumps(nine_anime_by_id) + """;
             window.customLinks = """ + json.dumps(custom_links) + """;
             window.todayDate = \"""" + today_date + """\";
             window.tomorrowDate = \"""" + tomorrow_date + """\";
         </script>
+        <script src="js/aniwave.js"></script>
         <script src="js/favorites.js"></script>
         <script src="js/script.js"></script>
         <script src="js/season-countdown.js"></script>

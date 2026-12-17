@@ -1,4 +1,13 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Resolve titles before table view moves the links out of the card info.
+    document.querySelectorAll('.anime-card .aniwave-btn').forEach(link => {
+        const card = link.closest('.anime-card');
+        link.href = aniWaveUrl({
+            english_title: card.querySelector('.anime-english-title')?.textContent,
+            name: card.querySelector('.anime-title')?.textContent
+        });
+    });
+
     // Cookie management functions
     function getCookie(name) {
         const value = `; ${document.cookie}`;
@@ -206,7 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const episodeBadge = episodeInfo?.querySelector('.episode-badge');
             const directLinks = [
                 episodeInfo?.querySelector('.main-link-btn'),
-                episodeInfo?.querySelector('.nine-anime-btn')
+                episodeInfo?.querySelector('.aniwave-btn')
             ].filter(Boolean);
             const providerLinks = Array.from(
                 card.querySelectorAll('.streaming-links-overlay .streaming-link')
@@ -640,7 +649,6 @@ document.addEventListener('DOMContentLoaded', () => {
     function showAnimeModal(anime) {
         const customLink = window.customLinks[anime.name] || anime.site_url;
         const isFavorite = favorites.has(anime.id);
-        const nineAnimeUrl = window.nineAnimeUrls && window.nineAnimeUrls[anime.id.toString()];
         const streamingLinks = getStreamingLinks(anime);
 
         const linkDomain = new URL(customLink).hostname;
@@ -667,7 +675,7 @@ document.addEventListener('DOMContentLoaded', () => {
                             <button class="modal-main-link" onclick="window.open('${customLink}', '_blank')">
                                 ${linkDomain}
                             </button>
-                            ${nineAnimeUrl ? `<a href="${nineAnimeUrl}" target="_blank" class="nine-anime-btn modal-nine-anime-btn">9anime</a>` : ''}
+                            <a href="${aniWaveUrl(anime)}" target="_blank" rel="noopener noreferrer" class="aniwave-btn">AniWave</a>
                         </div>
                         <div class="modal-streaming-links">
                             ${streamingLinks.map(link => `
@@ -899,7 +907,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 e.target.closest('.streaming-links') ||
                 e.target.closest('.streaming-links-overlay') ||
                 e.target.closest('.main-link-btn') ||
-                e.target.closest('.nine-anime-btn') ||
+                e.target.closest('.aniwave-btn') ||
                 e.target.closest('.trailer-play-btn') ||
                 e.target.closest('.trailer-close-btn') ||
                 e.target.closest('.trailer-frame') ||
