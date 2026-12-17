@@ -3,3 +3,5 @@
 /__pycache__
 /__pycache__
 /scripts/__pycache__
+scripts/fetch_anime_data.py
+scripts/test_fetch_failures.py
