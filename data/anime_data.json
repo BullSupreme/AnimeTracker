@@ -553,8 +553,8 @@
     "english_title": "Tokyo Revengers: War of the Three Titans Arc",
     "episode": 12,
     "release_date": "2026-12-18",
-    "next_airing_date": "2026-12-18",
-    "next_episode_number": 12,
+    "next_airing_date": "2026-12-25",
+    "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
     "trailer": {
       "id": "Nm21TTXUkf4",
@@ -640,7 +640,7 @@
     "tags": [
       {
         "name": "Nudity",
-        "rank": 13
+        "rank": 17
       }
     ],
     "prequels": [],
@@ -1503,7 +1503,7 @@
     "name": "Tougen Anki: Nikko・Kegon no Taki-hen",
     "english_title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
     "episode": 12,
-    "release_date": "2026-12-18",
+    "release_date": null,
     "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204650-cAQOzQ84Lwk8.png",
@@ -1514,7 +1514,7 @@
     },
     "site_url": "https://anilist.co/anime/204650",
     "start_date": "2026-10-02",
-    "end_date": null,
+    "end_date": "2026-12-18",
     "streaming_links": [
       {
         "site": "YouTube",
@@ -1539,7 +1539,7 @@
     ],
     "popularity": 25299,
     "anilist_score": 73,
-    "recently_finished": false,
+    "recently_finished": true,
     "genres": [
       "Action",
       "Mystery",
@@ -1561,7 +1561,7 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING",
+    "status": "FINISHED",
     "popularity_rank": 31
   },
   {
@@ -2071,8 +2071,8 @@
     "name": "Uchi no Otouto-domo ga Sumimasen",
     "english_title": "Please Excuse My Younger Brothers",
     "episode": 24,
-    "release_date": null,
-    "next_airing_date": "2026-12-18",
+    "release_date": "2026-12-18",
+    "next_airing_date": null,
     "next_episode_number": 24,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203490-YQXiymUiDQNA.jpg",
     "trailer": {
@@ -2082,7 +2082,7 @@
     },
     "site_url": "https://anilist.co/anime/203490",
     "start_date": "2026-07-04",
-    "end_date": null,
+    "end_date": "2026-12-19",
     "streaming_links": [
       {
         "site": "Crunchyroll",
@@ -2103,7 +2103,7 @@
     "prequels": [],
     "season": "SUMMER",
     "season_year": 2026,
-    "status": "RELEASING",
+    "status": "FINISHED",
     "popularity_rank": 43
   },
   {
@@ -2266,7 +2266,7 @@
     },
     "site_url": "https://anilist.co/anime/209499",
     "start_date": "2026-10-04",
-    "end_date": null,
+    "end_date": "2026-12-20",
     "streaming_links": [
       {
         "site": "Prime Video",
