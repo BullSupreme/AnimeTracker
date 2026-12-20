@@ -937,7 +937,7 @@
     "tags": [
       {
         "name": "Nudity",
-        "rank": 82
+        "rank": 81
       }
     ],
     "prequels": [],
@@ -1243,7 +1243,7 @@
     "english_title": "I'm Dating a Dark Summoner",
     "episode": 8,
     "release_date": "2026-11-22",
-    "next_airing_date": "2026-12-20",
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208025-JKvqWNr8rz8l.jpg",
     "trailer": {
@@ -1261,7 +1261,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 36213,
+    "popularity": 36303,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 17,
@@ -1285,7 +1285,7 @@
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 213658,
@@ -1315,7 +1315,7 @@
     "popularity": 5515,
     "anilist_score": 83,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 55,
     "genres": [
       "Sports"
     ],
@@ -1344,8 +1344,8 @@
     "english_title": "Dragon Ball Super: Beerus",
     "episode": 7,
     "release_date": "2026-11-22",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
     "trailer": {
       "id": "CFgEL7ei8VE",
@@ -1421,8 +1421,8 @@
     "english_title": "HOTEL INHUMANS Season 2",
     "episode": 8,
     "release_date": "2026-11-22",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 12,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
     "trailer": null,
     "site_url": "https://anilist.co/anime/199426",
@@ -1443,7 +1443,7 @@
     "popularity": 4299,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 59,
+    "popularity_rank": 58,
     "genres": [
       "Action",
       "Drama"
@@ -1514,7 +1514,7 @@
     "english_title": "My Girlfriend's Friend",
     "episode": 8,
     "release_date": "2026-11-22",
-    "next_airing_date": "2026-12-20",
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211877-yWQ2r7XmWvG6.jpg",
     "trailer": {
@@ -1532,8 +1532,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 16368,
-    "anilist_score": 48,
+    "popularity": 16469,
+    "anilist_score": 47,
     "recently_finished": false,
     "popularity_rank": 41,
     "genres": [
@@ -1551,7 +1551,7 @@
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 202250,
@@ -1747,8 +1747,8 @@
     "english_title": "Full Clearing Another World under a Goddess with Zero Believers",
     "episode": 7,
     "release_date": "2026-11-22",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
     "trailer": {
       "id": "qlMB8vSpLzc",
@@ -1976,7 +1976,7 @@
     },
     "site_url": "https://anilist.co/anime/213657",
     "start_date": "2026-10-11",
-    "end_date": null,
+    "end_date": "2026-12-27",
     "streaming_links": [
       {
         "site": "Hulu",
@@ -2445,7 +2445,7 @@
     "popularity": 3958,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 61,
+    "popularity_rank": 60,
     "genres": [
       "Mecha",
       "Sci-Fi"
@@ -2711,7 +2711,7 @@
     "popularity": 4085,
     "anilist_score": 49,
     "recently_finished": false,
-    "popularity_rank": 60,
+    "popularity_rank": 59,
     "genres": [
       "Action",
       "Mecha"
@@ -3103,7 +3103,7 @@
     "popularity": 4412,
     "anilist_score": 75,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 57,
     "genres": [
       "Comedy"
     ],
@@ -3252,7 +3252,7 @@
     "popularity": 4907,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 57,
+    "popularity_rank": 56,
     "genres": [
       "Slice of Life"
     ],
@@ -4246,7 +4246,7 @@
     "tags": [
       {
         "name": "Nudity",
-        "rank": 82
+        "rank": 81
       }
     ],
     "prequels": [],
@@ -4552,7 +4552,7 @@
     "english_title": "I'm Dating a Dark Summoner",
     "episode": 9,
     "release_date": "2026-11-29",
-    "next_airing_date": "2026-12-20",
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208025-JKvqWNr8rz8l.jpg",
     "trailer": {
@@ -4570,7 +4570,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 36213,
+    "popularity": 36303,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 17,
@@ -4594,7 +4594,7 @@
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 213658,
@@ -4624,7 +4624,7 @@
     "popularity": 5515,
     "anilist_score": 83,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 55,
     "genres": [
       "Sports"
     ],
@@ -4653,8 +4653,8 @@
     "english_title": "Dragon Ball Super: Beerus",
     "episode": 8,
     "release_date": "2026-11-29",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
     "trailer": {
       "id": "CFgEL7ei8VE",
@@ -4730,8 +4730,8 @@
     "english_title": "HOTEL INHUMANS Season 2",
     "episode": 9,
     "release_date": "2026-11-29",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 12,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
     "trailer": null,
     "site_url": "https://anilist.co/anime/199426",
@@ -4752,7 +4752,7 @@
     "popularity": 4299,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 59,
+    "popularity_rank": 58,
     "genres": [
       "Action",
       "Drama"
@@ -4823,7 +4823,7 @@
     "english_title": "My Girlfriend's Friend",
     "episode": 9,
     "release_date": "2026-11-29",
-    "next_airing_date": "2026-12-20",
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211877-yWQ2r7XmWvG6.jpg",
     "trailer": {
@@ -4841,8 +4841,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 16368,
-    "anilist_score": 48,
+    "popularity": 16469,
+    "anilist_score": 47,
     "recently_finished": false,
     "popularity_rank": 41,
     "genres": [
@@ -4860,7 +4860,7 @@
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 202250,
@@ -5056,8 +5056,8 @@
     "english_title": "Full Clearing Another World under a Goddess with Zero Believers",
     "episode": 8,
     "release_date": "2026-11-29",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
     "trailer": {
       "id": "qlMB8vSpLzc",
@@ -5285,7 +5285,7 @@
     },
     "site_url": "https://anilist.co/anime/213657",
     "start_date": "2026-10-11",
-    "end_date": null,
+    "end_date": "2026-12-27",
     "streaming_links": [
       {
         "site": "Hulu",
@@ -5754,7 +5754,7 @@
     "popularity": 3958,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 61,
+    "popularity_rank": 60,
     "genres": [
       "Mecha",
       "Sci-Fi"
@@ -6020,7 +6020,7 @@
     "popularity": 4085,
     "anilist_score": 49,
     "recently_finished": false,
-    "popularity_rank": 60,
+    "popularity_rank": 59,
     "genres": [
       "Action",
       "Mecha"
@@ -6412,7 +6412,7 @@
     "popularity": 4412,
     "anilist_score": 75,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 57,
     "genres": [
       "Comedy"
     ],
@@ -6561,7 +6561,7 @@
     "popularity": 4907,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 57,
+    "popularity_rank": 56,
     "genres": [
       "Slice of Life"
     ],
@@ -7450,7 +7450,7 @@
     "tags": [
       {
         "name": "Nudity",
-        "rank": 82
+        "rank": 81
       }
     ],
     "prequels": [],
@@ -7756,7 +7756,7 @@
     "english_title": "I'm Dating a Dark Summoner",
     "episode": 10,
     "release_date": "2026-12-06",
-    "next_airing_date": "2026-12-20",
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208025-JKvqWNr8rz8l.jpg",
     "trailer": {
@@ -7774,7 +7774,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 36213,
+    "popularity": 36303,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 17,
@@ -7798,7 +7798,7 @@
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 213658,
@@ -7828,7 +7828,7 @@
     "popularity": 5515,
     "anilist_score": 83,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 55,
     "genres": [
       "Sports"
     ],
@@ -7857,8 +7857,8 @@
     "english_title": "Dragon Ball Super: Beerus",
     "episode": 9,
     "release_date": "2026-12-06",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
     "trailer": {
       "id": "CFgEL7ei8VE",
@@ -7934,8 +7934,8 @@
     "english_title": "HOTEL INHUMANS Season 2",
     "episode": 10,
     "release_date": "2026-12-06",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 12,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
     "trailer": null,
     "site_url": "https://anilist.co/anime/199426",
@@ -7956,7 +7956,7 @@
     "popularity": 4299,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 59,
+    "popularity_rank": 58,
     "genres": [
       "Action",
       "Drama"
@@ -8027,7 +8027,7 @@
     "english_title": "My Girlfriend's Friend",
     "episode": 10,
     "release_date": "2026-12-06",
-    "next_airing_date": "2026-12-20",
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211877-yWQ2r7XmWvG6.jpg",
     "trailer": {
@@ -8045,8 +8045,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 16368,
-    "anilist_score": 48,
+    "popularity": 16469,
+    "anilist_score": 47,
     "recently_finished": false,
     "popularity_rank": 41,
     "genres": [
@@ -8064,7 +8064,7 @@
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 202250,
@@ -8260,8 +8260,8 @@
     "english_title": "Full Clearing Another World under a Goddess with Zero Believers",
     "episode": 9,
     "release_date": "2026-12-06",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
     "trailer": {
       "id": "qlMB8vSpLzc",
@@ -8489,7 +8489,7 @@
     },
     "site_url": "https://anilist.co/anime/213657",
     "start_date": "2026-10-11",
-    "end_date": null,
+    "end_date": "2026-12-27",
     "streaming_links": [
       {
         "site": "Hulu",
@@ -8958,7 +8958,7 @@
     "popularity": 3958,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 61,
+    "popularity_rank": 60,
     "genres": [
       "Mecha",
       "Sci-Fi"
@@ -9224,7 +9224,7 @@
     "popularity": 4085,
     "anilist_score": 49,
     "recently_finished": false,
-    "popularity_rank": 60,
+    "popularity_rank": 59,
     "genres": [
       "Action",
       "Mecha"
@@ -9569,7 +9569,7 @@
     "popularity": 4412,
     "anilist_score": 75,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 57,
     "genres": [
       "Comedy"
     ],
@@ -9718,7 +9718,7 @@
     "popularity": 4907,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 57,
+    "popularity_rank": 56,
     "genres": [
       "Slice of Life"
     ],
@@ -10607,7 +10607,7 @@
     "tags": [
       {
         "name": "Nudity",
-        "rank": 82
+        "rank": 81
       }
     ],
     "prequels": [],
@@ -10856,7 +10856,7 @@
     "english_title": "I'm Dating a Dark Summoner",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-20",
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208025-JKvqWNr8rz8l.jpg",
     "trailer": {
@@ -10874,7 +10874,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 36213,
+    "popularity": 36303,
     "anilist_score": 66,
     "recently_finished": false,
     "popularity_rank": 17,
@@ -10898,7 +10898,7 @@
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 213658,
@@ -10928,7 +10928,7 @@
     "popularity": 5515,
     "anilist_score": 83,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 55,
     "genres": [
       "Sports"
     ],
@@ -10957,8 +10957,8 @@
     "english_title": "Dragon Ball Super: Beerus",
     "episode": 10,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
     "trailer": {
       "id": "CFgEL7ei8VE",
@@ -11034,8 +11034,8 @@
     "english_title": "HOTEL INHUMANS Season 2",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 12,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
     "trailer": null,
     "site_url": "https://anilist.co/anime/199426",
@@ -11056,7 +11056,7 @@
     "popularity": 4299,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 59,
+    "popularity_rank": 58,
     "genres": [
       "Action",
       "Drama"
@@ -11127,7 +11127,7 @@
     "english_title": "My Girlfriend's Friend",
     "episode": 11,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-20",
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211877-yWQ2r7XmWvG6.jpg",
     "trailer": {
@@ -11145,8 +11145,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 16368,
-    "anilist_score": 48,
+    "popularity": 16469,
+    "anilist_score": 47,
     "recently_finished": false,
     "popularity_rank": 41,
     "genres": [
@@ -11164,7 +11164,7 @@
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 202250,
@@ -11360,8 +11360,8 @@
     "english_title": "Full Clearing Another World under a Goddess with Zero Believers",
     "episode": 10,
     "release_date": "2026-12-13",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
     "trailer": {
       "id": "qlMB8vSpLzc",
@@ -11491,7 +11491,7 @@
     },
     "site_url": "https://anilist.co/anime/213657",
     "start_date": "2026-10-11",
-    "end_date": null,
+    "end_date": "2026-12-27",
     "streaming_links": [
       {
         "site": "Hulu",
@@ -11960,7 +11960,7 @@
     "popularity": 3958,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 61,
+    "popularity_rank": 60,
     "genres": [
       "Mecha",
       "Sci-Fi"
@@ -12183,7 +12183,7 @@
     "popularity": 4085,
     "anilist_score": 49,
     "recently_finished": false,
-    "popularity_rank": 60,
+    "popularity_rank": 59,
     "genres": [
       "Action",
       "Mecha"
@@ -12421,7 +12421,7 @@
     "popularity": 4412,
     "anilist_score": 75,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 57,
     "genres": [
       "Comedy"
     ],
@@ -12570,7 +12570,7 @@
     "popularity": 4907,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 57,
+    "popularity_rank": 56,
     "genres": [
       "Slice of Life"
     ],
@@ -13403,7 +13403,7 @@
     "tags": [
       {
         "name": "Nudity",
-        "rank": 82
+        "rank": 81
       }
     ],
     "prequels": [],
@@ -13545,6 +13545,57 @@
     "status": "RELEASING"
   },
   {
+    "id": 208025,
+    "mal_id": 63509,
+    "name": "Dark Summoner to Dekiteiru",
+    "english_title": "I'm Dating a Dark Summoner",
+    "episode": 12,
+    "release_date": "2026-12-20",
+    "next_airing_date": null,
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208025-JKvqWNr8rz8l.jpg",
+    "trailer": {
+      "id": "-YCols5lYow",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/-YCols5lYow/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/208025",
+    "start_date": "2026-10-05",
+    "end_date": "2026-12-21",
+    "streaming_links": [
+      {
+        "site": "HIDIVE",
+        "url": "https://www.hidive.com/season/39541",
+        "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
+      }
+    ],
+    "popularity": 36303,
+    "anilist_score": 66,
+    "recently_finished": false,
+    "popularity_rank": 17,
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 93
+      },
+      {
+        "name": "Hypersexuality",
+        "rank": 75
+      }
+    ],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED"
+  },
+  {
     "id": 213658,
     "mal_id": 64505,
     "name": "Diamond no Ace act II: Second Season Part 2",
@@ -13572,7 +13623,7 @@
     "popularity": 5515,
     "anilist_score": 83,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 55,
     "genres": [
       "Sports"
     ],
@@ -13601,8 +13652,8 @@
     "english_title": "Dragon Ball Super: Beerus",
     "episode": 11,
     "release_date": "2026-12-20",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
     "trailer": {
       "id": "CFgEL7ei8VE",
@@ -13678,8 +13729,8 @@
     "english_title": "HOTEL INHUMANS Season 2",
     "episode": 12,
     "release_date": "2026-12-20",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 12,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
     "trailer": null,
     "site_url": "https://anilist.co/anime/199426",
@@ -13700,7 +13751,7 @@
     "popularity": 4299,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 59,
+    "popularity_rank": 58,
     "genres": [
       "Action",
       "Drama"
@@ -13763,6 +13814,52 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING"
+  },
+  {
+    "id": 211877,
+    "mal_id": 64131,
+    "name": "Kanojo no Tomodachi",
+    "english_title": "My Girlfriend's Friend",
+    "episode": 12,
+    "release_date": "2026-12-20",
+    "next_airing_date": null,
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211877-yWQ2r7XmWvG6.jpg",
+    "trailer": {
+      "id": "E-stx_wwVSs",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/E-stx_wwVSs/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/211877",
+    "start_date": "2026-10-05",
+    "end_date": "2026-12-21",
+    "streaming_links": [
+      {
+        "site": "OceanVeil",
+        "url": "https://oceanveil.net/",
+        "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
+      }
+    ],
+    "popularity": 16469,
+    "anilist_score": 47,
+    "recently_finished": false,
+    "popularity_rank": 41,
+    "genres": [
+      "Drama",
+      "Ecchi",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 92
+      }
+    ],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED"
   },
   {
     "id": 186541,
@@ -13860,8 +13957,8 @@
     "english_title": "Full Clearing Another World under a Goddess with Zero Believers",
     "episode": 11,
     "release_date": "2026-12-20",
-    "next_airing_date": "2026-12-20",
-    "next_episode_number": 11,
+    "next_airing_date": "2026-12-27",
+    "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
     "trailer": {
       "id": "qlMB8vSpLzc",
@@ -13991,7 +14088,7 @@
     },
     "site_url": "https://anilist.co/anime/213657",
     "start_date": "2026-10-11",
-    "end_date": null,
+    "end_date": "2026-12-27",
     "streaming_links": [
       {
         "site": "Hulu",
