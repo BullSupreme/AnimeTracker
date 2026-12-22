@@ -1,296 +1,5 @@
 [
   {
-    "id": 207329,
-    "mal_id": 63431,
-    "name": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-    "english_title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-    "episode": 12,
-    "release_date": "2026-12-23",
-    "next_airing_date": "2026-12-22",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
-    "trailer": {
-      "id": "BJXBr_aFF8s",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/BJXBr_aFF8s/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/207329",
-    "start_date": "2026-10-07",
-    "end_date": "2026-12-23",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00384016/",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLcCDyXGi-y_w",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 64335,
-    "anilist_score": 73,
-    "recently_finished": false,
-    "genres": [
-      "Adventure",
-      "Comedy",
-      "Fantasy",
-      "Slice of Life"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 8
-  },
-  {
-    "id": 172192,
-    "mal_id": 57612,
-    "name": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-    "english_title": "A Returner's Magic Should be Special Season 2",
-    "episode": 12,
-    "release_date": "2026-12-23",
-    "next_airing_date": "2026-12-23",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
-    "trailer": {
-      "id": "YBWOrQCB9r0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/YBWOrQCB9r0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/172192",
-    "start_date": "2026-10-08",
-    "end_date": "2026-12-24",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 40380,
-    "anilist_score": 69,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 163142,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Kikansha no Mahou wa Tokubetsu desu",
-          "english": "A Returner's Magic Should Be Special"
-        },
-        "season": "FALL",
-        "seasonYear": 2023
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 14
-  },
-  {
-    "id": 152677,
-    "mal_id": 52480,
-    "name": "Tantei wa Mou, Shindeiru. Season 2",
-    "english_title": "The Detective Is Already Dead Season 2",
-    "episode": 12,
-    "release_date": "2026-12-23",
-    "next_airing_date": "2026-12-23",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-    "trailer": {
-      "id": "8AnNxEp733c",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/8AnNxEp733c/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/152677",
-    "start_date": "2026-10-07",
-    "end_date": "2026-12-30",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 28946,
-    "anilist_score": 69,
-    "recently_finished": false,
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Mystery",
-      "Romance",
-      "Supernatural"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 128712,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Tantei wa Mou, Shindeiru.",
-          "english": "The Detective Is Already Dead"
-        },
-        "season": "SUMMER",
-        "seasonYear": 2021
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 25
-  },
-  {
-    "id": 211778,
-    "mal_id": 64084,
-    "name": "Sekai Saikyou no Majo, Hajimemashita",
-    "english_title": "The World's Strongest Witch",
-    "episode": 12,
-    "release_date": "2026-12-23",
-    "next_airing_date": "2026-12-23",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
-    "trailer": {
-      "id": "snJZD9vxfHY",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/snJZD9vxfHY/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/211778",
-    "start_date": "2026-10-07",
-    "end_date": "2026-12-23",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 28089,
-    "anilist_score": 71,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Comedy",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 26
-  },
-  {
-    "id": 176314,
-    "mal_id": 58518,
-    "name": "Sasaki to Pii-chan Season 2",
-    "english_title": "Sasaki and Peeps Season 2",
-    "episode": 12,
-    "release_date": "2026-12-23",
-    "next_airing_date": "2026-12-23",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
-    "trailer": {
-      "id": "gY0hpk9E7p8",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/gY0hpk9E7p8/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/176314",
-    "start_date": "2026-10-07",
-    "end_date": "2026-12-23",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 18159,
-    "anilist_score": 70,
-    "recently_finished": false,
-    "genres": [
-      "Comedy",
-      "Fantasy",
-      "Mahou Shoujo"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 152682,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Sasaki to Pii-chan",
-          "english": "Sasaki and Peeps"
-        },
-        "season": "WINTER",
-        "seasonYear": 2024
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 39
-  },
-  {
-    "id": 213068,
-    "mal_id": 64344,
-    "name": "Juuou Mujin Dandivine",
-    "english_title": "Dandivine",
-    "episode": 12,
-    "release_date": "2026-12-23",
-    "next_airing_date": "2026-12-23",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213068-aFSedkY5bQ4m.png",
-    "trailer": {
-      "id": "ihJfkOT_0wU",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/ihJfkOT_0wU/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/213068",
-    "start_date": "2026-10-08",
-    "end_date": "2026-12-29",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00385792/dandivine",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 4094,
-    "anilist_score": 49,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Mecha"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 59
-  },
-  {
     "id": 213805,
     "mal_id": 64534,
     "name": "Koori no Jouheki 2nd Season",
@@ -315,7 +24,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 47892,
+    "popularity": 48147,
     "anilist_score": 84,
     "recently_finished": false,
     "genres": [
@@ -368,7 +77,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27301,
+    "popularity": 27370,
     "anilist_score": 65,
     "recently_finished": false,
     "genres": [
@@ -425,7 +134,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4913,
+    "popularity": 4930,
     "anilist_score": 61,
     "recently_finished": false,
     "genres": [
@@ -437,7 +146,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 56
+    "popularity_rank": 57
   },
   {
     "id": 188034,
@@ -458,7 +167,7 @@
     "start_date": "2026-10-08",
     "end_date": "2026-12-24",
     "streaming_links": [],
-    "popularity": 4416,
+    "popularity": 4424,
     "anilist_score": 75,
     "recently_finished": false,
     "genres": [
@@ -470,7 +179,186 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 57
+    "popularity_rank": 58
+  },
+  {
+    "id": 205909,
+    "mal_id": 63293,
+    "name": "Hotaru no Yomeiri",
+    "english_title": "Firefly Wedding",
+    "episode": 12,
+    "release_date": "2026-12-25",
+    "next_airing_date": "2026-12-25",
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+    "trailer": {
+      "id": "Ex9LrBK-7hk",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Ex9LrBK-7hk/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/205909",
+    "start_date": "2026-10-09",
+    "end_date": "2026-12-25",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383999",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 71484,
+    "anilist_score": 77,
+    "recently_finished": false,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 6
+  },
+  {
+    "id": 178083,
+    "mal_id": 59088,
+    "name": "Tokyo Revengers: Santen Sensou-hen",
+    "english_title": "Tokyo Revengers: War of the Three Titans Arc",
+    "episode": 13,
+    "release_date": "2026-12-25",
+    "next_airing_date": "2026-12-25",
+    "next_episode_number": 13,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
+    "trailer": {
+      "id": "Nm21TTXUkf4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Nm21TTXUkf4/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/178083",
+    "start_date": "2026-10-03",
+    "end_date": "2026-12-26",
+    "streaming_links": [
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/@animetoman",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      },
+      {
+        "site": "Hulu",
+        "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
+        "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
+      }
+    ],
+    "popularity": 44430,
+    "anilist_score": 78,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Drama",
+      "Romance",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 163329,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Tokyo Revengers: Tenjiku-hen",
+          "english": "Tokyo Revengers Season 2 Part 2"
+        },
+        "season": "FALL",
+        "seasonYear": 2023
+      }
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 12
+  },
+  {
+    "id": 186742,
+    "mal_id": 61014,
+    "name": "Toaru Anbu no ITEM",
+    "english_title": "A Certain Dark Item",
+    "episode": 11,
+    "release_date": "2026-12-25",
+    "next_airing_date": "2026-12-25",
+    "next_episode_number": 11,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186742-v7yfbefc8fuO.png",
+    "trailer": {
+      "id": "NNHxQJgZdbQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/NNHxQJgZdbQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/186742",
+    "start_date": "2026-10-09",
+    "end_date": "2026-12-25",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 20290,
+    "anilist_score": 66,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 37
+  },
+  {
+    "id": 203275,
+    "mal_id": 63045,
+    "name": "Demons' Crest",
+    "english_title": "Devils' Crest",
+    "episode": 9,
+    "release_date": "2026-12-25",
+    "next_airing_date": "2026-12-25",
+    "next_episode_number": 9,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+    "trailer": {
+      "id": "z_aHrTag3Ig",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/z_aHrTag3Ig/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/203275",
+    "start_date": "2026-11-06",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Prime Video",
+        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
+      }
+    ],
+    "popularity": 15739,
+    "anilist_score": 52,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 42
   },
   {
     "id": 195604,
@@ -497,7 +385,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 122560,
+    "popularity": 122914,
     "anilist_score": 88,
     "recently_finished": false,
     "genres": [
@@ -559,7 +447,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 82540,
+    "popularity": 82566,
     "anilist_score": 82,
     "recently_finished": false,
     "genres": [
@@ -575,46 +463,6 @@
     "season_year": 1996,
     "status": "RELEASING",
     "popularity_rank": 5
-  },
-  {
-    "id": 205909,
-    "mal_id": 63293,
-    "name": "Hotaru no Yomeiri",
-    "english_title": "Firefly Wedding",
-    "episode": 12,
-    "release_date": "2026-12-25",
-    "next_airing_date": "2026-12-25",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
-    "trailer": {
-      "id": "Ex9LrBK-7hk",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/Ex9LrBK-7hk/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/205909",
-    "start_date": "2026-10-09",
-    "end_date": "2026-12-25",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00383999",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 71074,
-    "anilist_score": 77,
-    "recently_finished": false,
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 6
   },
   {
     "id": 191656,
@@ -641,7 +489,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 67149,
+    "popularity": 67543,
     "anilist_score": 75,
     "recently_finished": false,
     "genres": [
@@ -653,7 +501,7 @@
     "tags": [
       {
         "name": "Nudity",
-        "rank": 81
+        "rank": 82
       }
     ],
     "prequels": [],
@@ -661,64 +509,6 @@
     "season_year": 2026,
     "status": "RELEASING",
     "popularity_rank": 7
-  },
-  {
-    "id": 178083,
-    "mal_id": 59088,
-    "name": "Tokyo Revengers: Santen Sensou-hen",
-    "english_title": "Tokyo Revengers: War of the Three Titans Arc",
-    "episode": 13,
-    "release_date": "2026-12-25",
-    "next_airing_date": "2026-12-25",
-    "next_episode_number": 13,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
-    "trailer": {
-      "id": "Nm21TTXUkf4",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/Nm21TTXUkf4/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/178083",
-    "start_date": "2026-10-03",
-    "end_date": "2026-12-26",
-    "streaming_links": [
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/@animetoman",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      },
-      {
-        "site": "Hulu",
-        "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
-        "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
-      }
-    ],
-    "popularity": 44330,
-    "anilist_score": 78,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Drama",
-      "Romance",
-      "Supernatural"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 163329,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Tokyo Revengers: Tenjiku-hen",
-          "english": "Tokyo Revengers Season 2 Part 2"
-        },
-        "season": "FALL",
-        "seasonYear": 2023
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 12
   },
   {
     "id": 195571,
@@ -745,7 +535,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 21472,
+    "popularity": 21559,
     "anilist_score": 67,
     "recently_finished": false,
     "genres": [
@@ -760,87 +550,6 @@
     "season_year": 2026,
     "status": "RELEASING",
     "popularity_rank": 35
-  },
-  {
-    "id": 186742,
-    "mal_id": 61014,
-    "name": "Toaru Anbu no ITEM",
-    "english_title": "A Certain Dark Item",
-    "episode": 11,
-    "release_date": "2026-12-25",
-    "next_airing_date": "2026-12-25",
-    "next_episode_number": 11,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186742-v7yfbefc8fuO.png",
-    "trailer": {
-      "id": "NNHxQJgZdbQ",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/NNHxQJgZdbQ/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/186742",
-    "start_date": "2026-10-09",
-    "end_date": "2026-12-25",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 20216,
-    "anilist_score": 66,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Sci-Fi"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 37
-  },
-  {
-    "id": 203275,
-    "mal_id": 63045,
-    "name": "Demons' Crest",
-    "english_title": "Devils' Crest",
-    "episode": 9,
-    "release_date": "2026-12-25",
-    "next_airing_date": "2026-12-25",
-    "next_episode_number": 9,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-    "trailer": {
-      "id": "z_aHrTag3Ig",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/z_aHrTag3Ig/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/203275",
-    "start_date": "2026-11-06",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Prime Video",
-        "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
-        "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
-      }
-    ],
-    "popularity": 15676,
-    "anilist_score": 52,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 42
   },
   {
     "id": 199007,
@@ -867,7 +576,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13778,
+    "popularity": 13814,
     "anilist_score": 58,
     "recently_finished": false,
     "genres": [
@@ -910,7 +619,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 8834,
+    "popularity": 8871,
     "anilist_score": 71,
     "recently_finished": false,
     "genres": [
@@ -947,7 +656,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 8390,
+    "popularity": 8420,
     "anilist_score": 52,
     "recently_finished": false,
     "genres": [
@@ -993,7 +702,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 83548,
+    "popularity": 83700,
     "anilist_score": 68,
     "recently_finished": false,
     "genres": [
@@ -1033,7 +742,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 59025,
+    "popularity": 59190,
     "anilist_score": 83,
     "recently_finished": false,
     "genres": [
@@ -1085,7 +794,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 37184,
+    "popularity": 37434,
     "anilist_score": 68,
     "recently_finished": false,
     "genres": [
@@ -1134,7 +843,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 35563,
+    "popularity": 35673,
     "anilist_score": 80,
     "recently_finished": false,
     "genres": [
@@ -1206,7 +915,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 31429,
+    "popularity": 31745,
     "anilist_score": 65,
     "recently_finished": false,
     "genres": [
@@ -1251,7 +960,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 12336,
+    "popularity": 12378,
     "anilist_score": 73,
     "recently_finished": false,
     "genres": [
@@ -1303,7 +1012,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5553,
+    "popularity": 5579,
     "anilist_score": 83,
     "recently_finished": false,
     "genres": [
@@ -1326,7 +1035,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 55
+    "popularity_rank": 56
   },
   {
     "id": 199426,
@@ -1354,8 +1063,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4321,
-    "anilist_score": 61,
+    "popularity": 4340,
+    "anilist_score": 62,
     "recently_finished": false,
     "genres": [
       "Action",
@@ -1378,6 +1087,47 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 58
+    "popularity_rank": 59
+  },
+  {
+    "id": 204011,
+    "mal_id": 63098,
+    "name": "PSYЯEN",
+    "english_title": "PSYREN",
+    "episode": 9,
+    "release_date": "2026-12-21",
+    "next_airing_date": "2026-12-28",
+    "next_episode_number": 10,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
+    "trailer": {
+      "id": "fmUpSXFbSK0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/fmUpSXFbSK0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/204011",
+    "start_date": "2026-10-05",
+    "end_date": "2026-12-28",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 27756,
+    "anilist_score": 69,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 29
   }
 ]
