@@ -185,7 +185,7 @@
     "popularity": 5579,
     "anilist_score": 83,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 55,
     "genres": [
       "Sports"
     ],
@@ -240,7 +240,7 @@
     "popularity": 35673,
     "anilist_score": 80,
     "recently_finished": false,
-    "popularity_rank": 18,
+    "popularity_rank": 17,
     "genres": [
       "Action",
       "Adventure",
@@ -313,7 +313,7 @@
     "popularity": 4340,
     "anilist_score": 62,
     "recently_finished": false,
-    "popularity_rank": 59,
+    "popularity_rank": 58,
     "genres": [
       "Action",
       "Drama"
@@ -497,7 +497,7 @@
     "popularity": 37434,
     "anilist_score": 68,
     "recently_finished": false,
-    "popularity_rank": 16,
+    "popularity_rank": 15,
     "genres": [
       "Action",
       "Comedy",
@@ -638,7 +638,7 @@
     "popularity": 31745,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 23,
+    "popularity_rank": 22,
     "genres": [
       "Adventure",
       "Fantasy"
@@ -862,7 +862,7 @@
     "popularity": 12378,
     "anilist_score": 73,
     "recently_finished": false,
-    "popularity_rank": 46,
+    "popularity_rank": 45,
     "genres": [
       "Action",
       "Comedy",
@@ -1119,7 +1119,7 @@
     "popularity": 27756,
     "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 29,
+    "popularity_rank": 28,
     "genres": [
       "Action",
       "Adventure",
@@ -1370,7 +1370,7 @@
     "popularity": 8732,
     "anilist_score": 57,
     "recently_finished": false,
-    "popularity_rank": 49,
+    "popularity_rank": 48,
     "genres": [
       "Action",
       "Adventure",
@@ -1554,6 +1554,51 @@
     "status": "FINISHED"
   },
   {
+    "id": 179876,
+    "mal_id": 59415,
+    "name": "DARK MACHINE: The Animation",
+    "english_title": "DARK MACHINE THE ANIMATION",
+    "episode": 7,
+    "release_date": "2026-11-25",
+    "next_airing_date": null,
+    "next_episode_number": 11,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179876-Wg62CAzp5WQ1.jpg",
+    "trailer": {
+      "id": "Tvvs_SlUYgA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Tvvs_SlUYgA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/179876",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/@DarkMachineGame",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      },
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383997/dark-machine-the-animation",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 3974,
+    "anilist_score": 53,
+    "recently_finished": false,
+    "popularity_rank": 60,
+    "genres": [
+      "Mecha",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING"
+  },
+  {
     "id": 213068,
     "mal_id": 64344,
     "name": "Juuou Mujin Dandivine",
@@ -1581,7 +1626,7 @@
     "popularity": 4105,
     "anilist_score": 49,
     "recently_finished": false,
-    "popularity_rank": 60,
+    "popularity_rank": 59,
     "genres": [
       "Action",
       "Mecha"
@@ -1719,8 +1764,8 @@
     ],
     "popularity": 18198,
     "anilist_score": 70,
-    "recently_finished": false,
-    "popularity_rank": 39,
+    "recently_finished": true,
+    "popularity_rank": 38,
     "genres": [
       "Comedy",
       "Fantasy",
@@ -1776,8 +1821,8 @@
     ],
     "popularity": 28192,
     "anilist_score": 71,
-    "recently_finished": false,
-    "popularity_rank": 27,
+    "recently_finished": true,
+    "popularity_rank": 26,
     "genres": [
       "Action",
       "Comedy",
@@ -1818,7 +1863,7 @@
     "popularity": 28982,
     "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 25,
+    "popularity_rank": 24,
     "genres": [
       "Comedy",
       "Drama",
@@ -1973,7 +2018,7 @@
     "popularity": 4424,
     "anilist_score": 75,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 57,
     "genres": [
       "Comedy"
     ],
@@ -2012,7 +2057,7 @@
     "popularity": 27370,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 30,
+    "popularity_rank": 29,
     "genres": [
       "Action",
       "Adventure",
@@ -2122,7 +2167,7 @@
     "popularity": 4930,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 57,
+    "popularity_rank": 56,
     "genres": [
       "Slice of Life"
     ],
@@ -2246,7 +2291,7 @@
     "popularity": 15739,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 42,
+    "popularity_rank": 41,
     "genres": [
       "Action",
       "Adventure",
@@ -2437,7 +2482,7 @@
     "popularity": 20290,
     "anilist_score": 66,
     "recently_finished": false,
-    "popularity_rank": 37,
+    "popularity_rank": 36,
     "genres": [
       "Action",
       "Sci-Fi"
@@ -2643,7 +2688,7 @@
     "popularity": 13814,
     "anilist_score": 58,
     "recently_finished": false,
-    "popularity_rank": 44,
+    "popularity_rank": 43,
     "genres": [
       "Action",
       "Comedy",
@@ -2830,7 +2875,7 @@
     "popularity": 8420,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 52,
+    "popularity_rank": 51,
     "genres": [
       "Horror",
       "Mystery",
@@ -2914,7 +2959,7 @@
     "popularity": 8871,
     "anilist_score": 71,
     "recently_finished": false,
-    "popularity_rank": 48,
+    "popularity_rank": 47,
     "genres": [
       "Drama",
       "Fantasy",
@@ -3152,7 +3197,7 @@
     "popularity": 21559,
     "anilist_score": 67,
     "recently_finished": false,
-    "popularity_rank": 35,
+    "popularity_rank": 34,
     "genres": [
       "Action",
       "Drama",
@@ -3494,7 +3539,7 @@
     "popularity": 5579,
     "anilist_score": 83,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 55,
     "genres": [
       "Sports"
     ],
@@ -3549,7 +3594,7 @@
     "popularity": 35673,
     "anilist_score": 80,
     "recently_finished": false,
-    "popularity_rank": 18,
+    "popularity_rank": 17,
     "genres": [
       "Action",
       "Adventure",
@@ -3622,7 +3667,7 @@
     "popularity": 4340,
     "anilist_score": 62,
     "recently_finished": false,
-    "popularity_rank": 59,
+    "popularity_rank": 58,
     "genres": [
       "Action",
       "Drama"
@@ -3806,7 +3851,7 @@
     "popularity": 37434,
     "anilist_score": 68,
     "recently_finished": false,
-    "popularity_rank": 16,
+    "popularity_rank": 15,
     "genres": [
       "Action",
       "Comedy",
@@ -3947,7 +3992,7 @@
     "popularity": 31745,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 23,
+    "popularity_rank": 22,
     "genres": [
       "Adventure",
       "Fantasy"
@@ -4171,7 +4216,7 @@
     "popularity": 12378,
     "anilist_score": 73,
     "recently_finished": false,
-    "popularity_rank": 46,
+    "popularity_rank": 45,
     "genres": [
       "Action",
       "Comedy",
@@ -4428,7 +4473,7 @@
     "popularity": 27756,
     "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 29,
+    "popularity_rank": 28,
     "genres": [
       "Action",
       "Adventure",
@@ -4679,7 +4724,7 @@
     "popularity": 8732,
     "anilist_score": 57,
     "recently_finished": false,
-    "popularity_rank": 49,
+    "popularity_rank": 48,
     "genres": [
       "Action",
       "Adventure",
@@ -4863,6 +4908,51 @@
     "status": "FINISHED"
   },
   {
+    "id": 179876,
+    "mal_id": 59415,
+    "name": "DARK MACHINE: The Animation",
+    "english_title": "DARK MACHINE THE ANIMATION",
+    "episode": 8,
+    "release_date": "2026-12-02",
+    "next_airing_date": null,
+    "next_episode_number": 11,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179876-Wg62CAzp5WQ1.jpg",
+    "trailer": {
+      "id": "Tvvs_SlUYgA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Tvvs_SlUYgA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/179876",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/@DarkMachineGame",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      },
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383997/dark-machine-the-animation",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 3974,
+    "anilist_score": 53,
+    "recently_finished": false,
+    "popularity_rank": 60,
+    "genres": [
+      "Mecha",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING"
+  },
+  {
     "id": 213068,
     "mal_id": 64344,
     "name": "Juuou Mujin Dandivine",
@@ -4890,7 +4980,7 @@
     "popularity": 4105,
     "anilist_score": 49,
     "recently_finished": false,
-    "popularity_rank": 60,
+    "popularity_rank": 59,
     "genres": [
       "Action",
       "Mecha"
@@ -5028,8 +5118,8 @@
     ],
     "popularity": 18198,
     "anilist_score": 70,
-    "recently_finished": false,
-    "popularity_rank": 39,
+    "recently_finished": true,
+    "popularity_rank": 38,
     "genres": [
       "Comedy",
       "Fantasy",
@@ -5085,8 +5175,8 @@
     ],
     "popularity": 28192,
     "anilist_score": 71,
-    "recently_finished": false,
-    "popularity_rank": 27,
+    "recently_finished": true,
+    "popularity_rank": 26,
     "genres": [
       "Action",
       "Comedy",
@@ -5127,7 +5217,7 @@
     "popularity": 28982,
     "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 25,
+    "popularity_rank": 24,
     "genres": [
       "Comedy",
       "Drama",
@@ -5282,7 +5372,7 @@
     "popularity": 4424,
     "anilist_score": 75,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 57,
     "genres": [
       "Comedy"
     ],
@@ -5321,7 +5411,7 @@
     "popularity": 27370,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 30,
+    "popularity_rank": 29,
     "genres": [
       "Action",
       "Adventure",
@@ -5431,7 +5521,7 @@
     "popularity": 4930,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 57,
+    "popularity_rank": 56,
     "genres": [
       "Slice of Life"
     ],
@@ -5555,7 +5645,7 @@
     "popularity": 15739,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 42,
+    "popularity_rank": 41,
     "genres": [
       "Action",
       "Adventure",
@@ -5692,7 +5782,7 @@
     "popularity": 20290,
     "anilist_score": 66,
     "recently_finished": false,
-    "popularity_rank": 37,
+    "popularity_rank": 36,
     "genres": [
       "Action",
       "Sci-Fi"
@@ -5898,7 +5988,7 @@
     "popularity": 13814,
     "anilist_score": 58,
     "recently_finished": false,
-    "popularity_rank": 44,
+    "popularity_rank": 43,
     "genres": [
       "Action",
       "Comedy",
@@ -6034,7 +6124,7 @@
     "popularity": 8420,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 52,
+    "popularity_rank": 51,
     "genres": [
       "Horror",
       "Mystery",
@@ -6118,7 +6208,7 @@
     "popularity": 8871,
     "anilist_score": 71,
     "recently_finished": false,
-    "popularity_rank": 48,
+    "popularity_rank": 47,
     "genres": [
       "Drama",
       "Fantasy",
@@ -6356,7 +6446,7 @@
     "popularity": 21559,
     "anilist_score": 67,
     "recently_finished": false,
-    "popularity_rank": 35,
+    "popularity_rank": 34,
     "genres": [
       "Action",
       "Drama",
@@ -6698,7 +6788,7 @@
     "popularity": 5579,
     "anilist_score": 83,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 55,
     "genres": [
       "Sports"
     ],
@@ -6753,7 +6843,7 @@
     "popularity": 35673,
     "anilist_score": 80,
     "recently_finished": false,
-    "popularity_rank": 18,
+    "popularity_rank": 17,
     "genres": [
       "Action",
       "Adventure",
@@ -6826,7 +6916,7 @@
     "popularity": 4340,
     "anilist_score": 62,
     "recently_finished": false,
-    "popularity_rank": 59,
+    "popularity_rank": 58,
     "genres": [
       "Action",
       "Drama"
@@ -7010,7 +7100,7 @@
     "popularity": 37434,
     "anilist_score": 68,
     "recently_finished": false,
-    "popularity_rank": 16,
+    "popularity_rank": 15,
     "genres": [
       "Action",
       "Comedy",
@@ -7151,7 +7241,7 @@
     "popularity": 31745,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 23,
+    "popularity_rank": 22,
     "genres": [
       "Adventure",
       "Fantasy"
@@ -7375,7 +7465,7 @@
     "popularity": 12378,
     "anilist_score": 73,
     "recently_finished": false,
-    "popularity_rank": 46,
+    "popularity_rank": 45,
     "genres": [
       "Action",
       "Comedy",
@@ -7632,7 +7722,7 @@
     "popularity": 27756,
     "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 29,
+    "popularity_rank": 28,
     "genres": [
       "Action",
       "Adventure",
@@ -7883,7 +7973,7 @@
     "popularity": 8732,
     "anilist_score": 57,
     "recently_finished": false,
-    "popularity_rank": 49,
+    "popularity_rank": 48,
     "genres": [
       "Action",
       "Adventure",
@@ -8067,6 +8157,51 @@
     "status": "FINISHED"
   },
   {
+    "id": 179876,
+    "mal_id": 59415,
+    "name": "DARK MACHINE: The Animation",
+    "english_title": "DARK MACHINE THE ANIMATION",
+    "episode": 9,
+    "release_date": "2026-12-09",
+    "next_airing_date": null,
+    "next_episode_number": 11,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179876-Wg62CAzp5WQ1.jpg",
+    "trailer": {
+      "id": "Tvvs_SlUYgA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Tvvs_SlUYgA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/179876",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/@DarkMachineGame",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      },
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383997/dark-machine-the-animation",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 3974,
+    "anilist_score": 53,
+    "recently_finished": false,
+    "popularity_rank": 60,
+    "genres": [
+      "Mecha",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING"
+  },
+  {
     "id": 213068,
     "mal_id": 64344,
     "name": "Juuou Mujin Dandivine",
@@ -8094,7 +8229,7 @@
     "popularity": 4105,
     "anilist_score": 49,
     "recently_finished": false,
-    "popularity_rank": 60,
+    "popularity_rank": 59,
     "genres": [
       "Action",
       "Mecha"
@@ -8185,8 +8320,8 @@
     ],
     "popularity": 18198,
     "anilist_score": 70,
-    "recently_finished": false,
-    "popularity_rank": 39,
+    "recently_finished": true,
+    "popularity_rank": 38,
     "genres": [
       "Comedy",
       "Fantasy",
@@ -8242,8 +8377,8 @@
     ],
     "popularity": 28192,
     "anilist_score": 71,
-    "recently_finished": false,
-    "popularity_rank": 27,
+    "recently_finished": true,
+    "popularity_rank": 26,
     "genres": [
       "Action",
       "Comedy",
@@ -8284,7 +8419,7 @@
     "popularity": 28982,
     "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 25,
+    "popularity_rank": 24,
     "genres": [
       "Comedy",
       "Drama",
@@ -8439,7 +8574,7 @@
     "popularity": 4424,
     "anilist_score": 75,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 57,
     "genres": [
       "Comedy"
     ],
@@ -8478,7 +8613,7 @@
     "popularity": 27370,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 30,
+    "popularity_rank": 29,
     "genres": [
       "Action",
       "Adventure",
@@ -8588,7 +8723,7 @@
     "popularity": 4930,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 57,
+    "popularity_rank": 56,
     "genres": [
       "Slice of Life"
     ],
@@ -8712,7 +8847,7 @@
     "popularity": 15739,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 42,
+    "popularity_rank": 41,
     "genres": [
       "Action",
       "Adventure",
@@ -8849,7 +8984,7 @@
     "popularity": 20290,
     "anilist_score": 66,
     "recently_finished": false,
-    "popularity_rank": 37,
+    "popularity_rank": 36,
     "genres": [
       "Action",
       "Sci-Fi"
@@ -9055,7 +9190,7 @@
     "popularity": 13814,
     "anilist_score": 58,
     "recently_finished": false,
-    "popularity_rank": 44,
+    "popularity_rank": 43,
     "genres": [
       "Action",
       "Comedy",
@@ -9191,7 +9326,7 @@
     "popularity": 8420,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 52,
+    "popularity_rank": 51,
     "genres": [
       "Horror",
       "Mystery",
@@ -9275,7 +9410,7 @@
     "popularity": 8871,
     "anilist_score": 71,
     "recently_finished": false,
-    "popularity_rank": 48,
+    "popularity_rank": 47,
     "genres": [
       "Drama",
       "Fantasy",
@@ -9513,7 +9648,7 @@
     "popularity": 21559,
     "anilist_score": 67,
     "recently_finished": false,
-    "popularity_rank": 35,
+    "popularity_rank": 34,
     "genres": [
       "Action",
       "Drama",
@@ -9798,7 +9933,7 @@
     "popularity": 5579,
     "anilist_score": 83,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 55,
     "genres": [
       "Sports"
     ],
@@ -9853,7 +9988,7 @@
     "popularity": 35673,
     "anilist_score": 80,
     "recently_finished": false,
-    "popularity_rank": 18,
+    "popularity_rank": 17,
     "genres": [
       "Action",
       "Adventure",
@@ -9926,7 +10061,7 @@
     "popularity": 4340,
     "anilist_score": 62,
     "recently_finished": false,
-    "popularity_rank": 59,
+    "popularity_rank": 58,
     "genres": [
       "Action",
       "Drama"
@@ -10110,7 +10245,7 @@
     "popularity": 37434,
     "anilist_score": 68,
     "recently_finished": false,
-    "popularity_rank": 16,
+    "popularity_rank": 15,
     "genres": [
       "Action",
       "Comedy",
@@ -10251,7 +10386,7 @@
     "popularity": 31745,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 23,
+    "popularity_rank": 22,
     "genres": [
       "Adventure",
       "Fantasy"
@@ -10377,7 +10512,7 @@
     "popularity": 12378,
     "anilist_score": 73,
     "recently_finished": false,
-    "popularity_rank": 46,
+    "popularity_rank": 45,
     "genres": [
       "Action",
       "Comedy",
@@ -10634,7 +10769,7 @@
     "popularity": 27756,
     "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 29,
+    "popularity_rank": 28,
     "genres": [
       "Action",
       "Adventure",
@@ -10885,7 +11020,7 @@
     "popularity": 8732,
     "anilist_score": 57,
     "recently_finished": false,
-    "popularity_rank": 49,
+    "popularity_rank": 48,
     "genres": [
       "Action",
       "Adventure",
@@ -11026,6 +11161,51 @@
     "status": "FINISHED"
   },
   {
+    "id": 179876,
+    "mal_id": 59415,
+    "name": "DARK MACHINE: The Animation",
+    "english_title": "DARK MACHINE THE ANIMATION",
+    "episode": 10,
+    "release_date": "2026-12-16",
+    "next_airing_date": null,
+    "next_episode_number": 11,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179876-Wg62CAzp5WQ1.jpg",
+    "trailer": {
+      "id": "Tvvs_SlUYgA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Tvvs_SlUYgA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/179876",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/@DarkMachineGame",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      },
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383997/dark-machine-the-animation",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 3974,
+    "anilist_score": 53,
+    "recently_finished": false,
+    "popularity_rank": 60,
+    "genres": [
+      "Mecha",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING"
+  },
+  {
     "id": 213068,
     "mal_id": 64344,
     "name": "Juuou Mujin Dandivine",
@@ -11053,7 +11233,7 @@
     "popularity": 4105,
     "anilist_score": 49,
     "recently_finished": false,
-    "popularity_rank": 60,
+    "popularity_rank": 59,
     "genres": [
       "Action",
       "Mecha"
@@ -11144,8 +11324,8 @@
     ],
     "popularity": 18198,
     "anilist_score": 70,
-    "recently_finished": false,
-    "popularity_rank": 39,
+    "recently_finished": true,
+    "popularity_rank": 38,
     "genres": [
       "Comedy",
       "Fantasy",
@@ -11201,8 +11381,8 @@
     ],
     "popularity": 28192,
     "anilist_score": 71,
-    "recently_finished": false,
-    "popularity_rank": 27,
+    "recently_finished": true,
+    "popularity_rank": 26,
     "genres": [
       "Action",
       "Comedy",
@@ -11243,7 +11423,7 @@
     "popularity": 28982,
     "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 25,
+    "popularity_rank": 24,
     "genres": [
       "Comedy",
       "Drama",
@@ -11291,7 +11471,7 @@
     "popularity": 4424,
     "anilist_score": 75,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 57,
     "genres": [
       "Comedy"
     ],
@@ -11330,7 +11510,7 @@
     "popularity": 27370,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 30,
+    "popularity_rank": 29,
     "genres": [
       "Action",
       "Adventure",
@@ -11440,7 +11620,7 @@
     "popularity": 4930,
     "anilist_score": 61,
     "recently_finished": false,
-    "popularity_rank": 57,
+    "popularity_rank": 56,
     "genres": [
       "Slice of Life"
     ],
@@ -11564,7 +11744,7 @@
     "popularity": 15739,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 42,
+    "popularity_rank": 41,
     "genres": [
       "Action",
       "Adventure",
@@ -11645,7 +11825,7 @@
     "popularity": 20290,
     "anilist_score": 66,
     "recently_finished": false,
-    "popularity_rank": 37,
+    "popularity_rank": 36,
     "genres": [
       "Action",
       "Sci-Fi"
@@ -11851,7 +12031,7 @@
     "popularity": 13814,
     "anilist_score": 58,
     "recently_finished": false,
-    "popularity_rank": 44,
+    "popularity_rank": 43,
     "genres": [
       "Action",
       "Comedy",
@@ -11987,7 +12167,7 @@
     "popularity": 8420,
     "anilist_score": 52,
     "recently_finished": false,
-    "popularity_rank": 52,
+    "popularity_rank": 51,
     "genres": [
       "Horror",
       "Mystery",
@@ -12071,7 +12251,7 @@
     "popularity": 8871,
     "anilist_score": 71,
     "recently_finished": false,
-    "popularity_rank": 48,
+    "popularity_rank": 47,
     "genres": [
       "Drama",
       "Fantasy",
@@ -12309,7 +12489,7 @@
     "popularity": 21559,
     "anilist_score": 67,
     "recently_finished": false,
-    "popularity_rank": 35,
+    "popularity_rank": 34,
     "genres": [
       "Action",
       "Drama",
@@ -12493,7 +12673,7 @@
     "popularity": 5579,
     "anilist_score": 83,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 55,
     "genres": [
       "Sports"
     ],
@@ -12548,7 +12728,7 @@
     "popularity": 35673,
     "anilist_score": 80,
     "recently_finished": false,
-    "popularity_rank": 18,
+    "popularity_rank": 17,
     "genres": [
       "Action",
       "Adventure",
@@ -12621,7 +12801,7 @@
     "popularity": 4340,
     "anilist_score": 62,
     "recently_finished": false,
-    "popularity_rank": 59,
+    "popularity_rank": 58,
     "genres": [
       "Action",
       "Drama"
@@ -12759,7 +12939,7 @@
     "popularity": 37434,
     "anilist_score": 68,
     "recently_finished": false,
-    "popularity_rank": 16,
+    "popularity_rank": 15,
     "genres": [
       "Action",
       "Comedy",
@@ -12848,7 +13028,7 @@
     "popularity": 31745,
     "anilist_score": 65,
     "recently_finished": false,
-    "popularity_rank": 23,
+    "popularity_rank": 22,
     "genres": [
       "Adventure",
       "Fantasy"
@@ -12974,7 +13154,7 @@
     "popularity": 12378,
     "anilist_score": 73,
     "recently_finished": false,
-    "popularity_rank": 46,
+    "popularity_rank": 45,
     "genres": [
       "Action",
       "Comedy",
@@ -13026,7 +13206,7 @@
     "popularity": 27756,
     "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 29,
+    "popularity_rank": 28,
     "genres": [
       "Action",
       "Adventure",
@@ -13127,7 +13307,7 @@
     "popularity": 8732,
     "anilist_score": 57,
     "recently_finished": false,
-    "popularity_rank": 49,
+    "popularity_rank": 48,
     "genres": [
       "Action",
       "Adventure",
