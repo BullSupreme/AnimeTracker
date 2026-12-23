@@ -1,239 +1,5 @@
 [
   {
-    "id": 213805,
-    "mal_id": 64534,
-    "name": "Koori no Jouheki 2nd Season",
-    "english_title": "The Ramparts of Ice Season 2",
-    "episode": 13,
-    "release_date": "2026-12-24",
-    "next_airing_date": "2026-12-24",
-    "next_episode_number": 13,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
-    "trailer": {
-      "id": "VvzeL7UMCE8",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/VvzeL7UMCE8/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/213805",
-    "start_date": "2026-10-02",
-    "end_date": "2026-12-24",
-    "streaming_links": [
-      {
-        "site": "Netflix",
-        "url": "https://www.netflix.com/title/82031882",
-        "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
-      }
-    ],
-    "popularity": 48147,
-    "anilist_score": 84,
-    "recently_finished": false,
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Romance",
-      "Slice of Life"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 186497,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Koori no Jouheki",
-          "english": "The Ramparts of Ice"
-        },
-        "season": "SPRING",
-        "seasonYear": 2026
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 11
-  },
-  {
-    "id": 172192,
-    "mal_id": 57612,
-    "name": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-    "english_title": "A Returner's Magic Should be Special Season 2",
-    "episode": 12,
-    "release_date": "2026-12-24",
-    "next_airing_date": "2026-12-23",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
-    "trailer": {
-      "id": "YBWOrQCB9r0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/YBWOrQCB9r0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/172192",
-    "start_date": "2026-10-08",
-    "end_date": "2026-12-24",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 40453,
-    "anilist_score": 69,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 163142,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Kikansha no Mahou wa Tokubetsu desu",
-          "english": "A Returner's Magic Should Be Special"
-        },
-        "season": "FALL",
-        "seasonYear": 2023
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 14
-  },
-  {
-    "id": 212503,
-    "mal_id": 64254,
-    "name": "Hyouken no Majutsushi ga Sekai wo Suberu II",
-    "english_title": "The Iceblade Sorcerer Shall Rule the World II",
-    "episode": 12,
-    "release_date": "2026-12-24",
-    "next_airing_date": "2026-12-24",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
-    "trailer": {
-      "id": "oxkxyAcKv2g",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/oxkxyAcKv2g/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/212503",
-    "start_date": "2026-10-09",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 27370,
-    "anilist_score": 65,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 148116,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu",
-          "english": "The Iceblade Sorcerer Shall Rule the World"
-        },
-        "season": "WINTER",
-        "seasonYear": 2023
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 29
-  },
-  {
-    "id": 199594,
-    "mal_id": 62615,
-    "name": "Tetsuryou! meet with Tetsudou Musume",
-    "english_title": "TETSURYO! Meet With Tetsudou Musume",
-    "episode": 12,
-    "release_date": "2026-12-24",
-    "next_airing_date": "2026-12-24",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199594-moYKzlfIH03U.jpg",
-    "trailer": {
-      "id": "GixEiC7k9_4",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/GixEiC7k9_4/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/199594",
-    "start_date": "2026-10-09",
-    "end_date": "2026-12-25",
-    "streaming_links": [
-      {
-        "site": "HIDIVE",
-        "url": "https://www.hidive.com/season/39542",
-        "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLJaKlqcb9GkQ",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 4930,
-    "anilist_score": 61,
-    "recently_finished": false,
-    "genres": [
-      "Slice of Life"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 56
-  },
-  {
-    "id": 188034,
-    "mal_id": 61227,
-    "name": "Girls und Panzer: Motto Love Love Sakusen desu!",
-    "english_title": null,
-    "episode": 12,
-    "release_date": "2026-12-24",
-    "next_airing_date": "2026-12-24",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg",
-    "trailer": {
-      "id": "AVIDW2dT2AM",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/AVIDW2dT2AM/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/188034",
-    "start_date": "2026-10-08",
-    "end_date": "2026-12-24",
-    "streaming_links": [],
-    "popularity": 4424,
-    "anilist_score": 75,
-    "recently_finished": false,
-    "genres": [
-      "Comedy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 57
-  },
-  {
     "id": 205909,
     "mal_id": 63293,
     "name": "Hotaru no Yomeiri",
@@ -258,7 +24,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 71484,
+    "popularity": 71838,
     "anilist_score": 77,
     "recently_finished": false,
     "genres": [
@@ -303,7 +69,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
       }
     ],
-    "popularity": 44430,
+    "popularity": 44534,
     "anilist_score": 78,
     "recently_finished": false,
     "genres": [
@@ -356,7 +122,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 20290,
+    "popularity": 20334,
     "anilist_score": 66,
     "recently_finished": false,
     "genres": [
@@ -396,7 +162,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 15739,
+    "popularity": 15773,
     "anilist_score": 52,
     "recently_finished": false,
     "genres": [
@@ -437,7 +203,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 122914,
+    "popularity": 123212,
     "anilist_score": 88,
     "recently_finished": false,
     "genres": [
@@ -499,7 +265,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 82566,
+    "popularity": 82594,
     "anilist_score": 82,
     "recently_finished": false,
     "genres": [
@@ -541,7 +307,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 67543,
+    "popularity": 67860,
     "anilist_score": 75,
     "recently_finished": false,
     "genres": [
@@ -561,6 +327,168 @@
     "season_year": 2026,
     "status": "RELEASING",
     "popularity_rank": 7
+  },
+  {
+    "id": 195571,
+    "mal_id": 61999,
+    "name": "Shuiro no Kamen",
+    "english_title": "The Vermilion Mask",
+    "episode": 12,
+    "release_date": "2026-12-26",
+    "next_airing_date": "2026-12-26",
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
+    "trailer": {
+      "id": "iX4N-Z5Hbxw",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/iX4N-Z5Hbxw/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/195571",
+    "start_date": "2026-10-10",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00384015",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 21605,
+    "anilist_score": 67,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Drama",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 34
+  },
+  {
+    "id": 199007,
+    "mal_id": 62524,
+    "name": "#Zombie Sagashitemasu",
+    "english_title": "#I'm Looking For a Zombie",
+    "episode": 12,
+    "release_date": "2026-12-26",
+    "next_airing_date": "2026-12-26",
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
+    "trailer": {
+      "id": "Q72YGjPWpRc",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Q72YGjPWpRc/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/199007",
+    "start_date": "2026-10-03",
+    "end_date": "2026-12-26",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 13835,
+    "anilist_score": 58,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror",
+      "Mystery",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 43
+  },
+  {
+    "id": 212799,
+    "mal_id": 64326,
+    "name": "Marronnier Oukoku no Shichinin no Kishi",
+    "english_title": "The Seven Knights of the Marronnier Kingdom",
+    "episode": 12,
+    "release_date": "2026-12-26",
+    "next_airing_date": "2026-12-26",
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
+    "trailer": {
+      "id": "wk26nTxUzPY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/wk26nTxUzPY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/212799",
+    "start_date": "2026-10-03",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Amazon Prime Video",
+        "url": "https://www.amazon.com/dp/B0HG6N5R36",
+        "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
+      }
+    ],
+    "popularity": 8897,
+    "anilist_score": 71,
+    "recently_finished": false,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 47
+  },
+  {
+    "id": 203473,
+    "mal_id": 63053,
+    "name": "Kyoufu Collector",
+    "english_title": "HORROR COLLECTOR",
+    "episode": 12,
+    "release_date": "2026-12-26",
+    "next_airing_date": "2026-12-26",
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/203473",
+    "start_date": "2026-10-10",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383993",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 8437,
+    "anilist_score": 51,
+    "recently_finished": false,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 50
   },
   {
     "id": 189123,
@@ -587,7 +515,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 59190,
+    "popularity": 59346,
     "anilist_score": 83,
     "recently_finished": false,
     "genres": [
@@ -639,7 +567,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 37434,
+    "popularity": 37588,
     "anilist_score": 68,
     "recently_finished": false,
     "genres": [
@@ -688,7 +616,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 35673,
+    "popularity": 35741,
     "anilist_score": 80,
     "recently_finished": false,
     "genres": [
@@ -760,7 +688,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 31745,
+    "popularity": 31965,
     "anilist_score": 65,
     "recently_finished": false,
     "genres": [
@@ -774,90 +702,6 @@
     "season_year": 2026,
     "status": "RELEASING",
     "popularity_rank": 22
-  },
-  {
-    "id": 195571,
-    "mal_id": 61999,
-    "name": "Shuiro no Kamen",
-    "english_title": "The Vermilion Mask",
-    "episode": 12,
-    "release_date": "2026-12-26",
-    "next_airing_date": "2026-12-26",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
-    "trailer": {
-      "id": "iX4N-Z5Hbxw",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/iX4N-Z5Hbxw/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/195571",
-    "start_date": "2026-10-10",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00384015",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 21559,
-    "anilist_score": 67,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Drama",
-      "Supernatural"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 34
-  },
-  {
-    "id": 199007,
-    "mal_id": 62524,
-    "name": "#Zombie Sagashitemasu",
-    "english_title": "#I'm Looking For a Zombie",
-    "episode": 12,
-    "release_date": "2026-12-26",
-    "next_airing_date": "2026-12-26",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
-    "trailer": {
-      "id": "Q72YGjPWpRc",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/Q72YGjPWpRc/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/199007",
-    "start_date": "2026-10-03",
-    "end_date": "2026-12-26",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 13814,
-    "anilist_score": 58,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Comedy",
-      "Horror",
-      "Mystery",
-      "Supernatural"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 43
   },
   {
     "id": 213657,
@@ -889,7 +733,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 12378,
+    "popularity": 12416,
     "anilist_score": 73,
     "recently_finished": false,
     "genres": [
@@ -917,84 +761,6 @@
     "popularity_rank": 45
   },
   {
-    "id": 212799,
-    "mal_id": 64326,
-    "name": "Marronnier Oukoku no Shichinin no Kishi",
-    "english_title": "The Seven Knights of the Marronnier Kingdom",
-    "episode": 12,
-    "release_date": "2026-12-26",
-    "next_airing_date": "2026-12-26",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
-    "trailer": {
-      "id": "wk26nTxUzPY",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/wk26nTxUzPY/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/212799",
-    "start_date": "2026-10-03",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Amazon Prime Video",
-        "url": "https://www.amazon.com/dp/B0HG6N5R36",
-        "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
-      }
-    ],
-    "popularity": 8871,
-    "anilist_score": 71,
-    "recently_finished": false,
-    "genres": [
-      "Drama",
-      "Fantasy",
-      "Romance"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 47
-  },
-  {
-    "id": 203473,
-    "mal_id": 63053,
-    "name": "Kyoufu Collector",
-    "english_title": "HORROR COLLECTOR",
-    "episode": 12,
-    "release_date": "2026-12-26",
-    "next_airing_date": "2026-12-26",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
-    "trailer": null,
-    "site_url": "https://anilist.co/anime/203473",
-    "start_date": "2026-10-10",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00383993",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 8420,
-    "anilist_score": 52,
-    "recently_finished": false,
-    "genres": [
-      "Horror",
-      "Mystery",
-      "Supernatural"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 51
-  },
-  {
     "id": 213658,
     "mal_id": 64505,
     "name": "Diamond no Ace act II: Second Season Part 2",
@@ -1019,8 +785,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5579,
-    "anilist_score": 83,
+    "popularity": 5598,
+    "anilist_score": 84,
     "recently_finished": false,
     "genres": [
       "Sports"
@@ -1042,7 +808,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 55
+    "popularity_rank": 54
   },
   {
     "id": 199426,
@@ -1070,7 +836,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4340,
+    "popularity": 4352,
     "anilist_score": 62,
     "recently_finished": false,
     "genres": [
@@ -1094,7 +860,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 58
+    "popularity_rank": 57
   },
   {
     "id": 180136,
@@ -1126,7 +892,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 83700,
+    "popularity": 83824,
     "anilist_score": 68,
     "recently_finished": false,
     "genres": [
@@ -1140,57 +906,6 @@
     "season_year": 2026,
     "status": "RELEASING",
     "popularity_rank": 4
-  },
-  {
-    "id": 202282,
-    "mal_id": 60348,
-    "name": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
-    "english_title": null,
-    "episode": 8,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 8,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-WOXxDA9Wwey5.jpg",
-    "trailer": {
-      "id": "-NF3hbmXclE",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/-NF3hbmXclE/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/202282",
-    "start_date": "2026-12-23",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Disney Plus",
-        "url": "https://www.disneyplus.com/browse/entity-dea589b3-2f6d-4991-a875-c67d625a4e37",
-        "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
-      }
-    ],
-    "popularity": 3922,
-    "anilist_score": null,
-    "recently_finished": false,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 140291,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL",
-          "english": "Disney Twisted-Wonderland: The Animation"
-        },
-        "season": "FALL",
-        "seasonYear": 2025
-      }
-    ],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "RELEASING",
-    "popularity_rank": 61
   },
   {
     "id": 204011,
@@ -1217,7 +932,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27756,
+    "popularity": 27890,
     "anilist_score": 69,
     "recently_finished": false,
     "genres": [
@@ -1232,5 +947,56 @@
     "season_year": 2026,
     "status": "RELEASING",
     "popularity_rank": 28
+  },
+  {
+    "id": 202282,
+    "mal_id": 60348,
+    "name": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
+    "english_title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+    "episode": 1,
+    "release_date": "2026-12-22",
+    "next_airing_date": "2026-12-29",
+    "next_episode_number": 2,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-gGj9USPkRIJ6.jpg",
+    "trailer": {
+      "id": "-NF3hbmXclE",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/-NF3hbmXclE/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/202282",
+    "start_date": "2026-12-23",
+    "end_date": "2027-02-10",
+    "streaming_links": [
+      {
+        "site": "Disney Plus",
+        "url": "https://www.disneyplus.com/browse/entity-dea589b3-2f6d-4991-a875-c67d625a4e37",
+        "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
+      }
+    ],
+    "popularity": 3974,
+    "anilist_score": null,
+    "recently_finished": false,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 140291,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL",
+          "english": "Disney Twisted-Wonderland: The Animation - Episode of Heartslabyul"
+        },
+        "season": "FALL",
+        "seasonYear": 2025
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "popularity_rank": 60
   }
 ]
