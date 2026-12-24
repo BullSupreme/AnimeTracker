@@ -154,8 +154,8 @@
     "name": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
     "english_title": "The Exiled Heavy Knight Knows How to Game the System",
     "episode": 26,
-    "release_date": "2026-12-25",
-    "next_airing_date": "2026-12-24",
+    "release_date": "2026-12-24",
+    "next_airing_date": null,
     "next_episode_number": 26,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg",
     "trailer": {
@@ -190,7 +190,7 @@
     "prequels": [],
     "season": "SUMMER",
     "season_year": 2026,
-    "status": "RELEASING",
+    "status": "FINISHED",
     "popularity_rank": 4
   },
   {
@@ -499,7 +499,7 @@
     "name": "Koori no Jouheki 2nd Season",
     "english_title": "The Ramparts of Ice Season 2",
     "episode": 13,
-    "release_date": null,
+    "release_date": "2026-12-24",
     "next_airing_date": null,
     "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
@@ -510,7 +510,7 @@
     },
     "site_url": "https://anilist.co/anime/213805",
     "start_date": "2026-10-02",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "streaming_links": [
       {
         "site": "Netflix",
@@ -520,7 +520,7 @@
     ],
     "popularity": 48591,
     "anilist_score": 84,
-    "recently_finished": true,
+    "recently_finished": false,
     "genres": [
       "Comedy",
       "Drama",
@@ -543,7 +543,7 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING",
+    "status": "FINISHED",
     "popularity_rank": 11
   },
   {
@@ -1417,7 +1417,7 @@
     "english_title": "The Iceblade Sorcerer Shall Rule the World II",
     "episode": 12,
     "release_date": "2026-12-24",
-    "next_airing_date": "2026-12-24",
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
     "trailer": {
@@ -1427,7 +1427,7 @@
     },
     "site_url": "https://anilist.co/anime/212503",
     "start_date": "2026-10-09",
-    "end_date": null,
+    "end_date": "2026-12-25",
     "streaming_links": [
       {
         "site": "Crunchyroll",
@@ -1464,7 +1464,7 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING",
+    "status": "FINISHED",
     "popularity_rank": 29
   },
   {
@@ -2770,7 +2770,7 @@
     "streaming_links": [
       {
         "site": "Disney Plus",
-        "url": "https://www.disneyplus.com/browse/entity-dea589b3-2f6d-4991-a875-c67d625a4e37",
+        "url": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
