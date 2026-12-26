@@ -1,377 +1,5 @@
 [
   {
-    "id": 189123,
-    "mal_id": 61323,
-    "name": "Ao no Hako Season 2",
-    "english_title": "Blue Box Season 2",
-    "episode": 12,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-    "trailer": {
-      "id": "hJ6Y8PAOUk8",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/hJ6Y8PAOUk8/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/189123",
-    "start_date": "2026-10-04",
-    "end_date": "2026-12-27",
-    "streaming_links": [
-      {
-        "site": "Netflix",
-        "url": "https://www.netflix.com/title/81663323",
-        "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
-      }
-    ],
-    "popularity": 59578,
-    "anilist_score": 83,
-    "recently_finished": false,
-    "genres": [
-      "Romance",
-      "Slice of Life",
-      "Sports"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 170942,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Ao no Hako",
-          "english": "Blue Box"
-        },
-        "season": "FALL",
-        "seasonYear": 2024
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 10
-  },
-  {
-    "id": 186541,
-    "mal_id": 60948,
-    "name": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-    "english_title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-    "episode": 13,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
-    "next_episode_number": 13,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-    "trailer": {
-      "id": "Z9ofT53sz2U",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/Z9ofT53sz2U/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/186541",
-    "start_date": "2026-10-04",
-    "end_date": "2026-12-27",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 37863,
-    "anilist_score": 68,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Comedy",
-      "Drama",
-      "Mecha",
-      "Romance",
-      "Sci-Fi"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 15
-  },
-  {
-    "id": 206814,
-    "mal_id": 63367,
-    "name": "Dragon Ball Super: Beerus",
-    "english_title": "Dragon Ball Super: Beerus",
-    "episode": 12,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
-    "trailer": {
-      "id": "CFgEL7ei8VE",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/CFgEL7ei8VE/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/206814",
-    "start_date": "2026-10-11",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Netflix",
-        "url": "https://www.netflix.com/title/83189604",
-        "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
-      },
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 35882,
-    "anilist_score": 79,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Sci-Fi"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 813,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Dragon Ball Z",
-          "english": "Dragon Ball Z"
-        },
-        "season": "SPRING",
-        "seasonYear": 1989
-      },
-      {
-        "id": 20635,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Dragon Ball Kai (2014)",
-          "english": "Dragon Ball Z Kai: The Final Chapters"
-        },
-        "season": "SPRING",
-        "seasonYear": 2014
-      },
-      {
-        "id": 170083,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Dragon Ball DAIMA",
-          "english": "Dragon Ball DAIMA"
-        },
-        "season": "FALL",
-        "seasonYear": 2024
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 17
-  },
-  {
-    "id": 205896,
-    "mal_id": 63292,
-    "name": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-    "english_title": "Full Clearing Another World under a Goddess with Zero Believers",
-    "episode": 12,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
-    "trailer": {
-      "id": "qlMB8vSpLzc",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/qlMB8vSpLzc/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/205896",
-    "start_date": "2026-10-11",
-    "end_date": "2026-12-27",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 32274,
-    "anilist_score": 65,
-    "recently_finished": false,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 21
-  },
-  {
-    "id": 213657,
-    "mal_id": 64503,
-    "name": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
-    "english_title": "Mission: Yozakura Family Season 2 Part 2",
-    "episode": 12,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213657-ORNXVEBCjXaz.jpg",
-    "trailer": {
-      "id": "059cJjeY19Y",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/059cJjeY19Y/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/213657",
-    "start_date": "2026-10-11",
-    "end_date": "2026-12-27",
-    "streaming_links": [
-      {
-        "site": "Hulu",
-        "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
-        "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
-      },
-      {
-        "site": "Disney Plus",
-        "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb",
-        "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
-      }
-    ],
-    "popularity": 12479,
-    "anilist_score": 73,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Comedy",
-      "Romance"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 182578,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Yozakura-san Chi no Daisakusen 2nd Season",
-          "english": "Mission: Yozakura Family Season 2"
-        },
-        "season": "SPRING",
-        "seasonYear": 2026
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 44
-  },
-  {
-    "id": 213658,
-    "mal_id": 64505,
-    "name": "Diamond no Ace act II: Second Season Part 2",
-    "english_title": "Ace of the Diamond act II -Second Season-",
-    "episode": 12,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213658-D3BPJaqawLxS.png",
-    "trailer": {
-      "id": "kLbI4teuPTc",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/kLbI4teuPTc/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/213658",
-    "start_date": "2026-10-11",
-    "end_date": "2026-12-27",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GYX0MZ58R/ace-of-the-diamond",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 5619,
-    "anilist_score": 84,
-    "recently_finished": false,
-    "genres": [
-      "Sports"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 177634,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Diamond no Ace act II: Second Season",
-          "english": "Ace of the Diamond act II -Second Season-"
-        },
-        "season": "SPRING",
-        "seasonYear": 2026
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 53
-  },
-  {
-    "id": 199426,
-    "mal_id": 62590,
-    "name": "Hotel Inhumans 2nd Season",
-    "english_title": "HOTEL INHUMANS Season 2",
-    "episode": 13,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
-    "next_episode_number": 13,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
-    "trailer": null,
-    "site_url": "https://anilist.co/anime/199426",
-    "start_date": "2026-10-04",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GXJHM3G08/hotel-inhumans",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLL3w2EaZKrjI",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 4369,
-    "anilist_score": 62,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Drama"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 184034,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Hotel Inhumans",
-          "english": "HOTEL INHUMANS"
-        },
-        "season": "SUMMER",
-        "seasonYear": 2025
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 57
-  },
-  {
     "id": 204011,
     "mal_id": 63098,
     "name": "PSYЯEN",
@@ -396,7 +24,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28046,
+    "popularity": 28109,
     "anilist_score": 69,
     "recently_finished": false,
     "genres": [
@@ -410,7 +38,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 28
+    "popularity_rank": 26
   },
   {
     "id": 202282,
@@ -437,8 +65,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 4490,
-    "anilist_score": 67,
+    "popularity": 4600,
+    "anilist_score": 68,
     "recently_finished": false,
     "genres": [
       "Adventure",
@@ -461,15 +89,15 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "RELEASING",
-    "popularity_rank": 55
+    "popularity_rank": 52
   },
   {
     "id": 152677,
     "mal_id": 52480,
     "name": "Tantei wa Mou, Shindeiru. Season 2",
     "english_title": "The Detective Is Already Dead Season 2",
-    "episode": 12,
-    "release_date": "2026-12-23",
+    "episode": 13,
+    "release_date": "2026-12-30",
     "next_airing_date": "2026-12-30",
     "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
@@ -488,7 +116,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 29173,
+    "popularity": 29218,
     "anilist_score": 69,
     "recently_finished": false,
     "genres": [
@@ -515,6 +143,53 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 24
+    "popularity_rank": 22
+  },
+  {
+    "id": 207084,
+    "mal_id": 63396,
+    "name": "Onee-chan Gokko",
+    "english_title": "Playing Sister",
+    "episode": 3,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 3,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207084-5ERIoIDjU76C.jpg",
+    "trailer": {
+      "id": "Asmti3OS0W0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Asmti3OS0W0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/207084",
+    "start_date": "2026-01-31",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/watch?v=0q6uIpgQpGE",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      },
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/watch?v=RG_hkYEpGBM",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      }
+    ],
+    "popularity": 2035,
+    "anilist_score": 70,
+    "recently_finished": false,
+    "genres": [
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Thriller"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 56
   }
 ]
