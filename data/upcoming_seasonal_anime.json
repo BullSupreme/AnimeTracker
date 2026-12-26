@@ -1609,7 +1609,7 @@
     "english_title": "The Cat and the Dragon Season 2",
     "episode": 1,
     "release_date": "2027-01-09",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-6mO4XKPf42rM.jpg",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
     "trailer": {
       "id": "PPBZK_tA8C0",
       "site": "youtube",
@@ -2054,7 +2054,11 @@
     "episode": 1,
     "release_date": "2027-01-04",
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219621-1Knelst55abX.jpg",
-    "trailer": null,
+    "trailer": {
+      "id": "https://www.youtube.com/watch?v=plPW5GA1HOQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/https://www.youtube.com/watch?v=plPW5GA1HOQ/hqdefault.jpg"
+    },
     "site_url": "https://anilist.co/anime/219621",
     "start_date": "2027-01-04",
     "season": "WINTER",
