@@ -36,7 +36,7 @@
     "tags": [
       {
         "name": "Nudity",
-        "rank": 81
+        "rank": 82
       }
     ],
     "prequels": [],
@@ -179,7 +179,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 18
+    "popularity_rank": 17
   },
   {
     "id": 213657,
@@ -236,7 +236,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 40
+    "popularity_rank": 39
   },
   {
     "id": 213658,
@@ -286,7 +286,59 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 48
+    "popularity_rank": 47
+  },
+  {
+    "id": 199426,
+    "mal_id": 62590,
+    "name": "Hotel Inhumans 2nd Season",
+    "english_title": "HOTEL INHUMANS Season 2",
+    "episode": 13,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 13,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/199426",
+    "start_date": "2026-10-04",
+    "end_date": "2026-12-27",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GXJHM3G08/hotel-inhumans",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      },
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLL3w2EaZKrjI",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      }
+    ],
+    "popularity": 4381,
+    "anilist_score": 62,
+    "recently_finished": true,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 184034,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Hotel Inhumans",
+          "english": "HOTEL INHUMANS"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2025
+      }
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "popularity_rank": 51
   },
   {
     "id": 195604,
@@ -436,7 +488,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 30
+    "popularity_rank": 29
   },
   {
     "id": 199007,
@@ -479,7 +531,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 38
+    "popularity_rank": 37
   },
   {
     "id": 203473,
@@ -516,7 +568,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 44
+    "popularity_rank": 43
   },
   {
     "id": 180136,
@@ -711,7 +763,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 25
+    "popularity_rank": 24
   },
   {
     "id": 186742,
@@ -751,7 +803,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 32
+    "popularity_rank": 31
   },
   {
     "id": 199594,
@@ -795,7 +847,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 49
+    "popularity_rank": 48
   },
   {
     "id": 172192,
@@ -880,7 +932,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 51
+    "popularity_rank": 50
   },
   {
     "id": 207329,
@@ -973,7 +1025,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 20
+    "popularity_rank": 19
   },
   {
     "id": 176314,
@@ -1025,7 +1077,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 34
+    "popularity_rank": 33
   },
   {
     "id": 179876,
@@ -1070,7 +1122,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 54
+    "popularity_rank": 53
   },
   {
     "id": 209502,
@@ -1110,7 +1162,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 23
+    "popularity_rank": 22
   },
   {
     "id": 198727,
@@ -1161,7 +1213,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 33
+    "popularity_rank": 32
   },
   {
     "id": 200294,
@@ -1206,7 +1258,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 42
+    "popularity_rank": 41
   },
   {
     "id": 160803,
@@ -1269,7 +1321,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 43
+    "popularity_rank": 42
   },
   {
     "id": 207191,
@@ -1419,7 +1471,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 21
+    "popularity_rank": 20
   },
   {
     "id": 211877,
@@ -1465,7 +1517,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 36
+    "popularity_rank": 35
   },
   {
     "id": 202250,
@@ -1511,7 +1563,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 16
+    "popularity_rank": 15
   },
   {
     "id": 169581,
@@ -1554,7 +1606,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 17
+    "popularity_rank": 16
   },
   {
     "id": 191788,
@@ -1609,7 +1661,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 19
+    "popularity_rank": 18
   },
   {
     "id": 209872,
@@ -1661,7 +1713,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 31
+    "popularity_rank": 30
   },
   {
     "id": 200455,
@@ -1702,7 +1754,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 35
+    "popularity_rank": 34
   },
   {
     "id": 209499,
@@ -1742,7 +1794,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 41
+    "popularity_rank": 40
   },
   {
     "id": 202079,
@@ -1787,7 +1839,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 45
+    "popularity_rank": 44
   },
   {
     "id": 180894,
@@ -1833,7 +1885,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 26
+    "popularity_rank": 25
   },
   {
     "id": 187402,
@@ -1879,7 +1931,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 28
+    "popularity_rank": 27
   },
   {
     "id": 203490,
@@ -1920,7 +1972,7 @@
     "season": "SUMMER",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 37
+    "popularity_rank": 36
   },
   {
     "id": 209562,
@@ -1960,7 +2012,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 47
+    "popularity_rank": 46
   },
   {
     "id": 195516,
@@ -2083,7 +2135,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 27
+    "popularity_rank": 26
   },
   {
     "id": 216895,
@@ -2123,7 +2175,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 46
+    "popularity_rank": 45
   },
   {
     "id": 206401,
@@ -2168,7 +2220,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 29
+    "popularity_rank": 28
   },
   {
     "id": 159042,
@@ -2273,6 +2325,6 @@
     "season": "SUMMER",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 39
+    "popularity_rank": 38
   }
 ]

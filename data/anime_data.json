@@ -228,7 +228,7 @@
     "tags": [
       {
         "name": "Nudity",
-        "rank": 81
+        "rank": 82
       }
     ],
     "prequels": [],
@@ -702,83 +702,6 @@
     "popularity_rank": 14
   },
   {
-    "id": 206814,
-    "mal_id": 63367,
-    "name": "Dragon Ball Super: Beerus",
-    "english_title": "Dragon Ball Super: Beerus",
-    "episode": 1,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
-    "trailer": {
-      "id": "CFgEL7ei8VE",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/CFgEL7ei8VE/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/206814",
-    "start_date": "2026-10-11",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Netflix",
-        "url": "https://www.netflix.com/title/83189604",
-        "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
-      },
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 36027,
-    "anilist_score": 79,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Sci-Fi"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 813,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Dragon Ball Z",
-          "english": "Dragon Ball Z"
-        },
-        "season": "SPRING",
-        "seasonYear": 1989
-      },
-      {
-        "id": 20635,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Dragon Ball Kai (2014)",
-          "english": "Dragon Ball Z Kai: The Final Chapters"
-        },
-        "season": "SPRING",
-        "seasonYear": 2014
-      },
-      {
-        "id": 170083,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Dragon Ball DAIMA",
-          "english": "Dragon Ball DAIMA"
-        },
-        "season": "FALL",
-        "seasonYear": 2024
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 15
-  },
-  {
     "id": 202250,
     "mal_id": 62922,
     "name": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
@@ -822,7 +745,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 16
+    "popularity_rank": 15
   },
   {
     "id": 169581,
@@ -865,7 +788,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 17
+    "popularity_rank": 16
   },
   {
     "id": 205896,
@@ -905,7 +828,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 18
+    "popularity_rank": 17
   },
   {
     "id": 191788,
@@ -960,7 +883,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 19
+    "popularity_rank": 18
   },
   {
     "id": 211778,
@@ -1006,7 +929,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 20
+    "popularity_rank": 19
   },
   {
     "id": 209219,
@@ -1060,7 +983,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 21
+    "popularity_rank": 20
   },
   {
     "id": 152677,
@@ -1114,7 +1037,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 22
+    "popularity_rank": 21
   },
   {
     "id": 209502,
@@ -1154,7 +1077,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 23
+    "popularity_rank": 22
   },
   {
     "id": 204011,
@@ -1195,7 +1118,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 24
+    "popularity_rank": 23
   },
   {
     "id": 212503,
@@ -1252,7 +1175,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 25
+    "popularity_rank": 24
   },
   {
     "id": 180894,
@@ -1298,7 +1221,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 26
+    "popularity_rank": 25
   },
   {
     "id": 204650,
@@ -1365,7 +1288,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 27
+    "popularity_rank": 26
   },
   {
     "id": 187402,
@@ -1411,7 +1334,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 28
+    "popularity_rank": 27
   },
   {
     "id": 206401,
@@ -1456,7 +1379,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 29
+    "popularity_rank": 28
   },
   {
     "id": 195571,
@@ -1497,7 +1420,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 30
+    "popularity_rank": 29
   },
   {
     "id": 209872,
@@ -1549,7 +1472,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 31
+    "popularity_rank": 30
   },
   {
     "id": 186742,
@@ -1589,7 +1512,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 32
+    "popularity_rank": 31
   },
   {
     "id": 198727,
@@ -1640,7 +1563,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 33
+    "popularity_rank": 32
   },
   {
     "id": 176314,
@@ -1692,7 +1615,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 34
+    "popularity_rank": 33
   },
   {
     "id": 200455,
@@ -1733,7 +1656,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 35
+    "popularity_rank": 34
   },
   {
     "id": 211877,
@@ -1779,7 +1702,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 36
+    "popularity_rank": 35
   },
   {
     "id": 203490,
@@ -1820,7 +1743,7 @@
     "season": "SUMMER",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 37
+    "popularity_rank": 36
   },
   {
     "id": 199007,
@@ -1863,7 +1786,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 38
+    "popularity_rank": 37
   },
   {
     "id": 207809,
@@ -1906,7 +1829,7 @@
     "season": "SUMMER",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 39
+    "popularity_rank": 38
   },
   {
     "id": 213657,
@@ -1963,7 +1886,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 40
+    "popularity_rank": 39
   },
   {
     "id": 209499,
@@ -2003,7 +1926,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 41
+    "popularity_rank": 40
   },
   {
     "id": 200294,
@@ -2048,7 +1971,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 42
+    "popularity_rank": 41
   },
   {
     "id": 160803,
@@ -2111,7 +2034,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 43
+    "popularity_rank": 42
   },
   {
     "id": 203473,
@@ -2148,7 +2071,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 44
+    "popularity_rank": 43
   },
   {
     "id": 202079,
@@ -2193,7 +2116,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 45
+    "popularity_rank": 44
   },
   {
     "id": 216895,
@@ -2233,7 +2156,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 46
+    "popularity_rank": 45
   },
   {
     "id": 209562,
@@ -2273,7 +2196,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 47
+    "popularity_rank": 46
   },
   {
     "id": 213658,
@@ -2323,7 +2246,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 48
+    "popularity_rank": 47
   },
   {
     "id": 199594,
@@ -2367,7 +2290,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 49
+    "popularity_rank": 48
   },
   {
     "id": 202282,
@@ -2418,7 +2341,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "RELEASING",
-    "popularity_rank": 50
+    "popularity_rank": 49
   },
   {
     "id": 188034,
@@ -2451,7 +2374,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 51
+    "popularity_rank": 50
   },
   {
     "id": 199426,
@@ -2459,14 +2382,14 @@
     "name": "Hotel Inhumans 2nd Season",
     "english_title": "HOTEL INHUMANS Season 2",
     "episode": 13,
-    "release_date": "2026-12-27",
+    "release_date": null,
     "next_airing_date": null,
     "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
     "trailer": null,
     "site_url": "https://anilist.co/anime/199426",
     "start_date": "2026-10-04",
-    "end_date": null,
+    "end_date": "2026-12-27",
     "streaming_links": [
       {
         "site": "Crunchyroll",
@@ -2481,7 +2404,7 @@
     ],
     "popularity": 4381,
     "anilist_score": 62,
-    "recently_finished": false,
+    "recently_finished": true,
     "genres": [
       "Action",
       "Drama"
@@ -2502,8 +2425,8 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 52
+    "status": "FINISHED",
+    "popularity_rank": 51
   },
   {
     "id": 213068,
@@ -2543,7 +2466,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 53
+    "popularity_rank": 52
   },
   {
     "id": 179876,
@@ -2588,6 +2511,6 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 54
+    "popularity_rank": 53
   }
 ]

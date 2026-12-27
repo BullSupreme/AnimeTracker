@@ -48,7 +48,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "RELEASING",
-    "popularity_rank": 50
+    "popularity_rank": 49
   },
   {
     "id": 152677,
@@ -102,83 +102,6 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 22
-  },
-  {
-    "id": 206814,
-    "mal_id": 63367,
-    "name": "Dragon Ball Super: Beerus",
-    "english_title": "Dragon Ball Super: Beerus",
-    "episode": 1,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
-    "trailer": {
-      "id": "CFgEL7ei8VE",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/CFgEL7ei8VE/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/206814",
-    "start_date": "2026-10-11",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Netflix",
-        "url": "https://www.netflix.com/title/83189604",
-        "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
-      },
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 36027,
-    "anilist_score": 79,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Sci-Fi"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 813,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Dragon Ball Z",
-          "english": "Dragon Ball Z"
-        },
-        "season": "SPRING",
-        "seasonYear": 1989
-      },
-      {
-        "id": 20635,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Dragon Ball Kai (2014)",
-          "english": "Dragon Ball Z Kai: The Final Chapters"
-        },
-        "season": "SPRING",
-        "seasonYear": 2014
-      },
-      {
-        "id": 170083,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Dragon Ball DAIMA",
-          "english": "Dragon Ball DAIMA"
-        },
-        "season": "FALL",
-        "seasonYear": 2024
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 15
+    "popularity_rank": 21
   }
 ]
