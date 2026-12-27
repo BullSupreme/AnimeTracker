@@ -29,7 +29,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 128513,
+    "popularity": 128909,
     "anilist_score": 84,
     "recently_finished": true,
     "genres": [
@@ -80,7 +80,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 123997,
+    "popularity": 124621,
     "anilist_score": 88,
     "recently_finished": true,
     "genres": [
@@ -105,48 +105,6 @@
     "season_year": 2026,
     "status": "FINISHED",
     "popularity_rank": 2
-  },
-  {
-    "id": 212888,
-    "mal_id": 64340,
-    "name": "Tempal: Item no Chikara",
-    "english_title": "Overgeared",
-    "episode": 12,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
-    "trailer": {
-      "id": "e1Km0FqUZl0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/e1Km0FqUZl0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/212888",
-    "start_date": "2026-09-27",
-    "end_date": "2026-12-13",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00384004",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 98017,
-    "anilist_score": 80,
-    "recently_finished": true,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 3
   },
   {
     "id": 180136,
@@ -178,7 +136,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 84671,
+    "popularity": 84940,
     "anilist_score": 69,
     "recently_finished": true,
     "genres": [
@@ -191,7 +149,7 @@
     "season": "SUMMER",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 4
+    "popularity_rank": 3
   },
   {
     "id": 205909,
@@ -218,7 +176,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 73249,
+    "popularity": 73926,
     "anilist_score": 77,
     "recently_finished": true,
     "genres": [
@@ -231,7 +189,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 5
+    "popularity_rank": 4
   },
   {
     "id": 191656,
@@ -239,7 +197,7 @@
     "name": "Seitokai ni mo Ana wa Aru!",
     "english_title": "Even the Student Council Has Its Holes!",
     "episode": 12,
-    "release_date": "2026-12-26",
+    "release_date": null,
     "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
@@ -258,9 +216,9 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 68632,
-    "anilist_score": 75,
-    "recently_finished": false,
+    "popularity": 69492,
+    "anilist_score": 77,
+    "recently_finished": true,
     "genres": [
       "Comedy",
       "Ecchi",
@@ -270,14 +228,14 @@
     "tags": [
       {
         "name": "Nudity",
-        "rank": 82
+        "rank": 81
       }
     ],
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 6
+    "popularity_rank": 5
   },
   {
     "id": 207329,
@@ -309,7 +267,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 66931,
+    "popularity": 67336,
     "anilist_score": 74,
     "recently_finished": true,
     "genres": [
@@ -324,7 +282,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 7
+    "popularity_rank": 6
   },
   {
     "id": 159042,
@@ -361,8 +319,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 61942,
-    "anilist_score": 75,
+    "popularity": 62060,
+    "anilist_score": 76,
     "recently_finished": true,
     "genres": [
       "Action",
@@ -386,7 +344,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 8
+    "popularity_rank": 7
   },
   {
     "id": 189123,
@@ -394,8 +352,8 @@
     "name": "Ao no Hako Season 2",
     "english_title": "Blue Box Season 2",
     "episode": 12,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
+    "release_date": null,
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
     "trailer": {
@@ -413,9 +371,9 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 59698,
+    "popularity": 59863,
     "anilist_score": 83,
-    "recently_finished": false,
+    "recently_finished": true,
     "genres": [
       "Romance",
       "Slice of Life",
@@ -437,8 +395,8 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 9
+    "status": "FINISHED",
+    "popularity_rank": 8
   },
   {
     "id": 213805,
@@ -465,7 +423,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 49647,
+    "popularity": 50157,
     "anilist_score": 86,
     "recently_finished": true,
     "genres": [
@@ -491,7 +449,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 10
+    "popularity_rank": 9
   },
   {
     "id": 178083,
@@ -523,8 +481,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
       }
     ],
-    "popularity": 44984,
-    "anilist_score": 77,
+    "popularity": 45167,
+    "anilist_score": 76,
     "recently_finished": true,
     "genres": [
       "Action",
@@ -549,7 +507,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 11
+    "popularity_rank": 10
   },
   {
     "id": 207191,
@@ -576,7 +534,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 44015,
+    "popularity": 44248,
     "anilist_score": 79,
     "recently_finished": true,
     "genres": [
@@ -594,7 +552,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 12
+    "popularity_rank": 11
   },
   {
     "id": 172192,
@@ -621,7 +579,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 41416,
+    "popularity": 41606,
     "anilist_score": 70,
     "recently_finished": true,
     "genres": [
@@ -646,7 +604,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 13
+    "popularity_rank": 12
   },
   {
     "id": 186541,
@@ -654,8 +612,8 @@
     "name": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
     "english_title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
     "episode": 13,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
+    "release_date": null,
+    "next_airing_date": null,
     "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
     "trailer": {
@@ -673,9 +631,9 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 37991,
+    "popularity": 38147,
     "anilist_score": 68,
-    "recently_finished": false,
+    "recently_finished": true,
     "genres": [
       "Action",
       "Comedy",
@@ -689,8 +647,8 @@
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 14
+    "status": "FINISHED",
+    "popularity_rank": 13
   },
   {
     "id": 208025,
@@ -717,7 +675,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 37440,
+    "popularity": 37548,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -741,17 +699,17 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 15
+    "popularity_rank": 14
   },
   {
     "id": 206814,
     "mal_id": 63367,
     "name": "Dragon Ball Super: Beerus",
     "english_title": "Dragon Ball Super: Beerus",
-    "episode": 12,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
-    "next_episode_number": 12,
+    "episode": 1,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 1,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
     "trailer": {
       "id": "CFgEL7ei8VE",
@@ -773,7 +731,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 35960,
+    "popularity": 36027,
     "anilist_score": 79,
     "recently_finished": false,
     "genres": [
@@ -818,68 +776,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 16
-  },
-  {
-    "id": 185756,
-    "mal_id": 60601,
-    "name": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
-    "english_title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-    "episode": 12,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185756-xPCl0RyQ7fXD.jpg",
-    "trailer": {
-      "id": "8_Lxr7vO9l0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/8_Lxr7vO9l0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/185756",
-    "start_date": "2026-09-28",
-    "end_date": "2026-12-13",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GG5H5XQMD/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLfEwGegYhFGY",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      },
-      {
-        "site": "Prime Video",
-        "url": "https://www.primevideo.com/detail/0NAAMI9E731PJGPMI0LOMQ8LW8",
-        "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
-      }
-    ],
-    "popularity": 35925,
-    "anilist_score": 71,
-    "recently_finished": true,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 178434,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 2nd Season",
-          "english": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 2"
-        },
-        "season": "FALL",
-        "seasonYear": 2024
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 17
+    "popularity_rank": 15
   },
   {
     "id": 202250,
@@ -911,7 +808,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 34840,
+    "popularity": 34998,
     "anilist_score": 63,
     "recently_finished": true,
     "genres": [
@@ -925,7 +822,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 18
+    "popularity_rank": 16
   },
   {
     "id": 169581,
@@ -952,7 +849,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 33501,
+    "popularity": 33667,
     "anilist_score": 71,
     "recently_finished": true,
     "genres": [
@@ -968,7 +865,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 19
+    "popularity_rank": 17
   },
   {
     "id": 205896,
@@ -976,8 +873,8 @@
     "name": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
     "english_title": "Full Clearing Another World under a Goddess with Zero Believers",
     "episode": 12,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
+    "release_date": null,
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
     "trailer": {
@@ -995,9 +892,9 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 32410,
+    "popularity": 32574,
     "anilist_score": 65,
-    "recently_finished": false,
+    "recently_finished": true,
     "genres": [
       "Adventure",
       "Fantasy"
@@ -1007,8 +904,8 @@
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 20
+    "status": "FINISHED",
+    "popularity_rank": 18
   },
   {
     "id": 191788,
@@ -1040,7 +937,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 32255,
+    "popularity": 32345,
     "anilist_score": 84,
     "recently_finished": true,
     "genres": [
@@ -1063,115 +960,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 21
-  },
-  {
-    "id": 152677,
-    "mal_id": 52480,
-    "name": "Tantei wa Mou, Shindeiru. Season 2",
-    "english_title": "The Detective Is Already Dead Season 2",
-    "episode": 13,
-    "release_date": "2026-12-30",
-    "next_airing_date": "2026-12-30",
-    "next_episode_number": 13,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-    "trailer": {
-      "id": "8AnNxEp733c",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/8AnNxEp733c/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/152677",
-    "start_date": "2026-10-07",
-    "end_date": "2026-12-30",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 29218,
-    "anilist_score": 69,
-    "recently_finished": false,
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Mystery",
-      "Romance",
-      "Supernatural"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 128712,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Tantei wa Mou, Shindeiru.",
-          "english": "The Detective Is Already Dead"
-        },
-        "season": "SUMMER",
-        "seasonYear": 2021
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 22
-  },
-  {
-    "id": 209219,
-    "mal_id": 63712,
-    "name": "Tensei Goblin Dakedo Shitsumon Aru?",
-    "english_title": "So What's Wrong with Getting Reborn as a Goblin?",
-    "episode": 12,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
-    "trailer": {
-      "id": "ynr8tFWrK4c",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/ynr8tFWrK4c/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/209219",
-    "start_date": "2026-10-05",
-    "end_date": "2026-12-21",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00384010/so-whats-wrong-with-getting-reborn-as-a-goblin",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 29208,
-    "anilist_score": 66,
-    "recently_finished": true,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Drama",
-      "Fantasy",
-      "Romance"
-    ],
-    "is_adult": false,
-    "tags": [
-      {
-        "name": "Nudity",
-        "rank": 20
-      }
-    ],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 23
+    "popularity_rank": 19
   },
   {
     "id": 211778,
@@ -1203,7 +992,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 29204,
+    "popularity": 29385,
     "anilist_score": 72,
     "recently_finished": true,
     "genres": [
@@ -1217,7 +1006,115 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 24
+    "popularity_rank": 20
+  },
+  {
+    "id": 209219,
+    "mal_id": 63712,
+    "name": "Tensei Goblin Dakedo Shitsumon Aru?",
+    "english_title": "So What's Wrong with Getting Reborn as a Goblin?",
+    "episode": 12,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+    "trailer": {
+      "id": "ynr8tFWrK4c",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/ynr8tFWrK4c/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/209219",
+    "start_date": "2026-10-05",
+    "end_date": "2026-12-21",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00384010/so-whats-wrong-with-getting-reborn-as-a-goblin",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      },
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      }
+    ],
+    "popularity": 29313,
+    "anilist_score": 66,
+    "recently_finished": true,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 20
+      }
+    ],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "popularity_rank": 21
+  },
+  {
+    "id": 152677,
+    "mal_id": 52480,
+    "name": "Tantei wa Mou, Shindeiru. Season 2",
+    "english_title": "The Detective Is Already Dead Season 2",
+    "episode": 13,
+    "release_date": "2026-12-30",
+    "next_airing_date": "2026-12-30",
+    "next_episode_number": 13,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+    "trailer": {
+      "id": "8AnNxEp733c",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/8AnNxEp733c/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/152677",
+    "start_date": "2026-10-07",
+    "end_date": "2026-12-30",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 29256,
+    "anilist_score": 69,
+    "recently_finished": false,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Mystery",
+      "Romance",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 128712,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Tantei wa Mou, Shindeiru.",
+          "english": "The Detective Is Already Dead"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2021
+      }
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 22
   },
   {
     "id": 209502,
@@ -1244,7 +1141,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28479,
+    "popularity": 28566,
     "anilist_score": 65,
     "recently_finished": true,
     "genres": [
@@ -1257,7 +1154,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 25
+    "popularity_rank": 23
   },
   {
     "id": 204011,
@@ -1284,7 +1181,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28109,
+    "popularity": 28193,
     "anilist_score": 69,
     "recently_finished": false,
     "genres": [
@@ -1298,7 +1195,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 26
+    "popularity_rank": 24
   },
   {
     "id": 212503,
@@ -1325,7 +1222,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 27924,
+    "popularity": 28055,
     "anilist_score": 64,
     "recently_finished": true,
     "genres": [
@@ -1355,7 +1252,53 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 27
+    "popularity_rank": 25
+  },
+  {
+    "id": 180894,
+    "mal_id": 59787,
+    "name": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+    "english_title": "Romelia War Chronicle",
+    "episode": 12,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180894-o3pz4DWFm3je.png",
+    "trailer": {
+      "id": "PxXPcoo8uGM",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/PxXPcoo8uGM/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/180894",
+    "start_date": "2026-10-03",
+    "end_date": "2026-12-19",
+    "streaming_links": [
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/@anime.romeliasenki",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      },
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00384007/romelia-war-chronicle",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 26202,
+    "anilist_score": 75,
+    "recently_finished": true,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "popularity_rank": 26
   },
   {
     "id": 204650,
@@ -1397,7 +1340,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 26099,
+    "popularity": 26154,
     "anilist_score": 72,
     "recently_finished": true,
     "genres": [
@@ -1422,53 +1365,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 28
-  },
-  {
-    "id": 180894,
-    "mal_id": 59787,
-    "name": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
-    "english_title": "Romelia War Chronicle",
-    "episode": 12,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180894-o3pz4DWFm3je.png",
-    "trailer": {
-      "id": "PxXPcoo8uGM",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/PxXPcoo8uGM/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/180894",
-    "start_date": "2026-10-03",
-    "end_date": "2026-12-19",
-    "streaming_links": [
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/@anime.romeliasenki",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      },
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00384007/romelia-war-chronicle",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 26096,
-    "anilist_score": 75,
-    "recently_finished": true,
-    "genres": [
-      "Adventure",
-      "Drama",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 29
+    "popularity_rank": 27
   },
   {
     "id": 187402,
@@ -1500,7 +1397,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 24108,
+    "popularity": 24218,
     "anilist_score": 70,
     "recently_finished": true,
     "genres": [
@@ -1514,7 +1411,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 30
+    "popularity_rank": 28
   },
   {
     "id": 206401,
@@ -1546,8 +1443,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 22738,
-    "anilist_score": 69,
+    "popularity": 22784,
+    "anilist_score": 68,
     "recently_finished": true,
     "genres": [
       "Drama",
@@ -1559,7 +1456,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 31
+    "popularity_rank": 29
   },
   {
     "id": 195571,
@@ -1586,7 +1483,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 21797,
+    "popularity": 22106,
     "anilist_score": 68,
     "recently_finished": true,
     "genres": [
@@ -1600,7 +1497,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 32
+    "popularity_rank": 30
   },
   {
     "id": 209872,
@@ -1627,7 +1524,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 21021,
+    "popularity": 21099,
     "anilist_score": 79,
     "recently_finished": true,
     "genres": [
@@ -1652,7 +1549,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 33
+    "popularity_rank": 31
   },
   {
     "id": 186742,
@@ -1679,7 +1576,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 20681,
+    "popularity": 20862,
     "anilist_score": 70,
     "recently_finished": true,
     "genres": [
@@ -1692,7 +1589,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 34
+    "popularity_rank": 32
   },
   {
     "id": 198727,
@@ -1719,7 +1616,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19700,
+    "popularity": 19759,
     "anilist_score": 78,
     "recently_finished": true,
     "genres": [
@@ -1743,7 +1640,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 35
+    "popularity_rank": 33
   },
   {
     "id": 176314,
@@ -1770,7 +1667,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 18530,
+    "popularity": 18585,
     "anilist_score": 71,
     "recently_finished": true,
     "genres": [
@@ -1795,7 +1692,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 36
+    "popularity_rank": 34
   },
   {
     "id": 200455,
@@ -1822,7 +1719,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 17723,
+    "popularity": 17786,
     "anilist_score": 68,
     "recently_finished": true,
     "genres": [
@@ -1836,7 +1733,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 37
+    "popularity_rank": 35
   },
   {
     "id": 211877,
@@ -1863,7 +1760,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 16964,
+    "popularity": 17060,
     "anilist_score": 47,
     "recently_finished": true,
     "genres": [
@@ -1882,7 +1779,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 38
+    "popularity_rank": 36
   },
   {
     "id": 203490,
@@ -1909,7 +1806,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 15291,
+    "popularity": 15333,
     "anilist_score": 71,
     "recently_finished": true,
     "genres": [
@@ -1923,7 +1820,7 @@
     "season": "SUMMER",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 39
+    "popularity_rank": 37
   },
   {
     "id": 199007,
@@ -1950,8 +1847,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13905,
-    "anilist_score": 57,
+    "popularity": 14108,
+    "anilist_score": 61,
     "recently_finished": true,
     "genres": [
       "Action",
@@ -1966,7 +1863,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 40
+    "popularity_rank": 38
   },
   {
     "id": 207809,
@@ -1993,7 +1890,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 12779,
+    "popularity": 12786,
     "anilist_score": 61,
     "recently_finished": true,
     "genres": [
@@ -2009,7 +1906,7 @@
     "season": "SUMMER",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 41
+    "popularity_rank": 39
   },
   {
     "id": 213657,
@@ -2017,8 +1914,8 @@
     "name": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
     "english_title": "Mission: Yozakura Family Season 2 Part 2",
     "episode": 12,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
+    "release_date": null,
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213657-ORNXVEBCjXaz.jpg",
     "trailer": {
@@ -2041,9 +1938,9 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 12509,
+    "popularity": 12558,
     "anilist_score": 73,
-    "recently_finished": false,
+    "recently_finished": true,
     "genres": [
       "Action",
       "Comedy",
@@ -2065,8 +1962,8 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 42
+    "status": "FINISHED",
+    "popularity_rank": 40
   },
   {
     "id": 209499,
@@ -2093,7 +1990,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 11407,
+    "popularity": 11436,
     "anilist_score": 64,
     "recently_finished": true,
     "genres": [
@@ -2106,7 +2003,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 43
+    "popularity_rank": 41
   },
   {
     "id": 200294,
@@ -2138,7 +2035,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8898,
+    "popularity": 8926,
     "anilist_score": 68,
     "recently_finished": true,
     "genres": [
@@ -2151,7 +2048,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 44
+    "popularity_rank": 42
   },
   {
     "id": 160803,
@@ -2188,7 +2085,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8585,
+    "popularity": 8602,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -2214,7 +2111,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 45
+    "popularity_rank": 43
   },
   {
     "id": 203473,
@@ -2237,7 +2134,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 8465,
+    "popularity": 8555,
     "anilist_score": 52,
     "recently_finished": true,
     "genres": [
@@ -2251,7 +2148,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 46
+    "popularity_rank": 44
   },
   {
     "id": 202079,
@@ -2283,7 +2180,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 7394,
+    "popularity": 7417,
     "anilist_score": 65,
     "recently_finished": true,
     "genres": [
@@ -2296,7 +2193,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 47
+    "popularity_rank": 45
   },
   {
     "id": 216895,
@@ -2323,7 +2220,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 6535,
+    "popularity": 6565,
     "anilist_score": 59,
     "recently_finished": true,
     "genres": [
@@ -2336,7 +2233,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 48
+    "popularity_rank": 46
   },
   {
     "id": 209562,
@@ -2363,7 +2260,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5668,
+    "popularity": 5674,
     "anilist_score": 54,
     "recently_finished": true,
     "genres": [
@@ -2376,7 +2273,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 49
+    "popularity_rank": 47
   },
   {
     "id": 213658,
@@ -2384,8 +2281,8 @@
     "name": "Diamond no Ace act II: Second Season Part 2",
     "english_title": "Ace of the Diamond act II -Second Season-",
     "episode": 12,
-    "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
+    "release_date": null,
+    "next_airing_date": null,
     "next_episode_number": 12,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213658-D3BPJaqawLxS.png",
     "trailer": {
@@ -2403,9 +2300,9 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5637,
-    "anilist_score": 84,
-    "recently_finished": false,
+    "popularity": 5652,
+    "anilist_score": 83,
+    "recently_finished": true,
     "genres": [
       "Sports"
     ],
@@ -2425,8 +2322,8 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 50
+    "status": "FINISHED",
+    "popularity_rank": 48
   },
   {
     "id": 199594,
@@ -2458,7 +2355,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 5028,
+    "popularity": 5048,
     "anilist_score": 63,
     "recently_finished": true,
     "genres": [
@@ -2470,7 +2367,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 51
+    "popularity_rank": 49
   },
   {
     "id": 202282,
@@ -2497,7 +2394,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 4600,
+    "popularity": 4724,
     "anilist_score": 68,
     "recently_finished": false,
     "genres": [
@@ -2521,7 +2418,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "RELEASING",
-    "popularity_rank": 52
+    "popularity_rank": 50
   },
   {
     "id": 188034,
@@ -2542,7 +2439,7 @@
     "start_date": "2026-10-08",
     "end_date": "2026-12-24",
     "streaming_links": [],
-    "popularity": 4452,
+    "popularity": 4458,
     "anilist_score": 75,
     "recently_finished": true,
     "genres": [
@@ -2554,7 +2451,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 53
+    "popularity_rank": 51
   },
   {
     "id": 199426,
@@ -2563,7 +2460,7 @@
     "english_title": "HOTEL INHUMANS Season 2",
     "episode": 13,
     "release_date": "2026-12-27",
-    "next_airing_date": "2026-12-27",
+    "next_airing_date": null,
     "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
     "trailer": null,
@@ -2582,7 +2479,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4371,
+    "popularity": 4381,
     "anilist_score": 62,
     "recently_finished": false,
     "genres": [
@@ -2606,7 +2503,47 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 54
+    "popularity_rank": 52
+  },
+  {
+    "id": 213068,
+    "mal_id": 64344,
+    "name": "Juuou Mujin Dandivine",
+    "english_title": "Dandivine",
+    "episode": 12,
+    "release_date": "2026-12-27",
+    "next_airing_date": null,
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213068-aFSedkY5bQ4m.png",
+    "trailer": {
+      "id": "ihJfkOT_0wU",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/ihJfkOT_0wU/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213068",
+    "start_date": "2026-10-08",
+    "end_date": "2026-12-29",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00385792/dandivine",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 4218,
+    "anilist_score": 50,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Mecha"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "popularity_rank": 53
   },
   {
     "id": 179876,
@@ -2638,7 +2575,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 4082,
+    "popularity": 4093,
     "anilist_score": 55,
     "recently_finished": true,
     "genres": [
@@ -2651,53 +2588,6 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 55
-  },
-  {
-    "id": 207084,
-    "mal_id": 63396,
-    "name": "Onee-chan Gokko",
-    "english_title": "Playing Sister",
-    "episode": 3,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 3,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207084-5ERIoIDjU76C.jpg",
-    "trailer": {
-      "id": "Asmti3OS0W0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/Asmti3OS0W0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/207084",
-    "start_date": "2026-01-31",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/watch?v=0q6uIpgQpGE",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/watch?v=RG_hkYEpGBM",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 2035,
-    "anilist_score": 70,
-    "recently_finished": false,
-    "genres": [
-      "Mystery",
-      "Psychological",
-      "Supernatural",
-      "Thriller"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 56
+    "popularity_rank": 54
   }
 ]
