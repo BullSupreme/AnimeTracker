@@ -1,56 +1,5 @@
 [
   {
-    "id": 202282,
-    "mal_id": 60348,
-    "name": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
-    "english_title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
-    "episode": 2,
-    "release_date": "2026-12-29",
-    "next_airing_date": "2026-12-29",
-    "next_episode_number": 2,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-gGj9USPkRIJ6.jpg",
-    "trailer": {
-      "id": "-NF3hbmXclE",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/-NF3hbmXclE/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/202282",
-    "start_date": "2026-12-23",
-    "end_date": "2027-02-10",
-    "streaming_links": [
-      {
-        "site": "Disney Plus",
-        "url": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
-        "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
-      }
-    ],
-    "popularity": 4724,
-    "anilist_score": 68,
-    "recently_finished": false,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 140291,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL",
-          "english": "Disney Twisted-Wonderland: The Animation - Episode of Heartslabyul"
-        },
-        "season": "FALL",
-        "seasonYear": 2025
-      }
-    ],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "RELEASING",
-    "popularity_rank": 49
-  },
-  {
     "id": 152677,
     "mal_id": 52480,
     "name": "Tantei wa Mou, Shindeiru. Season 2",
