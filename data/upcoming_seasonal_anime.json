@@ -37,7 +37,7 @@
       }
     ],
     "status": null,
-    "popularity": 54160,
+    "popularity": 54559,
     "favourites": 736,
     "anilist_score": null,
     "streaming_links": [],
@@ -69,7 +69,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 50007,
+    "popularity": 50571,
     "favourites": 842,
     "anilist_score": null,
     "streaming_links": [],
@@ -115,7 +115,7 @@
       }
     ],
     "status": null,
-    "popularity": 48292,
+    "popularity": 48599,
     "favourites": 799,
     "anilist_score": null,
     "streaming_links": [],
@@ -158,7 +158,7 @@
       }
     ],
     "status": null,
-    "popularity": 38433,
+    "popularity": 38738,
     "favourites": 424,
     "anilist_score": null,
     "streaming_links": [],
@@ -205,7 +205,7 @@
       }
     ],
     "status": null,
-    "popularity": 37734,
+    "popularity": 38095,
     "favourites": 466,
     "anilist_score": null,
     "streaming_links": [],
@@ -236,7 +236,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 37229,
+    "popularity": 37420,
     "favourites": 614,
     "anilist_score": null,
     "streaming_links": [],
@@ -270,7 +270,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 29578,
+    "popularity": 29909,
     "favourites": 245,
     "anilist_score": null,
     "streaming_links": [],
@@ -315,7 +315,7 @@
       }
     ],
     "status": null,
-    "popularity": 24005,
+    "popularity": 24251,
     "favourites": 233,
     "anilist_score": null,
     "streaming_links": [],
@@ -359,7 +359,7 @@
       }
     ],
     "status": null,
-    "popularity": 21637,
+    "popularity": 21806,
     "favourites": 224,
     "anilist_score": null,
     "streaming_links": [],
@@ -392,7 +392,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 21152,
+    "popularity": 21416,
     "favourites": 217,
     "anilist_score": null,
     "streaming_links": [],
@@ -437,7 +437,7 @@
       }
     ],
     "status": null,
-    "popularity": 20149,
+    "popularity": 20353,
     "favourites": 174,
     "anilist_score": null,
     "streaming_links": [],
@@ -470,7 +470,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 18907,
+    "popularity": 19220,
     "favourites": 190,
     "anilist_score": null,
     "streaming_links": [],
@@ -515,11 +515,44 @@
       }
     ],
     "status": null,
-    "popularity": 17811,
+    "popularity": 18048,
     "favourites": 241,
     "anilist_score": null,
     "streaming_links": [],
     "popularity_rank": 13
+  },
+  {
+    "id": 216624,
+    "mal_id": 64950,
+    "name": "Shishite Ikiru SSS-kyuu Hunter",
+    "english_title": "SSS-Class Revival Hunter",
+    "episode": 1,
+    "release_date": "2027-01-07",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
+    "trailer": {
+      "id": "AcUK2UCwxrk",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/AcUK2UCwxrk/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/216624",
+    "start_date": "2027-01-07",
+    "season": "WINTER",
+    "season_year": 2027,
+    "studios": "STUDIO fu, HAYATE",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "status": null,
+    "popularity": 15591,
+    "favourites": 186,
+    "anilist_score": null,
+    "streaming_links": [],
+    "popularity_rank": 14
   },
   {
     "id": 217070,
@@ -559,41 +592,8 @@
       }
     ],
     "status": null,
-    "popularity": 15321,
+    "popularity": 15518,
     "favourites": 146,
-    "anilist_score": null,
-    "streaming_links": [],
-    "popularity_rank": 14
-  },
-  {
-    "id": 216624,
-    "mal_id": 64950,
-    "name": "Shishite Ikiru SSS-kyuu Hunter",
-    "english_title": "SSS-Class Revival Hunter",
-    "episode": 1,
-    "release_date": "2027-01-07",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
-    "trailer": {
-      "id": "AcUK2UCwxrk",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/AcUK2UCwxrk/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/216624",
-    "start_date": "2027-01-07",
-    "season": "WINTER",
-    "season_year": 2027,
-    "studios": "STUDIO fu, HAYATE",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "status": null,
-    "popularity": 15282,
-    "favourites": 186,
     "anilist_score": null,
     "streaming_links": [],
     "popularity_rank": 15
@@ -625,7 +625,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 13368,
+    "popularity": 13572,
     "favourites": 78,
     "anilist_score": null,
     "streaming_links": [],
@@ -660,7 +660,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 13157,
+    "popularity": 13442,
     "favourites": 120,
     "anilist_score": null,
     "streaming_links": [],
@@ -703,7 +703,7 @@
       }
     ],
     "status": null,
-    "popularity": 12492,
+    "popularity": 12620,
     "favourites": 147,
     "anilist_score": null,
     "streaming_links": [],
@@ -750,7 +750,7 @@
       }
     ],
     "status": null,
-    "popularity": 11781,
+    "popularity": 12027,
     "favourites": 187,
     "anilist_score": null,
     "streaming_links": [],
@@ -781,7 +781,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 11522,
+    "popularity": 11698,
     "favourites": 63,
     "anilist_score": null,
     "streaming_links": [],
@@ -814,7 +814,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 10206,
+    "popularity": 10381,
     "favourites": 87,
     "anilist_score": null,
     "streaming_links": [],
@@ -847,7 +847,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 9914,
+    "popularity": 10112,
     "favourites": 97,
     "anilist_score": null,
     "streaming_links": [],
@@ -880,7 +880,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 9877,
+    "popularity": 10010,
     "favourites": 45,
     "anilist_score": null,
     "streaming_links": [],
@@ -922,7 +922,7 @@
       }
     ],
     "status": null,
-    "popularity": 9877,
+    "popularity": 9997,
     "favourites": 55,
     "anilist_score": null,
     "streaming_links": [],
@@ -957,7 +957,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 8831,
+    "popularity": 8996,
     "favourites": 79,
     "anilist_score": null,
     "streaming_links": [],
@@ -989,7 +989,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 8232,
+    "popularity": 8345,
     "favourites": 108,
     "anilist_score": null,
     "streaming_links": [],
@@ -1021,7 +1021,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 7496,
+    "popularity": 7675,
     "favourites": 81,
     "anilist_score": null,
     "streaming_links": [],
@@ -1059,7 +1059,7 @@
     ],
     "prequels": [],
     "status": null,
-    "popularity": 7495,
+    "popularity": 7654,
     "favourites": 56,
     "anilist_score": null,
     "streaming_links": [],
@@ -1092,7 +1092,7 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 6218,
+    "popularity": 6344,
     "favourites": 42,
     "anilist_score": null,
     "streaming_links": [],
@@ -1124,45 +1124,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 6139,
+    "popularity": 6293,
     "favourites": 62,
     "anilist_score": null,
     "streaming_links": [],
     "popularity_rank": 30
-  },
-  {
-    "id": 213497,
-    "mal_id": 64467,
-    "name": "Sudachi no Maoujou",
-    "english_title": "The Fledgling Demon Lord's Starter Shop",
-    "episode": 1,
-    "release_date": "2026-12-31",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
-    "trailer": {
-      "id": "7JCdAr1CsSQ",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/7JCdAr1CsSQ/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/213497",
-    "start_date": "2026-12-31",
-    "season": "WINTER",
-    "season_year": 2027,
-    "studios": "project No.9, Avex Pictures",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "status": null,
-    "popularity": 6094,
-    "favourites": 61,
-    "anilist_score": null,
-    "streaming_links": [],
-    "popularity_rank": 31
   },
   {
     "id": 210199,
@@ -1204,8 +1170,42 @@
       }
     ],
     "status": null,
-    "popularity": 6007,
+    "popularity": 6053,
     "favourites": 82,
+    "anilist_score": null,
+    "streaming_links": [],
+    "popularity_rank": 31
+  },
+  {
+    "id": 197095,
+    "mal_id": 62188,
+    "name": "Kaketa Tsuki no Mercedes",
+    "english_title": "Mercedes and the Waning Moon",
+    "episode": 1,
+    "release_date": "2027-01-10",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg",
+    "trailer": {
+      "id": "TttLnY4rZ1E",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/TttLnY4rZ1E/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/197095",
+    "start_date": "2027-01-10",
+    "season": "WINTER",
+    "season_year": 2027,
+    "studios": "Teddy, Hakuhodo DY Music & Pictures",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "status": null,
+    "popularity": 6041,
+    "favourites": 46,
     "anilist_score": null,
     "streaming_links": [],
     "popularity_rank": 32
@@ -1247,45 +1247,11 @@
       }
     ],
     "status": null,
-    "popularity": 5991,
+    "popularity": 6039,
     "favourites": 51,
     "anilist_score": null,
     "streaming_links": [],
     "popularity_rank": 33
-  },
-  {
-    "id": 197095,
-    "mal_id": 62188,
-    "name": "Kaketa Tsuki no Mercedes",
-    "english_title": "Mercedes and the Waning Moon",
-    "episode": 1,
-    "release_date": "2027-01-10",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg",
-    "trailer": {
-      "id": "TttLnY4rZ1E",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/TttLnY4rZ1E/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/197095",
-    "start_date": "2027-01-10",
-    "season": "WINTER",
-    "season_year": 2027,
-    "studios": "Teddy, Hakuhodo DY Music & Pictures",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "status": null,
-    "popularity": 5904,
-    "favourites": 46,
-    "anilist_score": null,
-    "streaming_links": [],
-    "popularity_rank": 34
   },
   {
     "id": 206798,
@@ -1320,11 +1286,11 @@
     ],
     "prequels": [],
     "status": null,
-    "popularity": 5597,
+    "popularity": 5768,
     "favourites": 64,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 35
+    "popularity_rank": 34
   },
   {
     "id": 187303,
@@ -1355,11 +1321,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 5401,
+    "popularity": 5492,
     "favourites": 47,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 36
+    "popularity_rank": 35
   },
   {
     "id": 174427,
@@ -1394,11 +1360,11 @@
     ],
     "prequels": [],
     "status": null,
-    "popularity": 5335,
+    "popularity": 5458,
     "favourites": 65,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 37
+    "popularity_rank": 36
   },
   {
     "id": 194030,
@@ -1430,11 +1396,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 5213,
+    "popularity": 5313,
     "favourites": 50,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 38
+    "popularity_rank": 37
   },
   {
     "id": 198728,
@@ -1462,11 +1428,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 4967,
+    "popularity": 5054,
     "favourites": 19,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 39
+    "popularity_rank": 38
   },
   {
     "id": 199590,
@@ -1495,11 +1461,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 4727,
+    "popularity": 4849,
     "favourites": 28,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 40
+    "popularity_rank": 39
   },
   {
     "id": 209221,
@@ -1528,54 +1494,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 4275,
+    "popularity": 4374,
     "favourites": 31,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 41
-  },
-  {
-    "id": 217011,
-    "mal_id": 65025,
-    "name": "Neko to Ryuu 2nd Season",
-    "english_title": "The Cat and the Dragon Season 2",
-    "episode": 1,
-    "release_date": "2027-01-09",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
-    "trailer": {
-      "id": "PPBZK_tA8C0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/PPBZK_tA8C0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/217011",
-    "start_date": "2027-01-09",
-    "season": "WINTER",
-    "season_year": 2027,
-    "studios": "OLM",
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 186863,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Neko to Ryuu",
-          "english": "The Cat and the Dragon"
-        },
-        "season": "SUMMER",
-        "seasonYear": 2026
-      }
-    ],
-    "status": null,
-    "popularity": 4072,
-    "favourites": 28,
-    "anilist_score": null,
-    "streaming_links": [],
-    "popularity_rank": 42
+    "popularity_rank": 40
   },
   {
     "id": 205430,
@@ -1604,15 +1527,58 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 4042,
+    "popularity": 4187,
     "favourites": 33,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 43
+    "popularity_rank": 41
+  },
+  {
+    "id": 217011,
+    "mal_id": 65025,
+    "name": "Neko to Ryuu 2nd Season",
+    "english_title": "The Cat and the Dragon Season 2",
+    "episode": 1,
+    "release_date": "2027-01-02",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
+    "trailer": {
+      "id": "PPBZK_tA8C0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/PPBZK_tA8C0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/217011",
+    "start_date": "2027-01-02",
+    "season": "WINTER",
+    "season_year": 2027,
+    "studios": "OLM",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 186863,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Neko to Ryuu",
+          "english": "The Cat and the Dragon"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2026
+      }
+    ],
+    "status": null,
+    "popularity": 4156,
+    "favourites": 28,
+    "anilist_score": null,
+    "streaming_links": [],
+    "popularity_rank": 42
   },
   {
     "id": 211258,
-    "mal_id": null,
+    "mal_id": 63998,
     "name": "Arafou Kenja no Isekai Seikatsu Nikki",
     "english_title": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
     "episode": 1,
@@ -1637,11 +1603,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 3902,
+    "popularity": 4093,
     "favourites": 39,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 44
+    "popularity_rank": 43
   },
   {
     "id": 214055,
@@ -1670,11 +1636,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 3461,
+    "popularity": 3587,
     "favourites": 31,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 45
+    "popularity_rank": 44
   },
   {
     "id": 214049,
@@ -1702,11 +1668,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 3392,
+    "popularity": 3480,
     "favourites": 24,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 46
+    "popularity_rank": 45
   },
   {
     "id": 214461,
@@ -1735,11 +1701,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 3346,
+    "popularity": 3466,
     "favourites": 22,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 47
+    "popularity_rank": 46
   },
   {
     "id": 209224,
@@ -1769,11 +1735,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 3183,
+    "popularity": 3321,
     "favourites": 24,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 48
+    "popularity_rank": 47
   },
   {
     "id": 199337,
@@ -1812,11 +1778,11 @@
       }
     ],
     "status": null,
-    "popularity": 3171,
+    "popularity": 3205,
     "favourites": 17,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 49
+    "popularity_rank": 48
   },
   {
     "id": 207328,
@@ -1846,11 +1812,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 3087,
+    "popularity": 3196,
     "favourites": 24,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 50
+    "popularity_rank": 49
   },
   {
     "id": 219621,
@@ -1882,17 +1848,17 @@
     ],
     "prequels": [],
     "status": null,
-    "popularity": 2957,
+    "popularity": 3072,
     "favourites": 34,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 51
+    "popularity_rank": 50
   },
   {
     "id": 188546,
     "mal_id": 61282,
     "name": "Ore to Yuu-nii!",
-    "english_title": null,
+    "english_title": "Yu-ni and Me!",
     "episode": 1,
     "release_date": "2027-01-10",
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188546-D7i6uOvfGD9p.jpg",
@@ -1914,11 +1880,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 2932,
+    "popularity": 2983,
     "favourites": 45,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 52
+    "popularity_rank": 51
   },
   {
     "id": 185697,
@@ -1943,11 +1909,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 2896,
+    "popularity": 2961,
     "favourites": 17,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 53
+    "popularity_rank": 52
   },
   {
     "id": 214969,
@@ -1975,11 +1941,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 2826,
+    "popularity": 2916,
     "favourites": 11,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 54
+    "popularity_rank": 53
   },
   {
     "id": 211070,
@@ -2008,15 +1974,15 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 2801,
+    "popularity": 2868,
     "favourites": 22,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 55
+    "popularity_rank": 54
   },
   {
     "id": 217433,
-    "mal_id": null,
+    "mal_id": 65078,
     "name": "Mera×Death: Shinigami to Boku no Ijou na Koi",
     "english_title": null,
     "episode": 1,
@@ -2042,11 +2008,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 2437,
+    "popularity": 2809,
     "favourites": 39,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 56
+    "popularity_rank": 55
   },
   {
     "id": 219866,
@@ -2077,11 +2043,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 2150,
+    "popularity": 2247,
     "favourites": 13,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 57
+    "popularity_rank": 56
   },
   {
     "id": 210157,
@@ -2120,43 +2086,11 @@
       }
     ],
     "status": null,
-    "popularity": 1900,
+    "popularity": 1933,
     "favourites": 18,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 58
-  },
-  {
-    "id": 203116,
-    "mal_id": null,
-    "name": "Charisma",
-    "english_title": null,
-    "episode": 1,
-    "release_date": "2027-01-07",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203116-d21HYBfgobvp.png",
-    "trailer": {
-      "id": "RXbEqZ3CzIQ",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/RXbEqZ3CzIQ/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/203116",
-    "start_date": "2027-01-07",
-    "season": "WINTER",
-    "season_year": 2027,
-    "studios": "Dazed, PIERROT FILMS",
-    "genres": [
-      "Comedy",
-      "Music"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "status": null,
-    "popularity": 1599,
-    "favourites": 21,
-    "anilist_score": null,
-    "streaming_links": [],
-    "popularity_rank": 59
+    "popularity_rank": 57
   },
   {
     "id": 221732,
@@ -2192,8 +2126,71 @@
       }
     ],
     "status": null,
-    "popularity": 1458,
+    "popularity": 1645,
     "favourites": 12,
+    "anilist_score": null,
+    "streaming_links": [],
+    "popularity_rank": 58
+  },
+  {
+    "id": 203116,
+    "mal_id": null,
+    "name": "Charisma",
+    "english_title": null,
+    "episode": 1,
+    "release_date": "2027-01-07",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203116-d21HYBfgobvp.png",
+    "trailer": {
+      "id": "RXbEqZ3CzIQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/RXbEqZ3CzIQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/203116",
+    "start_date": "2027-01-07",
+    "season": "WINTER",
+    "season_year": 2027,
+    "studios": "Dazed, PIERROT FILMS",
+    "genres": [
+      "Comedy",
+      "Music"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "status": null,
+    "popularity": 1621,
+    "favourites": 21,
+    "anilist_score": null,
+    "streaming_links": [],
+    "popularity_rank": 59
+  },
+  {
+    "id": 213498,
+    "mal_id": 64466,
+    "name": "Nabe ni Dangan wo Ukenagara",
+    "english_title": null,
+    "episode": 1,
+    "release_date": "2027-01-06",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-8cGkVASJBcAL.jpg",
+    "trailer": {
+      "id": "r3LJQQ7y_w0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/r3LJQQ7y_w0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213498",
+    "start_date": "2027-01-06",
+    "season": "WINTER",
+    "season_year": 2027,
+    "studios": "J.C.STAFF, Asmik Ace",
+    "genres": [
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "status": null,
+    "popularity": 1417,
+    "favourites": 6,
     "anilist_score": null,
     "streaming_links": [],
     "popularity_rank": 60
@@ -2236,42 +2233,11 @@
       }
     ],
     "status": null,
-    "popularity": 1392,
+    "popularity": 1409,
     "favourites": 11,
     "anilist_score": null,
     "streaming_links": [],
     "popularity_rank": 61
-  },
-  {
-    "id": 213498,
-    "mal_id": 64466,
-    "name": "Nabe ni Dangan wo Ukenagara",
-    "english_title": null,
-    "episode": 1,
-    "release_date": "2027-01-06",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-8cGkVASJBcAL.jpg",
-    "trailer": {
-      "id": "r3LJQQ7y_w0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/r3LJQQ7y_w0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/213498",
-    "start_date": "2027-01-06",
-    "season": "WINTER",
-    "season_year": 2027,
-    "studios": "J.C.STAFF, Asmik Ace",
-    "genres": [
-      "Slice of Life"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "status": null,
-    "popularity": 1368,
-    "favourites": 6,
-    "anilist_score": null,
-    "streaming_links": [],
-    "popularity_rank": 62
   },
   {
     "id": 213987,
@@ -2299,11 +2265,11 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 1263,
+    "popularity": 1269,
     "favourites": 10,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 63
+    "popularity_rank": 62
   },
   {
     "id": 216404,
@@ -2332,10 +2298,10 @@
     "tags": [],
     "prequels": [],
     "status": null,
-    "popularity": 1046,
+    "popularity": 1076,
     "favourites": 8,
     "anilist_score": null,
     "streaming_links": [],
-    "popularity_rank": 64
+    "popularity_rank": 63
   }
 ]
