@@ -20,7 +20,7 @@ def get_next_season(now):
 
 
 def is_paused_past_season(anime, today):
-    if anime.get("scheduled_date") in (today.isoformat(), (today + timedelta(days=1)).isoformat()):
+    if anime.get("scheduled_date") in ((today + timedelta(days=offset)).isoformat() for offset in (-1, 0, 1)):
         return False
     status = anime.get('status')
     next_episode = anime.get('nextAiringEpisode') or {}

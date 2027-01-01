@@ -33,7 +33,7 @@ query ($page: Int, $perPage: Int, $startDate: FuzzyDateInt, $endDate: FuzzyDateI
         pageInfo { hasNextPage currentPage total }
         media(
             type: ANIME,
-            format_in: [TV, ONA, TV_SHORT],
+            format_in: [TV, ONA, TV_SHORT, SPECIAL],
             sort: [START_DATE],
             startDate_greater: $startDate,
             startDate_lesser: $endDate,
@@ -231,7 +231,7 @@ def run_full_scan():
     Checkpoints to disk after each window so progress is never lost.
     """
     print("=== FULL HISTORICAL SCAN ===")
-    print("Fetches all TV/ONA anime from 1990 to present in 2-year windows.")
+    print("Fetches TV, TV short, ONA and special anime from 1990 to present in 2-year windows.")
     print("Progress is saved after each window — safe to re-run if interrupted.\n")
 
     catalog = load_catalog()
@@ -241,8 +241,9 @@ def run_full_scan():
     year = 1990
     while year <= today.year:
         year_end = min(year + 1, today.year)
-        start_fuzzy = fuzzy_date(year, 1, 1)
-        end_fuzzy = fuzzy_date(year_end, 12, 31)
+        # AniList startDate_greater and startDate_lesser are exclusive.
+        start_fuzzy = fuzzy_date(year - 1, 12, 31)
+        end_fuzzy = fuzzy_date(year_end + 1, 1, 1)
         label = f"{year}" if year == year_end else f"{year}-{year_end}"
 
         print(f"\n[{label}]")
@@ -295,32 +296,18 @@ def run_incremental():
     today = date.today()
     catalog = load_catalog()
 
-    # Current month
-    current_start = fuzzy_date(today.year, today.month, 1)
-    current_last_day = monthrange(today.year, today.month)[1]
-    current_end = fuzzy_date(today.year, today.month, current_last_day)
-
-    # Previous month
-    if today.month == 1:
-        prev_year, prev_month = today.year - 1, 12
-    else:
-        prev_year, prev_month = today.year, today.month - 1
-
-    prev_start = fuzzy_date(prev_year, prev_month, 1)
-    prev_last_day = monthrange(prev_year, prev_month)[1]
-    prev_end = fuzzy_date(prev_year, prev_month, prev_last_day)
-
-    print(f"\nFetching {prev_year}-{prev_month:02d}...")
-    prev_anime = fetch_by_date_range(prev_start, prev_end, label=f"{prev_year}-{prev_month:02d}")
-    if prev_anime:
-        catalog = merge_into_catalog(catalog, prev_anime)
-
-    time.sleep(1)
-
-    print(f"\nFetching {today.year}-{today.month:02d}...")
-    curr_anime = fetch_by_date_range(current_start, current_end, label=f"{today.year}-{today.month:02d}")
-    if curr_anime:
-        catalog = merge_into_catalog(catalog, curr_anime)
+    current = today.replace(day=1)
+    previous = (current - timedelta(days=1)).replace(day=1)
+    for first in (previous, current):
+        # Request the whole month, including the first and last days.
+        before = first - timedelta(days=1)
+        after = first + timedelta(days=monthrange(first.year, first.month)[1])
+        entries = fetch_by_date_range(int(before.strftime("%Y%m%d")), int(after.strftime("%Y%m%d")),
+                                      label=first.strftime("%Y-%m"))
+        if entries:
+            catalog = merge_into_catalog(catalog, entries)
+        if first == previous:
+            time.sleep(1)
 
     save_catalog(catalog)
     print("=== INCREMENTAL UPDATE COMPLETE ===")

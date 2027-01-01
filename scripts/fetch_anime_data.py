@@ -19,6 +19,7 @@ except ImportError:
 
 # Configuration
 ANILIST_API_URL = "https://graphql.anilist.co"
+TRACKED_FORMATS = ("TV", "ONA", "TV_SHORT", "SPECIAL")
 CALENDAR_HISTORY_FILE = "data/calendar_history.json"
 CALENDAR_HISTORY_DAYS = 30
 
@@ -258,8 +259,7 @@ def fetch_pages(query, variables, field="media"):
 
 
 def fetch_daily_airings(now):
-    # AniList's greater/less filters are exclusive. Bound both days by local
-    # midnights rather than adding 48 hours across a daylight-saving change.
+    # Include yesterday for missed premieres. Use local midnights across DST.
     start = now.replace(hour=0, minute=0, second=0, microsecond=0)
     query = """
     query ($page: Int, $perPage: Int, $after: Int, $before: Int) {
@@ -272,7 +272,7 @@ def fetch_daily_airings(now):
     }
     """
     return fetch_pages(query.replace("MEDIA_FIELDS", MEDIA_FIELDS), {
-        "after": int(start.timestamp()) - 1,
+        "after": int((start - timedelta(days=1)).timestamp()) - 1,
         "before": int((start + timedelta(days=2)).timestamp()),
     }, "airingSchedules")
 
@@ -284,12 +284,12 @@ def fetch_current_anime(now=None):
            $end: FuzzyDateInt, $season: MediaSeason, $year: Int) {
         Page(page: $page, perPage: $perPage) {
             pageInfo { currentPage hasNextPage }
-            media(status: $status, type: ANIME, format_in: [TV, ONA, TV_SHORT],
+            media(status: $status, type: ANIME, format_in: [TRACKED_FORMATS],
                   sort: [POPULARITY_DESC], endDate_greater: $start, endDate_lesser: $end,
                   season: $season, seasonYear: $year) { MEDIA_FIELDS }
         }
     }
-    """.replace("MEDIA_FIELDS", MEDIA_FIELDS)
+    """.replace("MEDIA_FIELDS", MEDIA_FIELDS).replace("TRACKED_FORMATS", ", ".join(TRACKED_FORMATS))
     try:
         media = fetch_pages(query, {"status": "RELEASING"})
         if not media:
@@ -304,16 +304,20 @@ def fetch_current_anime(now=None):
         }))
         by_id = {item["id"]: item for item in media}
         # A premiere can belong to next season, and nextAiringEpisode moves
-        # forward as soon as the episode airs. Keep the first scheduled slot.
+        # forward as soon as the episode airs. Group same-day drops on one card.
+        today = now.date().isoformat()
         for slot in fetch_daily_airings(now):
             item = slot.get("media")
-            if not item or item.get("format") not in {"TV", "ONA", "TV_SHORT"}:
+            if not item or item.get("format") not in TRACKED_FORMATS:
                 continue
             show = by_id.setdefault(item["id"], item)
-            show.setdefault("scheduled_episode", {
-                "episode": slot["episode"],
-                "date": datetime.fromtimestamp(slot["airingAt"], now.tzinfo).date().isoformat(),
-            })
+            day = datetime.fromtimestamp(slot["airingAt"], now.tzinfo).date().isoformat()
+            scheduled = show.get("scheduled_episode")
+            # Sorted by time: never let yesterday displace today's or tomorrow's slot.
+            if not scheduled or scheduled["date"] < today <= day:
+                scheduled = show["scheduled_episode"] = {"date": day, "episodes": set()}
+            if scheduled["date"] == day:
+                scheduled["episodes"].add(slot["episode"])
         return {"data": {"Page": {"media": list(by_id.values())}}}
     except (KeyError, TypeError, ValueError) as exc:
         print(f"Could not fetch a complete AniList lineup: {exc}")
@@ -331,7 +335,7 @@ def fetch_upcoming_seasonal_anime(now=None):
                 hasNextPage
                 currentPage
             }
-            media(status: NOT_YET_RELEASED, type: ANIME, format_in: [TV, ONA, TV_SHORT], season: $season, seasonYear: $year, sort: [POPULARITY_DESC]) {
+            media(status: NOT_YET_RELEASED, type: ANIME, format_in: [TRACKED_FORMATS], season: $season, seasonYear: $year, sort: [POPULARITY_DESC]) {
                 id
                 idMal
                 title {
@@ -377,6 +381,7 @@ def fetch_upcoming_seasonal_anime(now=None):
     '''
     
     try:
+        query = query.replace("TRACKED_FORMATS", ", ".join(TRACKED_FORMATS))
         media = fetch_pages(query, {"season": next_season, "year": next_year})
         return {"data": {"Page": {"media": media}}}
     except (KeyError, TypeError, ValueError) as exc:
@@ -744,8 +749,14 @@ def process_anime_data(api_data, now=None):
                     icon_url = f"https://www.google.com/s2/favicons?domain={domain}&sz=32"
                     streaming_links.append({'site': site_name, 'url': link_url, 'icon': icon_url})
         
+        episode_label = None
         if scheduled:
-            episode_number = scheduled["episode"]
+            numbers = sorted(scheduled["episodes"])
+            episode_number = numbers[0]
+            if len(numbers) > 1:
+                span = (f"{numbers[0]}-{numbers[-1]}" if numbers[-1] - numbers[0] + 1 == len(numbers)
+                        else ", ".join(map(str, numbers)))
+                episode_label = f"Episodes {span}"
             release_date = scheduled["date"]
 
         # Always prioritize original next airing data when available
@@ -770,6 +781,8 @@ def process_anime_data(api_data, now=None):
             'name': anime['title']['romaji'],
             'english_title': anime['title'].get('english'),
             'episode': episode_number,
+            **({'episode_label': episode_label} if episode_label else {}),
+            **({'format': 'SPECIAL'} if anime_format == 'SPECIAL' else {}),
             'release_date': release_date,
             **({'scheduled_date': release_date} if scheduled else {}),
             'next_airing_date': final_next_airing_date,
@@ -969,6 +982,8 @@ def update_calendar_history(anime_list, today_date, history_days=CALENDAR_HISTOR
             'name': anime.get('name'),
             'english_title': anime.get('english_title'),
             'episode': episode_override if episode_override is not None else anime.get('episode'),
+            **({'episode_label': anime['episode_label']} if anime.get('episode_label')
+               and release_date == anime.get('release_date') else {}),
             'release_date': release_date,
             'next_airing_date': anime.get('next_airing_date'),
             'next_episode_number': anime.get('next_episode_number'),
@@ -1013,6 +1028,10 @@ def update_calendar_history(anime_list, today_date, history_days=CALENDAR_HISTOR
         release_date = anime.get('release_date')
         if release_date:
             add_history_entry(anime, release_date)
+
+        # Specials do not follow a weekly cadence.
+        if anime.get('format') == 'SPECIAL':
+            continue
 
         reference_date = parse_date(release_date)
         reference_episode = anime.get('episode')

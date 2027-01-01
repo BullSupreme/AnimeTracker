@@ -140,10 +140,11 @@ def build_trailer_overlay(anime):
         return warnings
 
     title = anime.get('english_title') or anime.get('name') or 'anime'
-    return warnings + f"""
+    overlay = warnings + f"""
                                 <button class="trailer-play-btn" type="button" aria-label="Play trailer for {escape_attr(title)}">
                                     <span class="trailer-play-icon"></span>
                                 </button>"""
+    return overlay.lstrip()
 
 
 def icon_img(name, label="", extra_class=""):
@@ -152,6 +153,10 @@ def icon_img(name, label="", extra_class=""):
         classes += f" {extra_class}"
     alt = escape_attr(label)
     return f'<img class="{classes}" src="{ICON_BASE}/{escape_attr(name)}.png" alt="{alt}" loading="lazy">'
+
+
+def episode_badge_text(anime):
+    return html_lib.escape(anime.get('episode_label') or f"Episode {anime.get('episode') or '?'}")
 
 
 def build_recent_days_ui(days, rankings, manual_links, custom_links):
@@ -206,7 +211,7 @@ def build_recent_days_ui(days, rankings, manual_links, custom_links):
                     <div class="custom-link-badge" style="display:none"><span class="custom-favicon"></span></div>
                     {stream_html}</div>
                 <div class="card-info">{english_html}<h3 class="anime-title">{html_lib.escape(name)}</h3>
-                    <div class="episode-info"><span class="episode-badge">Episode {escape_attr(anime.get('episode') or '?')}</span>
+                    <div class="episode-info"><span class="episode-badge">{episode_badge_text(anime)}</span>
                         <a href="{escape_attr(site)}" target="_blank" rel="noopener noreferrer" class="main-link-btn">anilist.co</a>{ANIWAVE_BUTTON}
                     </div>
                 </div>
@@ -487,7 +492,7 @@ def generate_html():
 
             html_content += f"""                                <h3 class="anime-title">{anime['name']}</h3>
                                 <div class="episode-info">
-                                    <span class="episode-badge">Episode {anime['episode']}</span>
+                                    <span class="episode-badge">{episode_badge_text(anime)}</span>
                                     <a href="{custom_link}" target="_blank" class="main-link-btn">
                                         {link_domain}
                                     </a>{ANIWAVE_BUTTON}
@@ -563,7 +568,7 @@ def generate_html():
 
             html_content += f"""                                <h3 class="anime-title">{anime['name']}</h3>
                                 <div class="episode-info">
-                                    <span class="episode-badge">Episode {anime['episode']}</span>
+                                    <span class="episode-badge">{episode_badge_text(anime)}</span>
                                     <a href="{custom_link}" target="_blank" class="main-link-btn">
                                         {link_domain}
                                     </a>{ANIWAVE_BUTTON}
@@ -878,7 +883,7 @@ def generate_html():
         <script src="data/aniwave_links.js"></script>
         <script src="js/aniwave.js?v=direct"></script>
         <script src="js/favorites.js"></script>
-        <script src="js/script.js?v=aniwave-direct"></script>
+        <script src="js/script.js?v=episode-groups"></script>
         <script src="js/season-countdown.js"></script>
         <script src="js/recent-days.js?v=backdrop"></script>
     </body>

@@ -495,7 +495,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <div class="tooltip-info">
                             <h4>${anime.name}</h4>
                             ${anime.english_title ? `<p class="tooltip-english">${anime.english_title}</p>` : ''}
-                            <p class="tooltip-episode">Episode ${anime.episode}</p>
+                            <p class="tooltip-episode">${anime.episode_label || 'Episode ' + anime.episode}</p>
                             <div class="tooltip-streaming">
                             ${streamingLinks.map(link => `
                                 <a href="${link.url}" target="_blank" class="tooltip-streaming-link">
@@ -563,7 +563,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <img src="${anime.poster_url}" alt="${anime.name}">
                         <div class="day-anime-info">
                             <h3>${anime.name}</h3>
-                            <p>Episode ${anime.episode}</p>
+                            <p>${anime.episode_label || 'Episode ' + anime.episode}</p>
                         </div>
                     </div>
                 `).join('')}
@@ -616,7 +616,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                     <h3 class="expanded-anime-title" title="${anime.name}">${anime.name}</h3>
                                     ${anime.english_title ? `<p class="expanded-anime-english">${anime.english_title}</p>` : ''}
                                     <div class="expanded-anime-details">
-                                        <span class="expanded-episode-badge">Episode ${anime.episode}</span>
+                                        <span class="expanded-episode-badge">${anime.episode_label || 'Episode ' + anime.episode}</span>
                                         <a href="${customLink}" target="_blank" class="main-link-btn" onclick="event.stopPropagation()">
                                             ${new URL(customLink).hostname}
                                         </a>
@@ -667,7 +667,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     ${anime.english_title ? `<div class="modal-english-title">${anime.english_title}</div>` : ''}
                     <h2 class="modal-title">${anime.name}</h2>
                     <div class="modal-episode-info">
-                        <span class="episode-badge">Episode ${anime.episode}</span>
+                        <span class="episode-badge">${anime.episode_label || 'Episode ' + anime.episode}</span>
                         <span class="release-date">Airs: ${anime.release_date}</span>
                     </div>
                     <div class="modal-streaming-section">

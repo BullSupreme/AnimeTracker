@@ -655,7 +655,7 @@
     "english_title": "The Detective Is Already Dead Season 2",
     "episode": 9,
     "release_date": "2026-12-02",
-    "next_airing_date": "2026-12-30",
+    "next_airing_date": null,
     "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
     "trailer": {
@@ -673,7 +673,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 29355,
+    "popularity": 29590,
     "anilist_score": 69,
     "recently_finished": true,
     "popularity_rank": 20,
@@ -700,7 +700,7 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 159042,
@@ -4143,7 +4143,7 @@
     "english_title": "The Detective Is Already Dead Season 2",
     "episode": 10,
     "release_date": "2026-12-09",
-    "next_airing_date": "2026-12-30",
+    "next_airing_date": null,
     "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
     "trailer": {
@@ -4161,7 +4161,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 29355,
+    "popularity": 29590,
     "anilist_score": 69,
     "recently_finished": true,
     "popularity_rank": 20,
@@ -4188,7 +4188,7 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 159042,
@@ -7433,7 +7433,7 @@
     "english_title": "The Detective Is Already Dead Season 2",
     "episode": 11,
     "release_date": "2026-12-16",
-    "next_airing_date": "2026-12-30",
+    "next_airing_date": null,
     "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
     "trailer": {
@@ -7451,7 +7451,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 29355,
+    "popularity": 29590,
     "anilist_score": 69,
     "recently_finished": true,
     "popularity_rank": 20,
@@ -7478,7 +7478,7 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 188034,
@@ -9874,7 +9874,7 @@
     "english_title": "The Detective Is Already Dead Season 2",
     "episode": 12,
     "release_date": "2026-12-23",
-    "next_airing_date": "2026-12-30",
+    "next_airing_date": null,
     "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
     "trailer": {
@@ -9892,7 +9892,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 29355,
+    "popularity": 29590,
     "anilist_score": 69,
     "recently_finished": true,
     "popularity_rank": 20,
@@ -9919,7 +9919,7 @@
     ],
     "season": "FALL",
     "season_year": 2026,
-    "status": "RELEASING"
+    "status": "FINISHED"
   },
   {
     "id": 212503,
@@ -10435,6 +10435,155 @@
     "status": "FINISHED"
   },
   {
+    "id": 202503,
+    "mal_id": 62978,
+    "name": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+    "english_title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+    "episode": 1,
+    "release_date": "2026-12-30",
+    "next_airing_date": "2027-01-06",
+    "next_episode_number": 2,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
+    "trailer": {
+      "id": "zRvOQb5Vic8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/zRvOQb5Vic8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/202503",
+    "start_date": "2026-12-31",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00392352",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 11131,
+    "anilist_score": 71,
+    "recently_finished": false,
+    "popularity_rank": 41,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING"
+  },
+  {
+    "id": 152677,
+    "mal_id": 52480,
+    "name": "Tantei wa Mou, Shindeiru. Season 2",
+    "english_title": "The Detective Is Already Dead Season 2",
+    "episode": 13,
+    "release_date": "2026-12-30",
+    "next_airing_date": null,
+    "next_episode_number": 13,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+    "trailer": {
+      "id": "8AnNxEp733c",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/8AnNxEp733c/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/152677",
+    "start_date": "2026-10-07",
+    "end_date": "2026-12-30",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 29590,
+    "anilist_score": 69,
+    "recently_finished": true,
+    "popularity_rank": 20,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Mystery",
+      "Romance",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 128712,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Tantei wa Mou, Shindeiru.",
+          "english": "The Detective Is Already Dead"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2021
+      }
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED"
+  },
+  {
+    "id": 195448,
+    "mal_id": 61968,
+    "name": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
+    "english_title": "MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre",
+    "episode": 1,
+    "episode_label": "Episodes 1-2",
+    "release_date": "2026-12-31",
+    "next_airing_date": null,
+    "next_episode_number": 1,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195448-S7Pw4XDOkfvw.jpg",
+    "trailer": {
+      "id": "SJk6B_8NBx0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/SJk6B_8NBx0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/195448",
+    "start_date": "2026-12-31",
+    "end_date": "2026-12-31",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 11902,
+    "anilist_score": null,
+    "recently_finished": true,
+    "popularity_rank": 39,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 173533,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Monogatari Series: Off & Monster Season",
+          "english": "MONOGATARI Series: OFF & MONSTER Season"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2024
+      }
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED"
+  },
+  {
     "id": 213497,
     "mal_id": 64467,
     "name": "Sudachi no Maoujou",
@@ -10467,7 +10616,7 @@
     "popularity": 6264,
     "anilist_score": null,
     "recently_finished": false,
-    "popularity_rank": 46,
+    "popularity_rank": 48,
     "genres": [
       "Action",
       "Adventure",
