@@ -9,9 +9,9 @@ try:
 except ImportError:
     from recent_days import build_recent_days
 try:
-    from .airing_window import is_paused_past_season
+    from .airing_window import is_paused_past_season, tracker_now
 except ImportError:
-    from airing_window import is_paused_past_season
+    from airing_window import is_paused_past_season, tracker_now
 try:
     from .season_countdown import season_start, countdown_label
 except ImportError:
@@ -335,10 +335,17 @@ def filter_recently_finished(anime_list, today_date, days=14):
     filtered.sort(key=lambda x: x.get('end_date', ''), reverse=True)
     return filtered
 
+def airs_on(anime, day):
+    # A timestamped airing takes precedence over AniList's date-only finale.
+    if anime.get('scheduled_date'):
+        return anime['scheduled_date'] == day
+    return day in (anime.get('release_date'), anime.get('end_date'))
+
+
 def generate_html():
     """Generate static HTML file"""
     anime_data, other_anime_sorted, metadata, upcoming_anime, manual_streaming_links, recently_finished_anime, calendar_history = load_data()
-    today_date = metadata.get('today_date', datetime.now().strftime('%Y-%m-%d'))
+    today_date = metadata.get('today_date') or tracker_now().date().isoformat()
     airing_today = datetime.strptime(today_date, '%Y-%m-%d').date()
     # Apply the same rule to saved snapshots, including after a failed API refresh.
     anime_data = [anime for anime in anime_data if not is_paused_past_season(anime, airing_today)]
@@ -358,8 +365,8 @@ def generate_html():
 
     for anime in anime_data + other_anime_sorted + recently_finished_anime + upcoming_anime:
         anime['continuation_badges'] = get_continuation_badges(anime, datetime.strptime(today_date, '%Y-%m-%d').date())
-    tomorrow_date = metadata.get('tomorrow_date', (datetime.now() + timedelta(days=1)).strftime('%Y-%m-%d'))
-    last_updated = metadata.get('last_updated', datetime.now().isoformat())
+    tomorrow_date = metadata.get('tomorrow_date') or (airing_today + timedelta(days=1)).isoformat()
+    last_updated = metadata.get('last_updated') or tracker_now().isoformat()
     recently_finished_anime = filter_recently_finished(recently_finished_anime, today_date)
     
     # Load custom links if they exist
@@ -428,8 +435,7 @@ def generate_html():
     
     # Add today's releases
     for anime in anime_data:
-        # Include anime if release_date is today OR if end_date is today (for final episodes)
-        if anime.get('release_date') == today_date or anime.get('end_date') == today_date:
+        if airs_on(anime, today_date):
             custom_link = custom_links.get(anime['name'], anime['site_url'])
             link_domain = custom_link.split('//')[1].split('/')[0] if '//' in custom_link else 'anilist.co'
 
@@ -502,8 +508,7 @@ def generate_html():
     
     # Add tomorrow's releases
     for anime in anime_data:
-        # Include anime if release_date is tomorrow OR if end_date is tomorrow (for final episodes)
-        if anime.get('release_date') == tomorrow_date or anime.get('end_date') == tomorrow_date:
+        if airs_on(anime, tomorrow_date):
             custom_link = custom_links.get(anime['name'], anime['site_url'])
             link_domain = custom_link.split('//')[1].split('/')[0] if '//' in custom_link else 'anilist.co'
 
@@ -857,7 +862,7 @@ def generate_html():
         </div>
         <!-- Footer with last updated info -->
         <footer style="text-align: center; padding: 2rem; color: var(--text-secondary); font-size: 0.875rem;">
-            Last updated: """ + last_updated.split('T')[0] + """ at """ + last_updated.split('T')[1][:8] + """ UTC
+            Last updated: """ + datetime.fromisoformat(last_updated).strftime('%Y-%m-%d at %H:%M:%S UTC%z') + """
         </footer>
         <!-- Pass anime data to JavaScript -->
         <script>

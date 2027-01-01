@@ -1,9 +1,27 @@
-"""Exclude releasing shows whose confirmed return falls after this season."""
+"""Shared release clock and season boundaries for the tracker."""
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
+TRACKER_ZONE = "America/New_York"
+SEASONS = ("WINTER", "SPRING", "SUMMER", "FALL")
+
+
+def tracker_now():
+    return datetime.now(ZoneInfo(TRACKER_ZONE))
+
+
+def get_current_season(now):
+    return SEASONS[(now.month - 1) // 3]
+
+
+def get_next_season(now):
+    quarter = (now.month - 1) // 3
+    return SEASONS[(quarter + 1) % 4], now.year + (quarter == 3)
+
 
 def is_paused_past_season(anime, today):
+    if anime.get("scheduled_date") in (today.isoformat(), (today + timedelta(days=1)).isoformat()):
+        return False
     status = anime.get('status')
     next_episode = anime.get('nextAiringEpisode') or {}
     episode_number = next_episode.get('episode', anime.get('next_episode_number'))
@@ -16,7 +34,7 @@ def is_paused_past_season(anime, today):
     timestamp = next_episode.get('airingAt')
     if isinstance(timestamp, (int, float)):
         try:
-            next_date = datetime.fromtimestamp(timestamp, ZoneInfo('America/New_York')).date()
+            next_date = datetime.fromtimestamp(timestamp, ZoneInfo(TRACKER_ZONE)).date()
         except (ValueError, OverflowError, OSError):
             return False
     else:

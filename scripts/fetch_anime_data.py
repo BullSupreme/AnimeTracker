@@ -8,11 +8,10 @@ try:
     from .continuation import continuation_metadata, RELATION_FIELDS
 except ImportError:
     from continuation import continuation_metadata, RELATION_FIELDS
-from zoneinfo import ZoneInfo
 try:
-    from .airing_window import is_paused_past_season
+    from .airing_window import TRACKER_ZONE, get_current_season, get_next_season, is_paused_past_season, tracker_now
 except ImportError:
-    from airing_window import is_paused_past_season
+    from airing_window import TRACKER_ZONE, get_current_season, get_next_season, is_paused_past_season, tracker_now
 try:
     from .content_warnings import content_metadata
 except ImportError:
@@ -116,6 +115,19 @@ def manual_entry_is_expired(entry, today_date, recent_days=14):
     return max(dated_fields) < today - timedelta(days=recent_days)
 
 
+MEDIA_FIELDS = """
+    id idMal title { romaji english } averageScore episodes
+    nextAiringEpisode { episode airingAt }
+    coverImage { extraLarge large medium }
+    trailer { id site thumbnail }
+    siteUrl startDate { year month day } endDate { year month day }
+    externalLinks { site url icon }
+    genres isAdult tags { name rank } season seasonYear
+    CONTINUATION_RELATIONS
+    duration format popularity status
+"""
+
+
 def fetch_manual_anime_data(manual_entries):
     """Fetch current AniList records for manual entries so stale overrides age out."""
     ids = sorted({
@@ -129,34 +141,12 @@ def fetch_manual_anime_data(manual_entries):
     query = '''
     query ($ids: [Int]) {
         Page(page: 1, perPage: 50) {
-            media(id_in: $ids, type: ANIME) {
-                id
-                idMal
-                title { romaji english }
-                averageScore
-                episodes
-                nextAiringEpisode { episode airingAt }
-                coverImage { extraLarge large medium }
-                trailer { id site thumbnail }
-                siteUrl
-                startDate { year month day }
-                endDate { year month day }
-                externalLinks { site url icon }
-                genres
-                isAdult
-                tags { name rank }
-                season seasonYear
-                CONTINUATION_RELATIONS
-                duration
-                format
-                popularity
-                status
-            }
+            media(id_in: $ids, type: ANIME) { MEDIA_FIELDS }
         }
     }
     '''
 
-    data = make_anilist_request(query, {'ids': ids})
+    data = make_anilist_request(query.replace("MEDIA_FIELDS", MEDIA_FIELDS), {'ids': ids})
     if data and data.get('service_unavailable'):
         return None
     if not data or 'data' not in data:
@@ -165,7 +155,7 @@ def fetch_manual_anime_data(manual_entries):
     return {'data': {'Page': {'media': data['data']['Page']['media']}}}
 
 
-def refreshed_manual_entries(manual_entries, existing_ids, today_date):
+def refreshed_manual_entries(manual_entries, existing_ids, today_date, now=None):
     """Refresh manual entries from AniList and return only entries still relevant."""
     pending_entries = [
         normalize_anime_entry(entry)
@@ -188,7 +178,7 @@ def refreshed_manual_entries(manual_entries, existing_ids, today_date):
     }
     processed_by_id = {
         anime.get('id'): anime
-        for anime in process_anime_data(live_data)
+        for anime in process_anime_data(live_data, now)
     }
 
     refreshed_entries = []
@@ -249,265 +239,90 @@ def make_anilist_request(query, variables, retry_count=3):
     print(f"Failed to fetch from AniList after {retry_count} attempts.")
     return None
 
-def get_current_season():
-    """Get current season based on current date"""
-    current_month = datetime.now().month
-    if current_month in [1, 2, 3]:
-        return "WINTER"
-    elif current_month in [4, 5, 6]:
-        return "SPRING"
-    elif current_month in [7, 8, 9]:
-        return "SUMMER"
-    else:  # 10, 11, 12
-        return "FALL"
+def fetch_pages(query, variables, field="media"):
+    """Never treat an interrupted page sequence as a complete snapshot."""
+    rows = []
+    page = 1
+    while True:
+        result = make_anilist_request(query, dict(variables, page=page, perPage=50))
+        if not result or result.get("errors") or result.get("service_unavailable"):
+            raise ValueError(f"AniList {field} request failed on page {page}")
+        data = result["data"]["Page"]
+        info = data["pageInfo"]
+        if info["currentPage"] != page or not isinstance(info["hasNextPage"], bool):
+            raise ValueError(f"Invalid pagination for {field} page {page}")
+        rows.extend(data[field])
+        if not info["hasNextPage"]:
+            return rows
+        page += 1
 
-def get_next_season():
-    """Get next season and year"""
-    current_season = get_current_season()
-    current_year = datetime.now().year
-    
-    season_map = {
-        "WINTER": ("SPRING", current_year),
-        "SPRING": ("SUMMER", current_year),
-        "SUMMER": ("FALL", current_year),
-        "FALL": ("WINTER", current_year + 1)
-    }
-    
-    return season_map[current_season]
 
-def is_within_season_threshold():
-    """Check if we're within 3 weeks of next season"""
-    current_month = datetime.now().month
-    current_day = datetime.now().day
-    
-    # Season start dates (approximate)
-    season_starts = {
-        1: (1, 1),   # Winter starts Jan 1
-        4: (4, 1),   # Spring starts Apr 1  
-        7: (7, 1),   # Summer starts Jul 1
-        10: (10, 1)  # Fall starts Oct 1
-    }
-    
-    # Find next season start
-    next_season_month = None
-    for month in [1, 4, 7, 10]:
-        if month > current_month:
-            next_season_month = month
-            break
-    
-    if next_season_month is None:
-        next_season_month = 1  # Next year's winter
-        next_year = datetime.now().year + 1
-        next_season_start = datetime(next_year, 1, 1)
-    else:
-        next_season_start = datetime(datetime.now().year, next_season_month, 1)
-    
-    # Check if within 3 weeks (21 days)
-    days_until_next_season = (next_season_start - datetime.now()).days
-    return days_until_next_season <= 21
-
-def fetch_current_anime():
-    """Fetch currently airing, recently finished, and upcoming current-season anime from AniList API"""
-    # Query for RELEASING anime
-    query_releasing = '''
-    query ($page: Int, $perPage: Int) {
+def fetch_daily_airings(now):
+    # AniList's greater/less filters are exclusive. Bound both days by local
+    # midnights rather than adding 48 hours across a daylight-saving change.
+    start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    query = """
+    query ($page: Int, $perPage: Int, $after: Int, $before: Int) {
         Page(page: $page, perPage: $perPage) {
-            pageInfo {
-                hasNextPage
-                currentPage
-            }
-            media(status: RELEASING, type: ANIME, format_in: [TV, ONA, TV_SHORT], sort: [POPULARITY_DESC]) {
-                id
-                idMal
-                title { romaji english }
-                averageScore
-                episodes
-                nextAiringEpisode { episode airingAt }
-                coverImage { extraLarge large medium }
-                trailer { id site thumbnail }
-                siteUrl
-                startDate { year month day }
-                endDate { year month day }
-                externalLinks { site url icon }
-                genres
-                isAdult
-                tags { name rank }
-                season seasonYear
-                CONTINUATION_RELATIONS
-                duration
-                format
-                popularity
-                status
+            pageInfo { currentPage hasNextPage }
+            airingSchedules(airingAt_greater: $after, airingAt_lesser: $before, sort: TIME) {
+                episode airingAt media { MEDIA_FIELDS }
             }
         }
     }
-    '''
-    
-    # Query for recently FINISHED anime (within last 14 days)
-    query_finished = '''
-    query ($page: Int, $perPage: Int, $startDate: FuzzyDateInt, $endDate: FuzzyDateInt) {
+    """
+    return fetch_pages(query.replace("MEDIA_FIELDS", MEDIA_FIELDS), {
+        "after": int(start.timestamp()) - 1,
+        "before": int((start + timedelta(days=2)).timestamp()),
+    }, "airingSchedules")
+
+
+def fetch_current_anime(now=None):
+    now = now or tracker_now()
+    query = """
+    query ($page: Int, $perPage: Int, $status: MediaStatus, $start: FuzzyDateInt,
+           $end: FuzzyDateInt, $season: MediaSeason, $year: Int) {
         Page(page: $page, perPage: $perPage) {
-            pageInfo { hasNextPage currentPage }
-            media(status: FINISHED, type: ANIME, format_in: [TV, ONA, TV_SHORT], sort: [POPULARITY_DESC], endDate_greater: $startDate, endDate_lesser: $endDate) {
-                id
-                idMal
-                title { romaji english }
-                averageScore
-                episodes
-                nextAiringEpisode { episode airingAt }
-                coverImage { extraLarge large medium }
-                trailer { id site thumbnail }
-                siteUrl
-                startDate { year month day }
-                endDate { year month day }
-                externalLinks { site url icon }
-                genres
-                isAdult
-                tags { name rank }
-                season seasonYear
-                CONTINUATION_RELATIONS
-                duration
-                format
-                popularity
-                status
-            }
+            pageInfo { currentPage hasNextPage }
+            media(status: $status, type: ANIME, format_in: [TV, ONA, TV_SHORT],
+                  sort: [POPULARITY_DESC], endDate_greater: $start, endDate_lesser: $end,
+                  season: $season, seasonYear: $year) { MEDIA_FIELDS }
         }
     }
-    '''
-    
-    # Query for NOT_YET_RELEASED anime in the CURRENT season
-    query_upcoming_current_season = '''
-    query ($page: Int, $perPage: Int, $season: MediaSeason, $seasonYear: Int) {
-        Page(page: $page, perPage: $perPage) {
-            pageInfo { hasNextPage currentPage }
-            media(status: NOT_YET_RELEASED, type: ANIME, format_in: [TV, ONA, TV_SHORT], sort: [POPULARITY_DESC], season: $season, seasonYear: $seasonYear) {
-                id
-                idMal
-                title { romaji english }
-                averageScore
-                episodes
-                nextAiringEpisode { episode airingAt }
-                coverImage { extraLarge large medium }
-                trailer { id site thumbnail }
-                siteUrl
-                startDate { year month day }
-                endDate { year month day }
-                externalLinks { site url icon }
-                genres
-                isAdult
-                tags { name rank }
-                season seasonYear
-                CONTINUATION_RELATIONS
-                duration
-                format
-                popularity
-                status
-            }
-        }
-    }
-    '''
-    
-    all_anime = []
-    any_successful_request = False
-    
+    """.replace("MEDIA_FIELDS", MEDIA_FIELDS)
     try:
-        # 1. Fetch all RELEASING anime
-        print("Fetching currently airing anime...")
-        page = 1
-        per_page = 50
-        
-        while True:
-            variables = {'page': page, 'perPage': per_page}
-            data = make_anilist_request(query_releasing, variables)
-            if data and data.get('service_unavailable'):
-                return None
-            if not data or 'data' not in data: break
-            any_successful_request = True
-            page_data = data['data']['Page']
-            all_anime.extend(page_data['media'])
-            if not page_data['pageInfo']['hasNextPage']: break
-            page += 1
-            print(f"Fetched page {page-1}, total airing anime so far: {len(all_anime)}")
-        
-        # 2. Fetch recently FINISHED anime
-        print("Fetching recently finished anime...")
-        today = datetime.now()
-        week_ago = today - timedelta(days=14)
-        page = 1
-        start_fuzzy = int(f"{week_ago.year}{week_ago.month:02d}{week_ago.day:02d}")
-        end_fuzzy = int(f"{today.year}{today.month:02d}{today.day:02d}")
-        
-        while True:
-            variables = {'page': page, 'perPage': per_page, 'startDate': start_fuzzy, 'endDate': end_fuzzy}
-            data = make_anilist_request(query_finished, variables)
-            if data and data.get('service_unavailable'):
-                return None
-            if not data or 'data' not in data: break
-            any_successful_request = True
-            page_data = data['data']['Page']
-            finished_anime = page_data['media']
-            all_anime.extend(finished_anime)
-            if not page_data['pageInfo']['hasNextPage']: break
-            page += 1
-            print(f"Fetched page {page-1} of finished anime, added {len(finished_anime)} anime")
-
-        # 3. Fetch FINISHED anime that end today or in the near future (to handle AniList's premature FINISHED status and timezone issues)
-        print("Fetching FINISHED anime with end dates today or in the future...")
-        page = 1
-        future_date = today + timedelta(days=3)  # Extend to 3 days in the future to handle timezone issues
-        future_end_fuzzy = int(f"{future_date.year}{future_date.month:02d}{future_date.day:02d}")
-        yesterday = today - timedelta(days=1)  # Also check yesterday to handle timezone edge cases
-        yesterday_fuzzy = int(f"{yesterday.year}{yesterday.month:02d}{yesterday.day:02d}")
-
-        while True:
-            variables = {'page': page, 'perPage': per_page, 'startDate': yesterday_fuzzy, 'endDate': future_end_fuzzy}
-            data = make_anilist_request(query_finished, variables)
-            if data and data.get('service_unavailable'):
-                return None
-            if not data or 'data' not in data: break
-            any_successful_request = True
-            page_data = data['data']['Page']
-            future_finished_anime = page_data['media']
-            all_anime.extend(future_finished_anime)
-            if not page_data['pageInfo']['hasNextPage']: break
-            page += 1
-            print(f"Fetched page {page-1} of future-finished anime, added {len(future_finished_anime)} anime")
-
-        # 4. Fetch upcoming anime for the CURRENT season
-        print("Fetching upcoming anime for the current season...")
-        page = 1
-        current_season = get_current_season()
-        current_year = today.year
-
-        while True:
-            variables = {'page': page, 'perPage': per_page, 'season': current_season, 'seasonYear': current_year}
-            data = make_anilist_request(query_upcoming_current_season, variables)
-            if data and data.get('service_unavailable'):
-                return None
-            if not data or 'data' not in data: break
-            any_successful_request = True
-            page_data = data['data']['Page']
-            upcoming_current_anime = page_data['media']
-            all_anime.extend(upcoming_current_anime)
-            if not page_data['pageInfo']['hasNextPage']: break
-            page += 1
-            print(f"Fetched page {page-1} of upcoming current-season anime, added {len(upcoming_current_anime)} anime")
-
-        if not any_successful_request:
-            print("No AniList requests succeeded. Preserving the existing dataset.")
-            return None
-
-        print(f"Total anime fetched (airing, finished, upcoming): {len(all_anime)}")
-        
-        return {'data': {'Page': {'media': all_anime}}}
-        
-    except Exception as e:
-        print(f"An unexpected error occurred in fetch_current_anime: {e}")
+        media = fetch_pages(query, {"status": "RELEASING"})
+        if not media:
+            raise ValueError("No currently releasing titles returned")
+        media.extend(fetch_pages(query, {
+            "status": "FINISHED",
+            "start": int((now - timedelta(days=15)).strftime("%Y%m%d")),
+            "end": int((now + timedelta(days=3)).strftime("%Y%m%d")),
+        }))
+        media.extend(fetch_pages(query, {
+            "status": "NOT_YET_RELEASED", "season": get_current_season(now), "year": now.year,
+        }))
+        by_id = {item["id"]: item for item in media}
+        # A premiere can belong to next season, and nextAiringEpisode moves
+        # forward as soon as the episode airs. Keep the first scheduled slot.
+        for slot in fetch_daily_airings(now):
+            item = slot.get("media")
+            if not item or item.get("format") not in {"TV", "ONA", "TV_SHORT"}:
+                continue
+            show = by_id.setdefault(item["id"], item)
+            show.setdefault("scheduled_episode", {
+                "episode": slot["episode"],
+                "date": datetime.fromtimestamp(slot["airingAt"], now.tzinfo).date().isoformat(),
+            })
+        return {"data": {"Page": {"media": list(by_id.values())}}}
+    except (KeyError, TypeError, ValueError) as exc:
+        print(f"Could not fetch a complete AniList lineup: {exc}")
         return None
 
-def fetch_upcoming_seasonal_anime():
+
+def fetch_upcoming_seasonal_anime(now=None):
     """Fetch upcoming seasonal anime from AniList API for the NEXT season"""
-    next_season, next_year = get_next_season()
+    next_season, next_year = get_next_season(now or tracker_now())
     
     query = '''
     query ($page: Int, $perPage: Int, $season: MediaSeason, $year: Int) {
@@ -561,48 +376,15 @@ def fetch_upcoming_seasonal_anime():
     }
     '''
     
-    all_anime = []
-    any_successful_request = False
-    page = 1
-    per_page = 50
-    
     try:
-        while True:
-            variables = {
-                'page': page,
-                'perPage': per_page,
-                'season': next_season,
-                'year': next_year
-            }
-            
-            data = make_anilist_request(query, variables)
-            if data and data.get('service_unavailable'):
-                return None
-            
-            if not data or 'data' not in data:
-                break
-                
-            any_successful_request = True
-            page_data = data['data']['Page']
-            all_anime.extend(page_data['media'])
-            
-            # Check if there are more pages
-            if not page_data['pageInfo']['hasNextPage']:
-                break
-                
-            page += 1
-            print(f"Fetched upcoming page {page-1}, total anime so far: {len(all_anime)}")
-        
-        if not any_successful_request:
-            return None
-
-        return {'data': {'Page': {'media': all_anime}}}
-        
-    except Exception as e:
-        print(f"An unexpected error occurred in fetch_upcoming_seasonal_anime: {e}")
+        media = fetch_pages(query, {"season": next_season, "year": next_year})
+        return {"data": {"Page": {"media": media}}}
+    except (KeyError, TypeError, ValueError) as exc:
+        print(f"Could not fetch the full upcoming season: {exc}")
         return None
 
-def process_anime_data(api_data):
+
+def process_anime_data(api_data, now=None):
     """Process API data into our format"""
     if not api_data or 'data' not in api_data:
         return []
@@ -610,7 +392,9 @@ def process_anime_data(api_data):
     processed_anime = []
     
     # Filter cutoff - only include anime from recent seasons
-    cutoff_date = datetime.now() - timedelta(days=365)  # 1 year cutoff
+    now = now or tracker_now()
+    today_date = now.date()
+    cutoff_date = now - timedelta(days=365)
     
     # Kids anime blacklist - titles that are typically for children
     kids_anime_keywords = [
@@ -642,7 +426,8 @@ def process_anime_data(api_data):
     ]
     
     for anime in api_data['data']['Page']['media']:
-        if is_paused_past_season(anime, datetime.now(ZoneInfo('America/New_York')).date()):
+        scheduled = anime.get("scheduled_episode")
+        if not scheduled and is_paused_past_season(anime, today_date):
             continue
         # Skip anime that started too long ago (unless it's in our exception list)
         start_year = anime.get('startDate', {}).get('year')
@@ -702,7 +487,7 @@ def process_anime_data(api_data):
         
         
         # If no next episode, check if it might be a final episode or finished series
-        if not has_next_episode:
+        if not has_next_episode and not scheduled:
             # Check if this could be a final episode airing today/recently
             could_be_finale_today = False
             
@@ -711,7 +496,6 @@ def process_anime_data(api_data):
                 start_day = anime.get('startDate', {}).get('day', 1)
                 try:
                     start_date_obj = datetime(start_year, start_month, start_day)
-                    today_date = datetime.now().date()
                     start_date_only = start_date_obj.date()
                     
                     # Calculate days since start
@@ -736,7 +520,6 @@ def process_anime_data(api_data):
                 ending_soon = False
                 if end_date:
                     try:
-                        today_date = datetime.now().date()
                         end_date_obj = datetime.strptime(end_date, '%Y-%m-%d').date()
                         days_until_end = (end_date_obj - today_date).days
                         # If ending within a week, consider it relevant
@@ -750,7 +533,6 @@ def process_anime_data(api_data):
                 recently_finished_2weeks = False
                 if end_date:
                     try:
-                        today_date = datetime.now().date()
                         end_date_obj = datetime.strptime(end_date, '%Y-%m-%d').date()
                         days_since_end = (today_date - end_date_obj).days
                         if 0 <= days_since_end <= 7:  # Finished within last week
@@ -786,32 +568,14 @@ def process_anime_data(api_data):
             next_episode_number = next_episode['episode']
             
             # Convert timestamp to date objects/strings
-            airing_date = datetime.fromtimestamp(airing_timestamp)
+            airing_date = datetime.fromtimestamp(airing_timestamp, now.tzinfo)
             next_airing_date_from_ts = airing_date.strftime('%Y-%m-%d')
             
             # Store the original next airing info separately (never modified)
             original_next_episode = next_episode_number
             original_next_date = next_airing_date_from_ts
 
-            # Get today and tomorrow for date checks (using Eastern Time)
-            eastern = ZoneInfo("America/New_York")
-            today_str = datetime.now(eastern).strftime('%Y-%m-%d')
-            tomorrow_str = (datetime.now(eastern) + timedelta(days=1)).strftime('%Y-%m-%d')
-            
-            # *** NEW LOGIC START ***
-            # Handles the edge case at the start of a season where an anime's official start date
-            # is tomorrow, but the next airing episode (#2) is in less than a week, implying
-            # that episode #1 must have aired today.
-            if start_date == tomorrow_str and next_episode_number == 2 and (airing_date - datetime.now()) < timedelta(days=6, hours=23):
-                episode_number = 1
-                release_date = today_str
-                # The next airing date is still correct for episode 2
-                next_airing_date = next_airing_date_from_ts
-            # *** NEW LOGIC END ***
-
-            # NEW LOGIC: Prioritize airingAt for premieres, as it's more precise than startDate.
-            # This handles cases where the first episode airs a day before the official site's listed start date.
-            elif next_episode_number == 1:
+            if next_episode_number == 1:
                 episode_number = 1
                 release_date = next_airing_date_from_ts
                 next_airing_date = next_airing_date_from_ts
@@ -822,7 +586,6 @@ def process_anime_data(api_data):
                 next_airing_date = next_airing_date_from_ts
                 
                 # Try to back-calculate for weekly shows first
-                today_date = datetime.now().date()
                 days_until_next = (airing_date.date() - today_date).days
                 
                 calculated_release_date = False
@@ -860,7 +623,7 @@ def process_anime_data(api_data):
                     if start_year:
                         try:
                             start_date_obj = datetime(start_year, start_month, 1)
-                            three_months_ago = datetime.now() - timedelta(days=90)
+                            three_months_ago = now.replace(tzinfo=None) - timedelta(days=90)
                             started_long_ago = start_date_obj < three_months_ago
                         except (ValueError, TypeError):
                             started_long_ago = False
@@ -884,7 +647,6 @@ def process_anime_data(api_data):
                  next_airing_date = start_date
             else:
                 episode_count = anime.get('episodes', 1) or 1
-                today_date = datetime.now().date()
                 
                 recently_finished = False
                 if end_date:
@@ -982,17 +744,10 @@ def process_anime_data(api_data):
                     icon_url = f"https://www.google.com/s2/favicons?domain={domain}&sz=32"
                     streaming_links.append({'site': site_name, 'url': link_url, 'icon': icon_url})
         
-        # Check if anime is ending today or tomorrow and set release_date accordingly
-        # Only do this if there's actually a next episode (indicating a finale airing today/tomorrow)
-        today_str = datetime.now().strftime('%Y-%m-%d')
-        tomorrow_str = (datetime.now() + timedelta(days=1)).strftime('%Y-%m-%d')
+        if scheduled:
+            episode_number = scheduled["episode"]
+            release_date = scheduled["date"]
 
-        if end_date and (end_date == today_str or end_date == tomorrow_str) and has_next_episode:
-            if not release_date or release_date != end_date:
-                release_date = end_date
-                if anime.get('episodes'):
-                    episode_number = anime['episodes']
-        
         # Always prioritize original next airing data when available
         final_next_airing_date = original_next_date if original_next_date is not None else next_airing_date
         final_next_episode = original_next_episode if original_next_episode is not None else episode_number
@@ -1001,7 +756,6 @@ def process_anime_data(api_data):
         is_recently_finished = False
         if end_date:
             try:
-                today_date = datetime.now().date()
                 end_date_obj = datetime.strptime(end_date, '%Y-%m-%d').date()
                 days_since_end = (today_date - end_date_obj).days
                 # Mark as recently finished if ended within last 2 weeks (regardless of next episode status)
@@ -1017,6 +771,7 @@ def process_anime_data(api_data):
             'english_title': anime['title'].get('english'),
             'episode': episode_number,
             'release_date': release_date,
+            **({'scheduled_date': release_date} if scheduled else {}),
             'next_airing_date': final_next_airing_date,
             'next_episode_number': final_next_episode,
             'poster_url': anime['coverImage'].get('extraLarge') or anime['coverImage'].get('large') or anime['coverImage']['medium'],
@@ -1294,7 +1049,8 @@ def main():
     os.makedirs('data', exist_ok=True)
     
     # Fetch data from API
-    api_data = fetch_current_anime()
+    now = tracker_now()
+    api_data = fetch_current_anime(now)
     if not api_data:
         raise SystemExit(
             "Anime update failed: AniList live data is unavailable. "
@@ -1302,7 +1058,7 @@ def main():
         )
     
     # Process the data
-    processed_data = process_anime_data(api_data)
+    processed_data = process_anime_data(api_data, now)
     if not processed_data:
         raise SystemExit(
             "Anime update failed: the processed dataset is empty. "
@@ -1311,17 +1067,15 @@ def main():
 
     print(f"Processed {len(processed_data)} anime")
     
-    # Get today's and tomorrow's dates (using Eastern Time)
-    eastern = ZoneInfo("America/New_York")
-    today = datetime.now(eastern).strftime('%Y-%m-%d')
-    tomorrow = (datetime.now(eastern) + timedelta(days=1)).strftime('%Y-%m-%d')
+    today = now.date().isoformat()
+    tomorrow = (now.date() + timedelta(days=1)).isoformat()
     
     # Merge manual_anime.json entries (anime too obscure to be auto-fetched)
     manual_path = 'data/manual_anime.json'
     if os.path.exists(manual_path):
         manual_entries = load_json_file(manual_path, [])
         existing_ids = {a.get('id') for a in processed_data}
-        added_entries = refreshed_manual_entries(manual_entries, existing_ids, today)
+        added_entries = refreshed_manual_entries(manual_entries, existing_ids, today, now)
         added = len(added_entries)
         processed_data.extend(added_entries)
         if added:
@@ -1331,6 +1085,18 @@ def main():
 
     # Sort other anime with custom logic after manual entries have been merged
     other_anime_sorted, recently_finished_sorted = sort_other_anime(processed_data, today, tomorrow)
+
+    # Complete all required requests before replacing any snapshot files.
+    next_season, next_year = get_next_season(now)
+    upcoming_api_data = fetch_upcoming_seasonal_anime(now)
+    if not upcoming_api_data:
+        raise SystemExit("Incomplete upcoming season. Existing data was preserved.")
+    scheduled_ids = {a['id'] for a in processed_data if a.get('scheduled_date')}
+    upcoming_anime = [a for a in process_upcoming_anime_data(upcoming_api_data)
+                      if a['id'] not in scheduled_ids]
+    for day in (today, tomorrow):
+        titles = [a['name'] for a in processed_data if a.get('release_date') == day]
+        print(f"{day} ({TRACKER_ZONE}): {len(titles)} releases: {', '.join(titles)}")
 
     update_calendar_history(processed_data, today)
 
@@ -1346,28 +1112,15 @@ def main():
     with open('data/recently_finished_anime.json', 'w', encoding='utf-8') as f:
         json.dump(recently_finished_sorted, f, ensure_ascii=False, indent=2)
     
-    # Fetch upcoming seasonal anime
-    next_season, next_year = get_next_season()
-    print(f"Fetching upcoming {next_season.lower()} {next_year} anime...")
-    
-    upcoming_api_data = fetch_upcoming_seasonal_anime()
-    upcoming_anime = load_json_file('data/upcoming_seasonal_anime.json', [])
-    if upcoming_api_data:
-        upcoming_anime = process_upcoming_anime_data(upcoming_api_data)
-        print(f"Processed {len(upcoming_anime)} upcoming anime")
-        
-        # Save upcoming anime data
-        with open('data/upcoming_seasonal_anime.json', 'w', encoding='utf-8') as f:
-            json.dump(upcoming_anime, f, ensure_ascii=False, indent=2)
-    else:
-        print("Upcoming seasonal anime fetch failed. Preserving the existing upcoming dataset.")
+    with open('data/upcoming_seasonal_anime.json', 'w', encoding='utf-8') as f:
+        json.dump(upcoming_anime, f, ensure_ascii=False, indent=2)
     
     # Save metadata
     metadata = {
-        'last_updated': datetime.now(eastern).isoformat(),
+        'last_updated': now.isoformat(),
         'total_anime': len(processed_data),
         'total_upcoming_anime': len(upcoming_anime),
-        'current_season': get_current_season(),
+        'current_season': get_current_season(now),
         'next_season': next_season,
         'next_season_year': next_year,
         'today_date': today,

@@ -11,7 +11,10 @@ try:
     from .continuation import get_continuation_badges
 except ImportError:
     from continuation import get_continuation_badges
-from datetime import datetime
+try:
+    from .airing_window import tracker_now, get_current_season
+except ImportError:
+    from airing_window import tracker_now, get_current_season
 from urllib.parse import quote
 try:
     from .content_warnings import get_content_warnings
@@ -25,20 +28,6 @@ except ImportError:
 CATALOG_FILE = "data/all_anime_catalog.json"
 OUTPUT_FILE = "all-anime.html"
 ICON_BASE = "assets/icons"
-
-
-def get_current_season():
-    """Get current season and year."""
-    month = datetime.now().month
-    year = datetime.now().year
-    if month in [1, 2, 3]:
-        return "WINTER", year
-    elif month in [4, 5, 6]:
-        return "SPRING", year
-    elif month in [7, 8, 9]:
-        return "SUMMER", year
-    else:
-        return "FALL", year
 
 
 def season_sort_key(entry):
@@ -89,9 +78,10 @@ def generate_html(catalog):
                     if isinstance(anime.get('anilist_score'), (int, float)):
                         current_scores[anime['id']] = anime['anilist_score']
     catalog = [dict(anime, anilist_score=current_scores.get(anime['id'], anime.get('anilist_score'))) for anime in catalog]
-    current_season, current_year = get_current_season()
+    now = tracker_now()
+    current_season, current_year = get_current_season(now), now.year
     season_options = build_season_options(catalog)
-    last_updated = datetime.now().strftime("%Y-%m-%d")
+    last_updated = now.date().isoformat()
 
     # Build season options HTML
     season_opts_html = '<option value="">All Seasons</option>\n'
