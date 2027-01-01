@@ -1,12 +1,67 @@
 [
   {
+    "id": 195448,
+    "mal_id": 61968,
+    "name": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
+    "english_title": "MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre",
+    "episode": 1,
+    "episode_label": "Episodes 1-2",
+    "format": "SPECIAL",
+    "release_date": "2026-12-31",
+    "scheduled_date": "2026-12-31",
+    "next_airing_date": null,
+    "next_episode_number": 1,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195448-S7Pw4XDOkfvw.jpg",
+    "trailer": {
+      "id": "SJk6B_8NBx0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/SJk6B_8NBx0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/195448",
+    "start_date": "2026-12-31",
+    "end_date": "2026-12-31",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 13141,
+    "anilist_score": 80,
+    "recently_finished": true,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 173533,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Monogatari Series: Off & Monster Season",
+          "english": "MONOGATARI Series: OFF & MONSTER Season"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2024
+      }
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "popularity_rank": 60
+  },
+  {
     "id": 152677,
     "mal_id": 52480,
     "name": "Tantei wa Mou, Shindeiru. Season 2",
     "english_title": "The Detective Is Already Dead Season 2",
     "episode": 13,
-    "release_date": "2026-12-30",
-    "scheduled_date": "2026-12-30",
+    "release_date": null,
     "next_airing_date": null,
     "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
@@ -25,8 +80,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 29590,
-    "anilist_score": 69,
+    "popularity": 29702,
+    "anilist_score": 68,
     "recently_finished": true,
     "genres": [
       "Comedy",
@@ -52,7 +107,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 20
+    "popularity_rank": 30
   },
   {
     "id": 213068,
@@ -79,7 +134,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 4263,
+    "popularity": 4279,
     "anilist_score": 50,
     "recently_finished": true,
     "genres": [
@@ -92,7 +147,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 55
+    "popularity_rank": 102
   },
   {
     "id": 204011,
@@ -119,7 +174,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28886,
+    "popularity": 28980,
     "anilist_score": 67,
     "recently_finished": true,
     "genres": [
@@ -133,7 +188,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 21
+    "popularity_rank": 31
   },
   {
     "id": 191656,
@@ -160,7 +215,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 71826,
+    "popularity": 72167,
     "anilist_score": 79,
     "recently_finished": true,
     "genres": [
@@ -179,7 +234,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 5
+    "popularity_rank": 6
   },
   {
     "id": 189123,
@@ -206,7 +261,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 61217,
+    "popularity": 61410,
     "anilist_score": 83,
     "recently_finished": true,
     "genres": [
@@ -231,7 +286,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 7
+    "popularity_rank": 8
   },
   {
     "id": 186541,
@@ -258,7 +313,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 39824,
+    "popularity": 40047,
     "anilist_score": 69,
     "recently_finished": true,
     "genres": [
@@ -275,7 +330,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 12
+    "popularity_rank": 17
   },
   {
     "id": 205896,
@@ -302,7 +357,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 34575,
+    "popularity": 34846,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -315,7 +370,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 15
+    "popularity_rank": 24
   },
   {
     "id": 213657,
@@ -347,7 +402,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 12932,
+    "popularity": 12976,
     "anilist_score": 75,
     "recently_finished": true,
     "genres": [
@@ -372,7 +427,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 38
+    "popularity_rank": 61
   },
   {
     "id": 213658,
@@ -399,7 +454,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5841,
+    "popularity": 5873,
     "anilist_score": 83,
     "recently_finished": true,
     "genres": [
@@ -422,7 +477,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 49
+    "popularity_rank": 88
   },
   {
     "id": 199426,
@@ -450,7 +505,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4486,
+    "popularity": 4502,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -474,7 +529,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 53
+    "popularity_rank": 97
   },
   {
     "id": 195604,
@@ -501,7 +556,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 126623,
+    "popularity": 126947,
     "anilist_score": 88,
     "recently_finished": true,
     "genres": [
@@ -557,7 +612,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
       }
     ],
-    "popularity": 45719,
+    "popularity": 45806,
     "anilist_score": 75,
     "recently_finished": true,
     "genres": [
@@ -583,7 +638,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 9
+    "popularity_rank": 13
   },
   {
     "id": 195571,
@@ -610,7 +665,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 22596,
+    "popularity": 22676,
     "anilist_score": 69,
     "recently_finished": true,
     "genres": [
@@ -624,7 +679,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 28
+    "popularity_rank": 38
   },
   {
     "id": 199007,
@@ -651,7 +706,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 14413,
+    "popularity": 14472,
     "anilist_score": 62,
     "recently_finished": true,
     "genres": [
@@ -667,7 +722,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 37
+    "popularity_rank": 54
   },
   {
     "id": 203473,
@@ -690,7 +745,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 8709,
+    "popularity": 8736,
     "anilist_score": 52,
     "recently_finished": true,
     "genres": [
@@ -704,7 +759,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 43
+    "popularity_rank": 75
   },
   {
     "id": 180136,
@@ -736,7 +791,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 85867,
+    "popularity": 86019,
     "anilist_score": 69,
     "recently_finished": true,
     "genres": [
@@ -776,7 +831,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 75828,
+    "popularity": 76162,
     "anilist_score": 77,
     "recently_finished": true,
     "genres": [
@@ -789,7 +844,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 4
+    "popularity_rank": 5
   },
   {
     "id": 213805,
@@ -816,7 +871,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 51703,
+    "popularity": 51994,
     "anilist_score": 86,
     "recently_finished": true,
     "genres": [
@@ -842,7 +897,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 8
+    "popularity_rank": 10
   },
   {
     "id": 212503,
@@ -869,7 +924,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28480,
+    "popularity": 28561,
     "anilist_score": 63,
     "recently_finished": true,
     "genres": [
@@ -899,7 +954,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 23
+    "popularity_rank": 33
   },
   {
     "id": 186742,
@@ -926,7 +981,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 21239,
+    "popularity": 21321,
     "anilist_score": 71,
     "recently_finished": true,
     "genres": [
@@ -939,7 +994,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 30
+    "popularity_rank": 42
   },
   {
     "id": 199594,
@@ -971,7 +1026,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 5116,
+    "popularity": 5133,
     "anilist_score": 64,
     "recently_finished": true,
     "genres": [
@@ -983,7 +1038,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 52
+    "popularity_rank": 94
   },
   {
     "id": 172192,
@@ -1010,7 +1065,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 42148,
+    "popularity": 42250,
     "anilist_score": 71,
     "recently_finished": true,
     "genres": [
@@ -1035,7 +1090,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 11
+    "popularity_rank": 15
   },
   {
     "id": 188034,
@@ -1056,7 +1111,7 @@
     "start_date": "2026-10-08",
     "end_date": "2026-12-24",
     "streaming_links": [],
-    "popularity": 4479,
+    "popularity": 4484,
     "anilist_score": 75,
     "recently_finished": true,
     "genres": [
@@ -1068,7 +1123,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 54
+    "popularity_rank": 98
   },
   {
     "id": 207329,
@@ -1100,7 +1155,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 68630,
+    "popularity": 68867,
     "anilist_score": 74,
     "recently_finished": true,
     "genres": [
@@ -1115,7 +1170,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 6
+    "popularity_rank": 7
   },
   {
     "id": 211778,
@@ -1147,7 +1202,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 29983,
+    "popularity": 30089,
     "anilist_score": 72,
     "recently_finished": true,
     "genres": [
@@ -1161,7 +1216,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 18
+    "popularity_rank": 28
   },
   {
     "id": 176314,
@@ -1188,7 +1243,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 18788,
+    "popularity": 18825,
     "anilist_score": 71,
     "recently_finished": true,
     "genres": [
@@ -1213,7 +1268,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 32
+    "popularity_rank": 46
   },
   {
     "id": 179876,
@@ -1245,7 +1300,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 4132,
+    "popularity": 4140,
     "anilist_score": 55,
     "recently_finished": true,
     "genres": [
@@ -1258,7 +1313,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 56
+    "popularity_rank": 104
   },
   {
     "id": 209502,
@@ -1285,7 +1340,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28884,
+    "popularity": 28956,
     "anilist_score": 65,
     "recently_finished": true,
     "genres": [
@@ -1298,7 +1353,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 22
+    "popularity_rank": 32
   },
   {
     "id": 198727,
@@ -1325,7 +1380,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 20010,
+    "popularity": 20064,
     "anilist_score": 78,
     "recently_finished": true,
     "genres": [
@@ -1349,7 +1404,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 31
+    "popularity_rank": 44
   },
   {
     "id": 200294,
@@ -1381,7 +1436,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 9018,
+    "popularity": 9038,
     "anilist_score": 68,
     "recently_finished": true,
     "genres": [
@@ -1394,7 +1449,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 42
+    "popularity_rank": 73
   },
   {
     "id": 160803,
@@ -1431,7 +1486,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8652,
+    "popularity": 8666,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -1457,7 +1512,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 44
+    "popularity_rank": 76
   },
   {
     "id": 207191,
@@ -1484,7 +1539,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 45318,
+    "popularity": 45484,
     "anilist_score": 79,
     "recently_finished": true,
     "genres": [
@@ -1502,7 +1557,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 10
+    "popularity_rank": 14
   },
   {
     "id": 208025,
@@ -1529,7 +1584,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 38024,
+    "popularity": 38186,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -1553,7 +1608,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 13
+    "popularity_rank": 20
   },
   {
     "id": 209219,
@@ -1585,7 +1640,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 29707,
+    "popularity": 29797,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -1607,7 +1662,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 19
+    "popularity_rank": 29
   },
   {
     "id": 211877,
@@ -1634,7 +1689,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 17248,
+    "popularity": 17271,
     "anilist_score": 47,
     "recently_finished": true,
     "genres": [
@@ -1653,7 +1708,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 34
+    "popularity_rank": 49
   },
   {
     "id": 202250,
@@ -1685,7 +1740,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 35467,
+    "popularity": 35564,
     "anilist_score": 63,
     "recently_finished": true,
     "genres": [
@@ -1699,7 +1754,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 14
+    "popularity_rank": 23
   },
   {
     "id": 169581,
@@ -1726,7 +1781,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 34353,
+    "popularity": 34472,
     "anilist_score": 71,
     "recently_finished": true,
     "genres": [
@@ -1742,7 +1797,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 16
+    "popularity_rank": 25
   },
   {
     "id": 191788,
@@ -1774,7 +1829,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 32796,
+    "popularity": 32858,
     "anilist_score": 84,
     "recently_finished": true,
     "genres": [
@@ -1797,7 +1852,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 17
+    "popularity_rank": 26
   },
   {
     "id": 209872,
@@ -1824,7 +1879,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 21357,
+    "popularity": 21416,
     "anilist_score": 79,
     "recently_finished": true,
     "genres": [
@@ -1849,7 +1904,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 29
+    "popularity_rank": 41
   },
   {
     "id": 200455,
@@ -1876,7 +1931,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 18084,
+    "popularity": 18135,
     "anilist_score": 67,
     "recently_finished": true,
     "genres": [
@@ -1890,7 +1945,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 33
+    "popularity_rank": 48
   },
   {
     "id": 209499,
@@ -1917,7 +1972,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 11548,
+    "popularity": 11570,
     "anilist_score": 64,
     "recently_finished": true,
     "genres": [
@@ -1930,7 +1985,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 40
+    "popularity_rank": 65
   },
   {
     "id": 202079,
@@ -1962,7 +2017,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 7530,
+    "popularity": 7542,
     "anilist_score": 65,
     "recently_finished": true,
     "genres": [
@@ -1975,7 +2030,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 45
+    "popularity_rank": 79
   },
   {
     "id": 180894,
@@ -2007,7 +2062,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 26720,
+    "popularity": 26847,
     "anilist_score": 75,
     "recently_finished": true,
     "genres": [
@@ -2021,7 +2076,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 24
+    "popularity_rank": 34
   },
   {
     "id": 187402,
@@ -2053,7 +2108,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 24531,
+    "popularity": 24578,
     "anilist_score": 70,
     "recently_finished": true,
     "genres": [
@@ -2067,7 +2122,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 26
+    "popularity_rank": 36
   },
   {
     "id": 203490,
@@ -2094,7 +2149,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 15443,
+    "popularity": 15486,
     "anilist_score": 71,
     "recently_finished": true,
     "genres": [
@@ -2108,7 +2163,7 @@
     "season": "SUMMER",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 36
+    "popularity_rank": 53
   },
   {
     "id": 209562,
@@ -2135,7 +2190,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5705,
+    "popularity": 5717,
     "anilist_score": 54,
     "recently_finished": true,
     "genres": [
@@ -2148,7 +2203,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 50
+    "popularity_rank": 89
   },
   {
     "id": 195516,
@@ -2180,7 +2235,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 130572,
+    "popularity": 130895,
     "anilist_score": 84,
     "recently_finished": true,
     "genres": [
@@ -2246,7 +2301,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 26450,
+    "popularity": 26500,
     "anilist_score": 72,
     "recently_finished": true,
     "genres": [
@@ -2271,7 +2326,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 25
+    "popularity_rank": 35
   },
   {
     "id": 216895,
@@ -2298,7 +2353,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 6689,
+    "popularity": 6771,
     "anilist_score": 59,
     "recently_finished": true,
     "genres": [
@@ -2311,51 +2366,6 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 46
-  },
-  {
-    "id": 206401,
-    "mal_id": 63337,
-    "name": "FX Senshi Kurumi-chan",
-    "english_title": "FX Fighter Kurumi-chan",
-    "episode": 12,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206401-8cAebkI0i8BA.png",
-    "trailer": {
-      "id": "7rxIZ3z0S4s",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/7rxIZ3z0S4s/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/206401",
-    "start_date": "2026-10-01",
-    "end_date": "2026-12-17",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://crunchyroll.com/series/GT00384001/fx-fighter-kurumi-chan",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLTQxh5nM9A2w",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 23022,
-    "anilist_score": 68,
-    "recently_finished": true,
-    "genres": [
-      "Drama",
-      "Slice of Life"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 27
+    "popularity_rank": 81
   }
 ]
