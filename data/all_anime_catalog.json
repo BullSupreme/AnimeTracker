@@ -22972,6 +22972,46 @@
     "start_date": "2024-10-06"
   },
   {
+    "id": 181641,
+    "mal_id": 59873,
+    "name": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181641-4BnzXGnA7CJL.jpg",
+    "trailer": {
+      "id": "sAJ_nczJnJM",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/sAJ_nczJnJM/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/181641",
+    "anilist_score": null,
+    "popularity": 55639,
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 162804,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san",
+          "english": "Alya Sometimes Hides Her Feelings in Russian"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2024
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 182814,
     "mal_id": 60083,
     "name": "Kowloon Generic Romance",
@@ -23309,6 +23349,46 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2023-01-07"
+  },
+  {
+    "id": 177704,
+    "mal_id": 58934,
+    "name": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+    "english_title": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177704-f2TBC7j9d7ug.png",
+    "trailer": {
+      "id": "R67NmkIwhco",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/R67NmkIwhco/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/177704",
+    "anilist_score": null,
+    "popularity": 54937,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 166610,
+        "type": "ANIME",
+        "title": {
+          "romaji": "MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen",
+          "english": "MASHLE: MAGIC AND MUSCLES Season 2"
+        },
+        "season": "WINTER",
+        "seasonYear": 2024
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
   },
   {
     "id": 186,
@@ -24666,6 +24746,34 @@
     "start_date": "2018-04-25"
   },
   {
+    "id": 186822,
+    "mal_id": 61035,
+    "name": "Ki ni Natteru Hito ga Otoko ja Nakatta",
+    "english_title": "The Guy She Was Interested In Wasn't a Guy At All",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186822-B2zr3LYps5Zh.png",
+    "trailer": {
+      "id": "XXZx-Qpyja4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/XXZx-Qpyja4/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/186822",
+    "anilist_score": null,
+    "popularity": 51098,
+    "genres": [
+      "Music",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": 12,
+    "start_date": "2027-01-08"
+  },
+  {
     "id": 155168,
     "mal_id": 53200,
     "name": "Hataraku Maou-sama!! 2nd Season",
@@ -25623,6 +25731,48 @@
     "episodes": 25,
     "status": "FINISHED",
     "start_date": "2014-10-05"
+  },
+  {
+    "id": 189323,
+    "mal_id": 61338,
+    "name": "Shangri-La Frontier 3rd Season",
+    "english_title": "Shangri-La Frontier Season 3",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189323-gHXhqIOBUY8F.jpg",
+    "trailer": {
+      "id": "r9DnqHnNDh4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/r9DnqHnNDh4/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/189323",
+    "anilist_score": null,
+    "popularity": 48875,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 176508,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Shangri-La Frontier 2nd Season",
+          "english": "Shangri-La Frontier Season 2"
+        },
+        "season": "FALL",
+        "seasonYear": 2024
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
   },
   {
     "id": 8407,
@@ -30626,6 +30776,45 @@
     "start_date": "2005-10-06"
   },
   {
+    "id": 204363,
+    "mal_id": 63139,
+    "name": "SAKAMOTO DAYS 2nd Season",
+    "english_title": "SAKAMOTO DAYS Season 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204363-MtBgHE8uhEpJ.jpg",
+    "trailer": {
+      "id": "mBHmbRKY7LE",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/mBHmbRKY7LE/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/204363",
+    "anilist_score": null,
+    "popularity": 39069,
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 184237,
+        "type": "ANIME",
+        "title": {
+          "romaji": "SAKAMOTO DAYS Part 2",
+          "english": "SAKAMOTO DAYS Part 2"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2025
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-19"
+  },
+  {
     "id": 5909,
     "mal_id": 5909,
     "name": "Seitokai no Ichizon",
@@ -30894,6 +31083,49 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2020-01-11"
+  },
+  {
+    "id": 169579,
+    "mal_id": 56732,
+    "name": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+    "english_title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169579-KxMH0iq7jlPr.png",
+    "trailer": {
+      "id": "DAXn92SSHIo",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/DAXn92SSHIo/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/169579",
+    "anilist_score": null,
+    "popularity": 38486,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Mystery",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 129898,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
+          "english": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat"
+        },
+        "season": "FALL",
+        "seasonYear": 2021
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-13"
   },
   {
     "id": 182483,
@@ -32973,6 +33205,47 @@
     "episodes": 13,
     "status": "FINISHED",
     "start_date": "2011-04-02"
+  },
+  {
+    "id": 204429,
+    "mal_id": 63143,
+    "name": "Chainsaw Man: Shikaku-hen",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204429-9scYA2ab3Zz3.jpg",
+    "trailer": {
+      "id": "FN42T38Ok4k",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/FN42T38Ok4k/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/204429",
+    "anilist_score": null,
+    "popularity": 35781,
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 171627,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Chainsaw Man: Reze-hen",
+          "english": "Chainsaw Man – The Movie: Reze Arc"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2025
+      }
+    ],
+    "season": "SUMMER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 1222,
@@ -35443,6 +35716,46 @@
     "start_date": "2016-10-09"
   },
   {
+    "id": 204436,
+    "mal_id": 63147,
+    "name": "Gachiakuta 2nd Season",
+    "english_title": "Gachiakuta Season 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204436-bJJsu28NEiIO.jpg",
+    "trailer": {
+      "id": "5-2WvLWOuTI",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/5-2WvLWOuTI/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/204436",
+    "anilist_score": null,
+    "popularity": 32397,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 178025,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Gachiakuta",
+          "english": "Gachiakuta"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2025
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 155389,
     "mal_id": 53237,
     "name": "SHY",
@@ -37279,6 +37592,36 @@
     "episodes": 51,
     "status": "FINISHED",
     "start_date": "2015-04-06"
+  },
+  {
+    "id": 197620,
+    "mal_id": 65066,
+    "name": "SEKIRO: NO DEFEAT",
+    "english_title": "Sekiro: No Defeat",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197620-COEsbB1otIdR.png",
+    "trailer": {
+      "id": "oKWrL9A-F4E",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/oKWrL9A-F4E/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/197620",
+    "anilist_score": null,
+    "popularity": 30288,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": 8,
+    "start_date": "2027-01-06"
   },
   {
     "id": 100990,
@@ -40403,6 +40746,48 @@
     "start_date": "2009-07-02"
   },
   {
+    "id": 187924,
+    "mal_id": 61203,
+    "name": "Kono Subarashii Sekai ni Shukufuku wo! 4",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187924-Jcepw4CE9iI9.jpg",
+    "trailer": {
+      "id": "8XpGThBki3Y",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/8XpGThBki3Y/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/187924",
+    "anilist_score": null,
+    "popularity": 26369,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Ecchi",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 136804,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 3",
+          "english": "KONOSUBA -God's blessing on this wonderful world! 3"
+        },
+        "season": "SPRING",
+        "seasonYear": 2024
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 7590,
     "mal_id": 7590,
     "name": "Mayoi Neko Overrun!",
@@ -42181,6 +42566,47 @@
     "is_adult": false,
     "tags": [],
     "prequels": []
+  },
+  {
+    "id": 204747,
+    "mal_id": 63193,
+    "name": "One Punch Man 3 Part 2",
+    "english_title": "One Punch Man Season 3 Part 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204747-INMrngH10Kwq.png",
+    "trailer": {
+      "id": "VR9MRmP2GF8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/VR9MRmP2GF8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/204747",
+    "anilist_score": null,
+    "popularity": 24480,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 153800,
+        "type": "ANIME",
+        "title": {
+          "romaji": "One Punch Man 3",
+          "english": "One-Punch Man Season 3"
+        },
+        "season": "FALL",
+        "seasonYear": 2025
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-09"
   },
   {
     "id": 5671,
@@ -44753,6 +45179,46 @@
     "start_date": "2021-03-25"
   },
   {
+    "id": 181951,
+    "mal_id": 59928,
+    "name": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
+    "english_title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181951-jTcWy5CUkS7L.jpg",
+    "trailer": {
+      "id": "f57L5B90WSM",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/f57L5B90WSM/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/181951",
+    "anilist_score": null,
+    "popularity": 22000,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 145728,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF",
+          "english": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF"
+        },
+        "season": "SPRING",
+        "seasonYear": 2024
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-14"
+  },
+  {
     "id": 212503,
     "mal_id": 64254,
     "name": "Hyouken no Majutsushi ga Sekai wo Suberu II",
@@ -45110,6 +45576,35 @@
     "format": "ONA",
     "episodes": null,
     "start_date": "2026-10-05"
+  },
+  {
+    "id": 202564,
+    "mal_id": 62989,
+    "name": "Kakunaru Ue wa",
+    "english_title": "Now That We Draw",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202564-gueNtbyEJWfm.jpg",
+    "trailer": {
+      "id": "95LE9JQNpRI",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/95LE9JQNpRI/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/202564",
+    "anilist_score": null,
+    "popularity": 21738,
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-09"
   },
   {
     "id": 136145,
@@ -46110,6 +46605,45 @@
     "start_date": "2016-04-05"
   },
   {
+    "id": 213477,
+    "mal_id": 64463,
+    "name": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 5th Season 2-nensei-hen Ni Gakki - Zenhan",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213477-PtHVy5u7YFSk.jpg",
+    "trailer": {
+      "id": "HGjA4D5IKPI",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/HGjA4D5IKPI/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213477",
+    "anilist_score": null,
+    "popularity": 20820,
+    "genres": [
+      "Drama",
+      "Psychological"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 180745,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season 2-nensei-hen Ichi Gakki",
+          "english": "Classroom of the Elite 4th Season: Second Year, First Semester"
+        },
+        "season": "SPRING",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 204650,
     "mal_id": 63181,
     "name": "Tougen Anki: Nikko・Kegon no Taki-hen",
@@ -46402,6 +46936,47 @@
     "episodes": 11,
     "status": "FINISHED",
     "start_date": "2010-01-15"
+  },
+  {
+    "id": 213752,
+    "mal_id": 64524,
+    "name": "MARRIAGETOXIN 2nd Season",
+    "english_title": "MARRIAGETOXIN Season 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213752-YfDpYySkg9ZM.jpg",
+    "trailer": {
+      "id": "t5yAqJSRak8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/t5yAqJSRak8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213752",
+    "anilist_score": null,
+    "popularity": 20558,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 199547,
+        "type": "ANIME",
+        "title": {
+          "romaji": "MARRIAGETOXIN",
+          "english": "MARRIAGETOXIN"
+        },
+        "season": "SPRING",
+        "seasonYear": 2026
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-05"
   },
   {
     "id": 110371,
@@ -47564,6 +48139,35 @@
     "start_date": "2025-07-05"
   },
   {
+    "id": 204579,
+    "mal_id": 63174,
+    "name": "Jirai nan desu ka? Chihara-san",
+    "english_title": "Are You a Jirai Girl, Chihara-san?",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204579-2MZs9F70Fp2M.png",
+    "trailer": {
+      "id": "7E3wnk_UAy0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/7E3wnk_UAy0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/204579",
+    "anilist_score": null,
+    "popularity": 19542,
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-08"
+  },
+  {
     "id": 140291,
     "mal_id": 50139,
     "name": "Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL",
@@ -48385,6 +48989,46 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2015-07-09"
+  },
+  {
+    "id": 199185,
+    "mal_id": 62564,
+    "name": "Tate no Yuusha no Nariagari Season 5",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199185-1svTWhAN0Orh.jpg",
+    "trailer": {
+      "id": "oNIIx1lAfPA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/oNIIx1lAfPA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/199185",
+    "anilist_score": null,
+    "popularity": 19041,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 173780,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Tate no Yuusha no Nariagari Season 4",
+          "english": "The Rising of the Shield Hero Season 4"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2025
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 5112,
@@ -49452,6 +50096,47 @@
     "episodes": 24,
     "status": "FINISHED",
     "start_date": "2017-10-07"
+  },
+  {
+    "id": 209980,
+    "mal_id": 63822,
+    "name": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+    "english_title": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209980-CTTwiweBKBS2.png",
+    "trailer": {
+      "id": "Ym-Wgdx_hvk",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Ym-Wgdx_hvk/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/209980",
+    "anilist_score": null,
+    "popularity": 18336,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 170110,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
+          "english": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too (Special) - The Legendary Dragon—Awakens"
+        },
+        "season": "WINTER",
+        "seasonYear": 2026
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-13"
   },
   {
     "id": 104391,
@@ -52889,6 +53574,35 @@
     "start_date": "2018-01-27"
   },
   {
+    "id": 216624,
+    "mal_id": 64950,
+    "name": "Shishite Ikiru SSS-kyuu Hunter",
+    "english_title": "SSS-Class Revival Hunter",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216624-ZgSowlLTtu3G.png",
+    "trailer": {
+      "id": "AcUK2UCwxrk",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/AcUK2UCwxrk/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/216624",
+    "anilist_score": null,
+    "popularity": 15909,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-07"
+  },
+  {
     "id": 204389,
     "mal_id": 63140,
     "name": "Yasei no Last Boss ga Arawareta! 2nd Season",
@@ -53429,6 +54143,46 @@
     "start_date": "2024-10-07"
   },
   {
+    "id": 217070,
+    "mal_id": 65032,
+    "name": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+    "english_title": "Though I Am an Inept Villainess Cour 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217070-Muh7Kjw4RQsi.jpg",
+    "trailer": {
+      "id": "qtIKkR-RIm4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/qtIKkR-RIm4/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/217070",
+    "anilist_score": null,
+    "popularity": 15676,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 188139,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den",
+          "english": "Though I Am an Inept Villainess"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2026
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
+  },
+  {
     "id": 98575,
     "mal_id": 35044,
     "name": "Tu Bian Yingxiong LEAF",
@@ -53634,6 +54388,35 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2023-10-08"
+  },
+  {
+    "id": 204738,
+    "mal_id": 63188,
+    "name": "Ruri Dragon",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204738-1XTZMgqStFXc.jpg",
+    "trailer": {
+      "id": "WMi8t4szhok",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/WMi8t4szhok/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/204738",
+    "anilist_score": null,
+    "popularity": 15514,
+    "genres": [
+      "Comedy",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 176298,
@@ -54096,6 +54879,52 @@
     "episodes": 6,
     "status": "FINISHED",
     "start_date": "2017-10-07"
+  },
+  {
+    "id": 182544,
+    "mal_id": 60046,
+    "name": "Mahou Shoujo ni Akogarete 2nd Season",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx182544-F8C9VLtD7Mtq.png",
+    "trailer": {
+      "id": "kjc0IAeeRc0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/kjc0IAeeRc0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/182544",
+    "anilist_score": null,
+    "popularity": 15289,
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "Mahou Shoujo",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 70
+      }
+    ],
+    "prequels": [
+      {
+        "id": 162780,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Mahou Shoujo ni Akogarete",
+          "english": "Gushing Over Magical Girls"
+        },
+        "season": "WINTER",
+        "seasonYear": 2024
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 10370,
@@ -56378,6 +57207,35 @@
     "start_date": "2026-03-29"
   },
   {
+    "id": 202503,
+    "mal_id": 62978,
+    "name": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+    "english_title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
+    "trailer": {
+      "id": "zRvOQb5Vic8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/zRvOQb5Vic8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/202503",
+    "anilist_score": 71,
+    "popularity": 13931,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2026-12-31"
+  },
+  {
     "id": 12149,
     "mal_id": 12149,
     "name": "AKB0048",
@@ -56607,6 +57465,35 @@
     "start_date": "2008-04-06"
   },
   {
+    "id": 196333,
+    "mal_id": 62100,
+    "name": "Hirayasumi",
+    "english_title": "Hirayasumi",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx196333-HRmwgn8j8tvi.jpg",
+    "trailer": {
+      "id": "UcqvcRTlY8M",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/UcqvcRTlY8M/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/196333",
+    "anilist_score": null,
+    "popularity": 13800,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-09"
+  },
+  {
     "id": 169258,
     "mal_id": 56647,
     "name": "Ao no Miburo",
@@ -56624,6 +57511,37 @@
     "episodes": 24,
     "status": "FINISHED",
     "start_date": "2024-10-19"
+  },
+  {
+    "id": 219548,
+    "mal_id": 65323,
+    "name": "Spirit Circle",
+    "english_title": "Spirit Circle",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
+    "trailer": {
+      "id": "gpmQFJ8Rvh8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/gpmQFJ8Rvh8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/219548",
+    "anilist_score": 76,
+    "popularity": 13778,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Romance",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "TV",
+    "episodes": 18,
+    "start_date": "2026-12-27"
   },
   {
     "id": 18495,
@@ -56644,6 +57562,37 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2013-07-05"
+  },
+  {
+    "id": 186741,
+    "mal_id": 61015,
+    "name": "Himekishi-sama no Himo",
+    "english_title": "The Kept Man of the Princess Knight",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186741-jfAFI71jie1x.jpg",
+    "trailer": {
+      "id": "H3o1pIdPU74",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/H3o1pIdPU74/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/186741",
+    "anilist_score": null,
+    "popularity": 13729,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": 13,
+    "start_date": "2027-01-03"
   },
   {
     "id": 110200,
@@ -57603,6 +58552,47 @@
     "start_date": "1995-01-15"
   },
   {
+    "id": 195448,
+    "mal_id": 61968,
+    "name": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
+    "english_title": "MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195448-S7Pw4XDOkfvw.jpg",
+    "trailer": {
+      "id": "SJk6B_8NBx0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/SJk6B_8NBx0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/195448",
+    "anilist_score": 80,
+    "popularity": 13141,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 173533,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Monogatari Series: Off & Monster Season",
+          "english": "MONOGATARI Series: OFF & MONSTER Season"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2024
+      }
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "format": "SPECIAL",
+    "episodes": 2,
+    "start_date": "2026-12-31"
+  },
+  {
     "id": 98477,
     "mal_id": 36397,
     "name": "Shiyan Pin Jiating",
@@ -58344,6 +59334,45 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2014-07-04"
+  },
+  {
+    "id": 188892,
+    "mal_id": 61304,
+    "name": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season",
+    "english_title": "Medaka Kuroiwa is Impervious to My Charms Season 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188892-Ri32v0CZDL3z.png",
+    "trailer": {
+      "id": "dQx6SfmOiN0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/dQx6SfmOiN0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/188892",
+    "anilist_score": null,
+    "popularity": 12740,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 177552,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+          "english": "Medaka Kuroiwa is Impervious to My Charms"
+        },
+        "season": "WINTER",
+        "seasonYear": 2025
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-06"
   },
   {
     "id": 19367,
@@ -59247,6 +60276,49 @@
     "start_date": "2007-10-04"
   },
   {
+    "id": 206874,
+    "mal_id": 63632,
+    "name": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+    "english_title": "Lord of Mysteries Season 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206874-I8qWXitOSEP0.png",
+    "trailer": {
+      "id": "pm0sk3Mx1a0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/pm0sk3Mx1a0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/206874",
+    "anilist_score": null,
+    "popularity": 12233,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Mystery",
+      "Supernatural",
+      "Thriller"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 137667,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Guimi Zhi Zhu: Xiaochou Pian",
+          "english": "Lord of Mysteries"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2025
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": 14,
+    "start_date": "2027-01-16"
+  },
+  {
     "id": 1915,
     "mal_id": 1915,
     "name": "Mahou Shoujo Lyrical Nanoha StrikerS",
@@ -59849,47 +60921,6 @@
     "start_date": "2026-10-07"
   },
   {
-    "id": 195448,
-    "mal_id": 61968,
-    "name": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
-    "english_title": "MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195448-S7Pw4XDOkfvw.jpg",
-    "trailer": {
-      "id": "SJk6B_8NBx0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/SJk6B_8NBx0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/195448",
-    "anilist_score": null,
-    "popularity": 11902,
-    "genres": [
-      "Drama",
-      "Mystery",
-      "Psychological",
-      "Supernatural"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 173533,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Monogatari Series: Off & Monster Season",
-          "english": "MONOGATARI Series: OFF & MONSTER Season"
-        },
-        "season": "SUMMER",
-        "seasonYear": 2024
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "format": "SPECIAL",
-    "episodes": 2,
-    "start_date": "2026-12-31"
-  },
-  {
     "id": 18121,
     "mal_id": 18121,
     "name": "Teekyuu 2",
@@ -59929,6 +60960,33 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2022-07-06"
+  },
+  {
+    "id": 208766,
+    "mal_id": 63640,
+    "name": "Bless",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208766-FIvJRb63ztBJ.jpg",
+    "trailer": {
+      "id": "P1819uxciP8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/P1819uxciP8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/208766",
+    "anilist_score": null,
+    "popularity": 11861,
+    "genres": [
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-08"
   },
   {
     "id": 12119,
@@ -61425,35 +62483,6 @@
     "start_date": "2006-10-02"
   },
   {
-    "id": 202503,
-    "mal_id": 62978,
-    "name": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-    "english_title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
-    "trailer": {
-      "id": "zRvOQb5Vic8",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/zRvOQb5Vic8/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/202503",
-    "anilist_score": 71,
-    "popularity": 11131,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "RELEASING",
-    "format": "ONA",
-    "episodes": null,
-    "start_date": "2026-12-31"
-  },
-  {
     "id": 110088,
     "mal_id": 39959,
     "name": "Ani ni Tsukeru Kusuri wa Nai! 3",
@@ -62070,6 +63099,47 @@
     "start_date": "2001-10-07"
   },
   {
+    "id": 195496,
+    "mal_id": 61973,
+    "name": "GATE 2: Jieitai Kano Umi nite, Kaku Tatakaeri",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195496-HX1gSeijZp8I.jpg",
+    "trailer": {
+      "id": "2P40hX1vK1E",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/2P40hX1vK1E/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/195496",
+    "anilist_score": null,
+    "popularity": 10729,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 21364,
+        "type": "ANIME",
+        "title": {
+          "romaji": "GATE: Jieitai Kanochi nite, Kaku Tatakaeri Part 2",
+          "english": "Gate 2"
+        },
+        "season": "WINTER",
+        "seasonYear": 2016
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 188388,
     "mal_id": 61269,
     "name": "DIGIMON BEATBREAK",
@@ -62391,6 +63461,35 @@
     "episodes": 13,
     "status": "FINISHED",
     "start_date": "2018-09-30"
+  },
+  {
+    "id": 183960,
+    "mal_id": 60253,
+    "name": "Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+    "english_title": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx183960-XTQoLFgmd8KL.png",
+    "trailer": {
+      "id": "xQ6qdEHfIaQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/xQ6qdEHfIaQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/183960",
+    "anilist_score": null,
+    "popularity": 10551,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-08"
   },
   {
     "id": 16123,
@@ -62955,6 +64054,35 @@
     "start_date": "2026-04-03"
   },
   {
+    "id": 197619,
+    "mal_id": 62311,
+    "name": "Kekkaishi no Ichirinka",
+    "english_title": "Bride of the Barrier Master",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197619-MS9mvIPyFC0j.png",
+    "trailer": {
+      "id": "9M6Cojmg67g",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/9M6Cojmg67g/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/197619",
+    "anilist_score": null,
+    "popularity": 10308,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-06"
+  },
+  {
     "id": 153906,
     "mal_id": 51347,
     "name": "Tekken: Bloodline",
@@ -63334,6 +64462,35 @@
     "start_date": "2026-01-11"
   },
   {
+    "id": 205130,
+    "mal_id": 63215,
+    "name": "Historié",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205130-oasZ91IQMhMN.jpg",
+    "trailer": {
+      "id": "MSYV142dqsg",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/MSYV142dqsg/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/205130",
+    "anilist_score": null,
+    "popularity": 10179,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Psychological"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-09"
+  },
+  {
     "id": 17397,
     "mal_id": 17397,
     "name": "Cyclops Shoujo Saipuu",
@@ -63459,6 +64616,44 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2025-07-06"
+  },
+  {
+    "id": 213360,
+    "mal_id": 64439,
+    "name": "Akane-banashi 2nd Season",
+    "english_title": "Akane-banashi Season 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213360-xNEWCLeQkXkI.jpg",
+    "trailer": {
+      "id": "xTfYOaa6gck",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/xTfYOaa6gck/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213360",
+    "anilist_score": null,
+    "popularity": 10095,
+    "genres": [
+      "Drama"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 196935,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Akane-banashi",
+          "english": "Akane-banashi"
+        },
+        "season": "SPRING",
+        "seasonYear": 2026
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-09"
   },
   {
     "id": 186920,
@@ -64092,6 +65287,77 @@
     "start_date": "2021-10-13"
   },
   {
+    "id": 210483,
+    "mal_id": 63912,
+    "name": "Isekai Maou to Shoukan Shoujo no Dorei Majutsu ULT",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210483-OmhmjoFJdlSk.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/210483",
+    "anilist_score": null,
+    "popularity": 9787,
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 20
+      }
+    ],
+    "prequels": [
+      {
+        "id": 117448,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Isekai Maou to Shoukan Shoujo no Dorei Majutsu Ω",
+          "english": "How NOT to Summon a Demon Lord Ω"
+        },
+        "season": "SPRING",
+        "seasonYear": 2021
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
+    "id": 213497,
+    "mal_id": 64467,
+    "name": "Sudachi no Maoujou",
+    "english_title": "The Fledgling Demon Lord's Starter Shop",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
+    "trailer": {
+      "id": "7JCdAr1CsSQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/7JCdAr1CsSQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213497",
+    "anilist_score": 70,
+    "popularity": 9778,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2026-12-31"
+  },
+  {
     "id": 6645,
     "mal_id": 6645,
     "name": "Chuu Bra!!",
@@ -64499,6 +65765,39 @@
     "start_date": "1990-04-12"
   },
   {
+    "id": 218039,
+    "mal_id": 65170,
+    "name": "DemVAMPS",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218039-7bOS2WhKremm.jpg",
+    "trailer": {
+      "id": "kBmhvCPXEMg",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/kBmhvCPXEMg/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/218039",
+    "anilist_score": 66,
+    "popularity": 9626,
+    "genres": [
+      "Action",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 65
+      }
+    ],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2026-12-11"
+  },
+  {
     "id": 16051,
     "mal_id": 16051,
     "name": "Ro-Kyu-Bu! SS",
@@ -64798,6 +66097,45 @@
     "episodes": 26,
     "status": "FINISHED",
     "start_date": "2003-11-02"
+  },
+  {
+    "id": 209762,
+    "mal_id": 63789,
+    "name": "Mayonaka Heart Tune 2nd Season",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209762-6tyVLvXakCJF.png",
+    "trailer": {
+      "id": "15e4EktHa9I",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/15e4EktHa9I/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/209762",
+    "anilist_score": null,
+    "popularity": 9380,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 187942,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Mayonaka Heart Tune",
+          "english": "Tune In to the Midnight Heart"
+        },
+        "season": "WINTER",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 113397,
@@ -65324,6 +66662,37 @@
     "episodes": 13,
     "status": "FINISHED",
     "start_date": "2025-07-06"
+  },
+  {
+    "id": 200578,
+    "mal_id": 62808,
+    "name": "Isshiki-san wa Koi wo Shiritai.",
+    "english_title": "Isshiki-san Wants to Know Love",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200578-F1U6GNXA0p3l.png",
+    "trailer": {
+      "id": "NzKObqtSoKs",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/NzKObqtSoKs/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/200578",
+    "anilist_score": null,
+    "popularity": 9154,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Ecchi",
+      "Mystery",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-07"
   },
   {
     "id": 1808,
@@ -66054,6 +67423,35 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2025-12-14"
+  },
+  {
+    "id": 184321,
+    "mal_id": 60301,
+    "name": "Amayo no Tsuki",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx184321-NMRDVG3iNXxh.jpg",
+    "trailer": {
+      "id": "Q-W1E8Y9Jv0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Q-W1E8Y9Jv0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/184321",
+    "anilist_score": null,
+    "popularity": 8929,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 15359,
@@ -67156,6 +68554,34 @@
     "start_date": "2023-07-31"
   },
   {
+    "id": 207251,
+    "mal_id": 63419,
+    "name": "Mairimashita! Iruma-kun: if Episode of Mafia",
+    "english_title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207251-1opGPW7xVHQ8.jpg",
+    "trailer": {
+      "id": "RLMGjNFwfnI",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/RLMGjNFwfnI/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/207251",
+    "anilist_score": null,
+    "popularity": 8476,
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": 12,
+    "start_date": "2027-01-04"
+  },
+  {
     "id": 274,
     "mal_id": 274,
     "name": "Kiddy Grade",
@@ -67722,6 +69148,35 @@
     "episodes": 13,
     "status": "FINISHED",
     "start_date": "2022-04-02"
+  },
+  {
+    "id": 187261,
+    "mal_id": 61125,
+    "name": "Haikyuu!!: Bakemono-tachi no Iku Tokoro",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187261-VSwmu8ef3Zvb.jpg",
+    "trailer": {
+      "id": "uOzeiNsBN4g",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/uOzeiNsBN4g/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/187261",
+    "anilist_score": null,
+    "popularity": 8244,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sports"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "SPECIAL",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 204060,
@@ -68604,6 +70059,34 @@
     "start_date": "2018-10-05"
   },
   {
+    "id": 163794,
+    "mal_id": 65144,
+    "name": "The Boxer",
+    "english_title": "The Boxer",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx163794-4bbozKfTVtVb.jpg",
+    "trailer": {
+      "id": "HJ_KfofUpIM",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/HJ_KfofUpIM/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/163794",
+    "anilist_score": null,
+    "popularity": 7877,
+    "genres": [
+      "Action",
+      "Sports"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": 12,
+    "start_date": "2027"
+  },
+  {
     "id": 21609,
     "mal_id": 32601,
     "name": "12-sai.: Chiccha na Mune no Tokimeki",
@@ -68708,6 +70191,34 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2017-07-22"
+  },
+  {
+    "id": 209661,
+    "mal_id": 63763,
+    "name": "Zatsuyou Fuyojutsu-shi ga Jibun no Saikyou ni Kizuku Made",
+    "english_title": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209661-zEjpDrMrMWw7.png",
+    "trailer": {
+      "id": "hELUzP0tcAg",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/hELUzP0tcAg/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/209661",
+    "anilist_score": null,
+    "popularity": 7852,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-04"
   },
   {
     "id": 87498,
@@ -68899,6 +70410,40 @@
     "episodes": 5,
     "status": "FINISHED",
     "start_date": "2025-07-24"
+  },
+  {
+    "id": 213877,
+    "mal_id": 64555,
+    "name": "MURCIÉLAGO",
+    "english_title": "MURCIÉLAGO",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213877-Qw4fKRit5DP3.jpg",
+    "trailer": {
+      "id": "CJSnuR0ZxyU",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/CJSnuR0ZxyU/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213877",
+    "anilist_score": null,
+    "popularity": 7800,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 75
+      }
+    ],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-09"
   },
   {
     "id": 2213,
@@ -70687,6 +72232,44 @@
     "start_date": "2016-10-08"
   },
   {
+    "id": 213316,
+    "mal_id": 64419,
+    "name": "Nisemono no Renkinjutsushi",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213316-1HM9dAOVWmWw.jpg",
+    "trailer": {
+      "id": "EpQLKHbT_qo",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/EpQLKHbT_qo/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213316",
+    "anilist_score": null,
+    "popularity": 7268,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Ecchi",
+      "Fantasy",
+      "Psychological",
+      "Romance",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 46
+      }
+    ],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 21357,
     "mal_id": 31610,
     "name": "Kyoukai no Rinne 2",
@@ -72189,6 +73772,56 @@
     "start_date": "2010-07-17"
   },
   {
+    "id": 213363,
+    "mal_id": 64441,
+    "name": "Kanan-sama wa Akumade Choroi 2 EASY",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213363-FE0zEJdkxj34.jpg",
+    "trailer": {
+      "id": "SJdisi3kEhQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/SJdisi3kEhQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213363",
+    "anilist_score": null,
+    "popularity": 6820,
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 60
+      },
+      {
+        "name": "Psychosexual",
+        "rank": 60
+      }
+    ],
+    "prequels": [
+      {
+        "id": 190704,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Kanan-sama wa Akumade Choroi",
+          "english": "Mistress Kanan is Devilishly Easy"
+        },
+        "season": "SPRING",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 15651,
     "mal_id": 15651,
     "name": "Phi Brain: Kami no Puzzle 3rd Season",
@@ -72376,6 +74009,63 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2025-04-06"
+  },
+  {
+    "id": 195350,
+    "mal_id": 61944,
+    "name": "Eleceed",
+    "english_title": "ELECEED",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195350-pceoSf9RvMkl.jpg",
+    "trailer": {
+      "id": "-Vqya5QAqpc",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/-Vqya5QAqpc/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/195350",
+    "anilist_score": null,
+    "popularity": 6743,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
+    "id": 193699,
+    "mal_id": 61758,
+    "name": "Akuyaku Reijou no Naka no Hito",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx193699-BrNIip2KM28S.jpg",
+    "trailer": {
+      "id": "4_S42Vv_1m0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/4_S42Vv_1m0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/193699",
+    "anilist_score": null,
+    "popularity": 6739,
+    "genres": [
+      "Drama",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 509,
@@ -72734,6 +74424,35 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2009-06-25"
+  },
+  {
+    "id": 169102,
+    "mal_id": 64427,
+    "name": "BEAT&MOTION",
+    "english_title": "BEAT & MOTION",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169102-KICGasKLwtiQ.png",
+    "trailer": {
+      "id": "NMSPJoELxw4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/NMSPJoELxw4/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/169102",
+    "anilist_score": null,
+    "popularity": 6621,
+    "genres": [
+      "Drama",
+      "Music",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 132283,
@@ -73133,6 +74852,34 @@
     "start_date": "2019-10-01"
   },
   {
+    "id": 207782,
+    "mal_id": 63476,
+    "name": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+    "english_title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg",
+    "trailer": {
+      "id": "FTug94f5v68",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/FTug94f5v68/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/207782",
+    "anilist_score": null,
+    "popularity": 6497,
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-01"
+  },
+  {
     "id": 183128,
     "mal_id": 60130,
     "name": "Muchuu sa, Kimi ni.",
@@ -73296,6 +75043,35 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2013-10-06"
+  },
+  {
+    "id": 213052,
+    "mal_id": 64374,
+    "name": "Dengeki Daisy",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213052-RzCXgG576ilW.jpg",
+    "trailer": {
+      "id": "F-Koz2-ciZI",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/F-Koz2-ciZI/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213052",
+    "anilist_score": null,
+    "popularity": 6433,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-09"
   },
   {
     "id": 98059,
@@ -73783,36 +75559,6 @@
     "start_date": "2007-10-03"
   },
   {
-    "id": 213497,
-    "mal_id": 64467,
-    "name": "Sudachi no Maoujou",
-    "english_title": "The Fledgling Demon Lord's Starter Shop",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
-    "trailer": {
-      "id": "7JCdAr1CsSQ",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/7JCdAr1CsSQ/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/213497",
-    "anilist_score": null,
-    "popularity": 6264,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "RELEASING",
-    "format": "ONA",
-    "episodes": null,
-    "start_date": "2026-12-31"
-  },
-  {
     "id": 688,
     "mal_id": 688,
     "name": "Uta∽Kata",
@@ -74113,6 +75859,45 @@
     "start_date": "2001-02-04"
   },
   {
+    "id": 221606,
+    "mal_id": 65927,
+    "name": "Hotaru no Yomeiri 2nd Season",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221606-xl8u6aowvC0d.jpg",
+    "trailer": {
+      "id": "9VWwlGPIj2U",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/9VWwlGPIj2U/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/221606",
+    "anilist_score": null,
+    "popularity": 6196,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 205909,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Hotaru no Yomeiri",
+          "english": "Firefly Wedding"
+        },
+        "season": "FALL",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 5141,
     "mal_id": 5141,
     "name": "Taishou Yakyuu Musume.",
@@ -74284,6 +76069,36 @@
     "start_date": "2003-07-18"
   },
   {
+    "id": 197095,
+    "mal_id": 62188,
+    "name": "Kaketa Tsuki no Mercedes",
+    "english_title": "Mercedes and the Waning Moon",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197095-DkwWaBqiNTlY.jpg",
+    "trailer": {
+      "id": "TttLnY4rZ1E",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/TttLnY4rZ1E/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/197095",
+    "anilist_score": null,
+    "popularity": 6172,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
+  },
+  {
     "id": 21288,
     "mal_id": 30757,
     "name": "Monster Strike",
@@ -74415,6 +76230,48 @@
     "start_date": "2018-11-23"
   },
   {
+    "id": 210199,
+    "mal_id": 63885,
+    "name": "The Fable 2nd Season",
+    "english_title": "The Fable Season 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210199-THddm86dG5PI.jpg",
+    "trailer": {
+      "id": "GKd8h4aYaEA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/GKd8h4aYaEA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/210199",
+    "anilist_score": null,
+    "popularity": 6110,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Romance",
+      "Thriller"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 166910,
+        "type": "ANIME",
+        "title": {
+          "romaji": "The Fable",
+          "english": "The Fable"
+        },
+        "season": "SPRING",
+        "seasonYear": 2024
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
+  },
+  {
     "id": 178,
     "mal_id": 178,
     "name": "Ultra Maniac",
@@ -74534,6 +76391,45 @@
     "episodes": 13,
     "status": "FINISHED",
     "start_date": "2011-07-06"
+  },
+  {
+    "id": 189121,
+    "mal_id": 61324,
+    "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189121-crIK004K2ZA0.png",
+    "trailer": {
+      "id": "95Xa2W6uq8E",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/95Xa2W6uq8E/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/189121",
+    "anilist_score": null,
+    "popularity": 6074,
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 197543,
+        "type": "ANIME",
+        "title": {
+          "romaji": "BanG Dream! Ave Mujica: prima aurora",
+          "english": null
+        },
+        "season": "FALL",
+        "seasonYear": 2026
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-09"
   },
   {
     "id": 209463,
@@ -74956,6 +76852,42 @@
     "start_date": "2025-07-10"
   },
   {
+    "id": 138511,
+    "mal_id": 49703,
+    "name": "Fate/kaleid liner Prisma☆Illya: FINALE",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx138511-KkmMugl7jElZ.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/138511",
+    "anilist_score": null,
+    "popularity": 5950,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Mahou Shoujo"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 118743,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Fate/kaleid liner Prisma☆Illya: Licht - Namae no Nai Shoujo",
+          "english": "Fate/kaleid liner Prisma☆Illya: Licht Nameless Girl"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2021
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 101309,
     "mal_id": 37481,
     "name": "Ongaku Shoujo (TV)",
@@ -74995,6 +76927,41 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2001-04-12"
+  },
+  {
+    "id": 206798,
+    "mal_id": 63350,
+    "name": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+    "english_title": "My Sword Saint Master Is Too Cute to Live With!",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206798-l3AEHqEbKlUi.png",
+    "trailer": {
+      "id": "eITY3ntN3rE",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/eITY3ntN3rE/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/206798",
+    "anilist_score": null,
+    "popularity": 5935,
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 86
+      }
+    ],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-04"
   },
   {
     "id": 21657,
@@ -76291,6 +78258,41 @@
     "start_date": "2022-02-06"
   },
   {
+    "id": 174427,
+    "mal_id": 57990,
+    "name": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg",
+    "trailer": {
+      "id": "ky1EjKvGMrA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/ky1EjKvGMrA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/174427",
+    "anilist_score": null,
+    "popularity": 5609,
+    "genres": [
+      "Action",
+      "Ecchi",
+      "Supernatural",
+      "Thriller"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 50
+      }
+    ],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-02"
+  },
+  {
     "id": 159730,
     "mal_id": 54005,
     "name": "COLORs",
@@ -76369,6 +78371,37 @@
     "episodes": 13,
     "status": "FINISHED",
     "start_date": "2024-04-06"
+  },
+  {
+    "id": 187303,
+    "mal_id": 61135,
+    "name": "Giant Ojou-sama",
+    "english_title": "Giant Ojosama",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187303-WjiSJzIFrNff.jpg",
+    "trailer": {
+      "id": "YxPhhpgovlk",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/YxPhhpgovlk/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/187303",
+    "anilist_score": null,
+    "popularity": 5585,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Ecchi",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-12"
   },
   {
     "id": 154785,
@@ -76957,6 +78990,45 @@
     "start_date": "2007-07-06"
   },
   {
+    "id": 202282,
+    "mal_id": 60348,
+    "name": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
+    "english_title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg",
+    "trailer": {
+      "id": "-NF3hbmXclE",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/-NF3hbmXclE/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/202282",
+    "anilist_score": 69,
+    "popularity": 5436,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 140291,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL",
+          "english": "Disney Twisted-Wonderland: The Animation - Episode of Heartslabyul"
+        },
+        "season": "FALL",
+        "seasonYear": 2025
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": 8,
+    "start_date": "2026-12-23"
+  },
+  {
     "id": 21040,
     "mal_id": 28929,
     "name": "VAMPIRE HOLMES",
@@ -76996,6 +79068,38 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2012-01-05"
+  },
+  {
+    "id": 194030,
+    "mal_id": 61756,
+    "name": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+    "english_title": "Gacha Girl Corps",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194030-pntX23odcXON.jpg",
+    "trailer": {
+      "id": "HJFvCv3h6ag",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/HJFvCv3h6ag/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/194030",
+    "anilist_score": null,
+    "popularity": 5418,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Ecchi",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-07"
   },
   {
     "id": 98143,
@@ -78230,6 +80334,34 @@
     "start_date": "2018-10-02"
   },
   {
+    "id": 198728,
+    "mal_id": 62483,
+    "name": "Kaze wo Tsugumono",
+    "english_title": "Inherit the Winds",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198728-vuqIf9HHt6s7.jpg",
+    "trailer": {
+      "id": "VMJnMpyTC5o",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/VMJnMpyTC5o/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/198728",
+    "anilist_score": null,
+    "popularity": 5129,
+    "genres": [
+      "Action",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": 13,
+    "start_date": "2027-01-10"
+  },
+  {
     "id": 97618,
     "mal_id": 34028,
     "name": "Idol Jihen",
@@ -79206,6 +81338,35 @@
     "episodes": 10,
     "status": "FINISHED",
     "start_date": "2024-01-14"
+  },
+  {
+    "id": 199590,
+    "mal_id": 62605,
+    "name": "Matsurika Kanriden",
+    "english_title": "Tales of Matsurika: The Girl Who Never Forgets",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199590-bqlV0VQajBkN.jpg",
+    "trailer": {
+      "id": "KM5nCIwvmbQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/KM5nCIwvmbQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/199590",
+    "anilist_score": null,
+    "popularity": 4951,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-05"
   },
   {
     "id": 14277,
@@ -80315,6 +82476,34 @@
     "start_date": "2025-04-06"
   },
   {
+    "id": 194724,
+    "mal_id": 61872,
+    "name": "Nyuugaku Youhei",
+    "english_title": "Teenage Mercenary",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194724-jsKeMopt1CTc.jpg",
+    "trailer": {
+      "id": "FB0yqIHGWSs",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/FB0yqIHGWSs/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/194724",
+    "anilist_score": null,
+    "popularity": 4599,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 5504,
     "mal_id": 5504,
     "name": "Shinkyoku Soukai Polyphonica crimson S",
@@ -80972,6 +83161,35 @@
     "episodes": 13,
     "status": "FINISHED",
     "start_date": "2021-01-11"
+  },
+  {
+    "id": 209221,
+    "mal_id": 63730,
+    "name": "Isekai Tensei Soudouki",
+    "english_title": "Multi-mind Mayhem",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209221-QBpwh553rVNr.png",
+    "trailer": {
+      "id": "JErqdAL_lgk",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/JErqdAL_lgk/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/209221",
+    "anilist_score": null,
+    "popularity": 4453,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-06"
   },
   {
     "id": 3692,
@@ -81674,6 +83892,35 @@
     "start_date": "2009-10-10"
   },
   {
+    "id": 205430,
+    "mal_id": 63256,
+    "name": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+    "english_title": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205430-IHRAUif90fki.png",
+    "trailer": {
+      "id": "5xzdGQ6bbxU",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/5xzdGQ6bbxU/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/205430",
+    "anilist_score": null,
+    "popularity": 4321,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027-01-05"
+  },
+  {
     "id": 204,
     "mal_id": 204,
     "name": "Yumeria",
@@ -81713,6 +83960,34 @@
     "episodes": 26,
     "status": "FINISHED",
     "start_date": "2005-08-06"
+  },
+  {
+    "id": 214044,
+    "mal_id": 64599,
+    "name": "Noa-senpai wa Tomodachi.",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214044-dVL7POwzoaAk.png",
+    "trailer": {
+      "id": "3HpfSIPXhU8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/3HpfSIPXhU8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/214044",
+    "anilist_score": null,
+    "popularity": 4315,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 8532,
@@ -81820,6 +84095,35 @@
     "start_date": "2001-10-02"
   },
   {
+    "id": 211258,
+    "mal_id": 63998,
+    "name": "Arafou Kenja no Isekai Seikatsu Nikki",
+    "english_title": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211258-fVTbozNEWTJ1.jpg",
+    "trailer": {
+      "id": "FKMTWu5Lzok",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/FKMTWu5Lzok/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/211258",
+    "anilist_score": null,
+    "popularity": 4295,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-04"
+  },
+  {
     "id": 110,
     "mal_id": 110,
     "name": "Chuuka Ichiban!",
@@ -81839,6 +84143,35 @@
     "episodes": 52,
     "status": "FINISHED",
     "start_date": "1997-04-27"
+  },
+  {
+    "id": 213740,
+    "mal_id": 64520,
+    "name": "Sensou Kyoushitsu",
+    "english_title": "The Bugle Call: Song of War",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213740-KFSaxa9mTdKT.jpg",
+    "trailer": {
+      "id": "0Qcxnm06hjo",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/0Qcxnm06hjo/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213740",
+    "anilist_score": null,
+    "popularity": 4292,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Psychological"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 154176,
@@ -82160,6 +84493,45 @@
     "episodes": 24,
     "status": "FINISHED",
     "start_date": "2006-04-14"
+  },
+  {
+    "id": 217011,
+    "mal_id": 65025,
+    "name": "Neko to Ryuu 2nd Season",
+    "english_title": "The Cat and the Dragon Season 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg",
+    "trailer": {
+      "id": "PPBZK_tA8C0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/PPBZK_tA8C0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/217011",
+    "anilist_score": null,
+    "popularity": 4237,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 186863,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Neko to Ryuu",
+          "english": "The Cat and the Dragon"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2026
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027-01-02"
   },
   {
     "id": 199594,
@@ -82888,6 +85260,35 @@
     "start_date": "2018-04-02"
   },
   {
+    "id": 183272,
+    "mal_id": 60152,
+    "name": "BLADE & BASTARD",
+    "english_title": "BLADE & BASTARD",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx183272-4B1Fdw3subQ9.jpg",
+    "trailer": {
+      "id": "NxoOUIPckWY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/NxoOUIPckWY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/183272",
+    "anilist_score": null,
+    "popularity": 4117,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 102464,
     "mal_id": 36491,
     "name": "Dou Po Cangqiong",
@@ -83148,6 +85549,35 @@
     "episodes": 51,
     "status": "FINISHED",
     "start_date": "2003-10-04"
+  },
+  {
+    "id": 195436,
+    "mal_id": 61966,
+    "name": "Seibetsu \"Mona Lisa\" no Kimi e.",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195436-6pOXtIgySiam.jpg",
+    "trailer": {
+      "id": "JLp9WW4Evvg",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/JLp9WW4Evvg/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/195436",
+    "anilist_score": null,
+    "popularity": 4064,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 196553,
@@ -83892,6 +86322,35 @@
     "episodes": 4,
     "status": "FINISHED",
     "start_date": "2014-01-10"
+  },
+  {
+    "id": 220827,
+    "mal_id": 65680,
+    "name": "Ogami Tsumiki to Kinichijou.",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220827-KydCapwUCCBb.jpg",
+    "trailer": {
+      "id": "eDZv3v3qkvY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/eDZv3v3qkvY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220827",
+    "anilist_score": null,
+    "popularity": 3873,
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 98479,
@@ -84689,6 +87148,35 @@
     "start_date": "2021-02-08"
   },
   {
+    "id": 214055,
+    "mal_id": 64608,
+    "name": "Toratsugumi: Tsugumi Project",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214055-TiRmRTuElSJb.jpg",
+    "trailer": {
+      "id": "4q9Li59FBcY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/4q9Li59FBcY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/214055",
+    "anilist_score": null,
+    "popularity": 3712,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-07"
+  },
+  {
     "id": 1018,
     "mal_id": 1018,
     "name": "Majutsushi Orphen: Revenge",
@@ -85231,45 +87719,6 @@
     "start_date": "2019-04-05"
   },
   {
-    "id": 202282,
-    "mal_id": 60348,
-    "name": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
-    "english_title": null,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-WOXxDA9Wwey5.jpg",
-    "trailer": {
-      "id": "-NF3hbmXclE",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/-NF3hbmXclE/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/202282",
-    "anilist_score": null,
-    "popularity": 3591,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 140291,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL",
-          "english": "Disney Twisted-Wonderland: The Animation"
-        },
-        "season": "FALL",
-        "seasonYear": 2025
-      }
-    ],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "NOT_YET_RELEASED",
-    "format": "ONA",
-    "episodes": 8,
-    "start_date": "2026-12-23"
-  },
-  {
     "id": 114117,
     "mal_id": 41223,
     "name": "Shi Yi Chang'an: Mingyue Ji Shi You",
@@ -85288,6 +87737,35 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2020-10-28"
+  },
+  {
+    "id": 214461,
+    "mal_id": 64665,
+    "name": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu",
+    "english_title": "Because I, the True Saint, was Banished, that Country is Done For!",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214461-CDL87KmAgfe8.png",
+    "trailer": {
+      "id": "1GFt9mn-FuY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/1GFt9mn-FuY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/214461",
+    "anilist_score": null,
+    "popularity": 3587,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
   },
   {
     "id": 1082,
@@ -85522,6 +88000,34 @@
     "episodes": 25,
     "status": "FINISHED",
     "start_date": "2006-10-07"
+  },
+  {
+    "id": 214049,
+    "mal_id": 64600,
+    "name": "Kizuguchi to Houtai",
+    "english_title": "Wound & Bandage",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214049-8lsk5vf0XIdu.jpg",
+    "trailer": {
+      "id": "Qf08u1AVA8Y",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Qf08u1AVA8Y/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/214049",
+    "anilist_score": null,
+    "popularity": 3554,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
   },
   {
     "id": 135108,
@@ -85964,6 +88470,36 @@
     "start_date": "2014-07-11"
   },
   {
+    "id": 209224,
+    "mal_id": 63706,
+    "name": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
+    "english_title": "REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\"",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209224-yaEd8jRwXT7R.png",
+    "trailer": {
+      "id": "KXRkR5KP_WA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/KXRkR5KP_WA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/209224",
+    "anilist_score": null,
+    "popularity": 3470,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
+  },
+  {
     "id": 104102,
     "mal_id": 38199,
     "name": "Bermuda Triangle: Colorful Pastrale",
@@ -86149,6 +88685,36 @@
     "episodes": 75,
     "status": "FINISHED",
     "start_date": "2016-10-02"
+  },
+  {
+    "id": 217283,
+    "mal_id": 65052,
+    "name": "Phantom Busters",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217283-2g4iQuOpS9Ao.jpg",
+    "trailer": {
+      "id": "lnVZG0etgus",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/lnVZG0etgus/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/217283",
+    "anilist_score": null,
+    "popularity": 3433,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 20784,
@@ -86642,6 +89208,42 @@
     "start_date": "2018-05-17"
   },
   {
+    "id": 220426,
+    "mal_id": 65516,
+    "name": "Shiguang Dailiren III Part Two",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220426-P3wXCS5g8WXR.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/220426",
+    "anilist_score": null,
+    "popularity": 3356,
+    "genres": [
+      "Mystery",
+      "Supernatural",
+      "Thriller"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 191832,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Shiguang Dailiren III Part One",
+          "english": "Link Click Season 3"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 111964,
     "mal_id": 40438,
     "name": "OBSOLETE",
@@ -86925,6 +89527,36 @@
     "episodes": 24,
     "status": "FINISHED",
     "start_date": "2024-07-05"
+  },
+  {
+    "id": 207328,
+    "mal_id": 63424,
+    "name": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+    "english_title": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207328-IukfCTafnp3u.jpg",
+    "trailer": {
+      "id": "Kgi2eMlP4LU",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Kgi2eMlP4LU/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/207328",
+    "anilist_score": null,
+    "popularity": 3302,
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Romance",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-09"
   },
   {
     "id": 284,
@@ -87424,6 +90056,75 @@
     "start_date": "1995-01-09"
   },
   {
+    "id": 199337,
+    "mal_id": 62580,
+    "name": "Shin Samurai-den YAIBA 2",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199337-ZGs9fsoxYT6N.jpg",
+    "trailer": {
+      "id": "tvlnX7dBve0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/tvlnX7dBve0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/199337",
+    "anilist_score": null,
+    "popularity": 3228,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 177476,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Shin Samurai-den YAIBA",
+          "english": "YAIBA: Samurai Legend"
+        },
+        "season": "SPRING",
+        "seasonYear": 2025
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-09"
+  },
+  {
+    "id": 217433,
+    "mal_id": 65078,
+    "name": "Mera×Death: Shinigami to Boku no Ijou na Koi",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217433-VXjZRnGfZLE6.jpg",
+    "trailer": {
+      "id": "2RWXwvhXWNs",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/2RWXwvhXWNs/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/217433",
+    "anilist_score": null,
+    "popularity": 3227,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-05"
+  },
+  {
     "id": 5494,
     "mal_id": 5494,
     "name": "Konnichiwa Anne: Before Green Gables",
@@ -87486,6 +90187,38 @@
     "episodes": 26,
     "status": "FINISHED",
     "start_date": "2001-04-07"
+  },
+  {
+    "id": 219621,
+    "mal_id": 65326,
+    "name": "Hagure Idol: Jigoku-hen",
+    "english_title": "Booty Royale: Never Go Down Without a Fight!",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219621-1Knelst55abX.jpg",
+    "trailer": {
+      "id": "https://www.youtube.com/watch?v=plPW5GA1HOQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/https://www.youtube.com/watch?v=plPW5GA1HOQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/219621",
+    "anilist_score": null,
+    "popularity": 3201,
+    "genres": [
+      "Action"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 79
+      }
+    ],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-04"
   },
   {
     "id": 115715,
@@ -88435,6 +91168,34 @@
     "start_date": "2026-02-01"
   },
   {
+    "id": 188546,
+    "mal_id": 61282,
+    "name": "Ore to Yuu-nii!",
+    "english_title": "Yu-ni and Me!",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188546-D7i6uOvfGD9p.jpg",
+    "trailer": {
+      "id": "gVausulga54",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/gVausulga54/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/188546",
+    "anilist_score": null,
+    "popularity": 3033,
+    "genres": [
+      "Romance",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
+  },
+  {
     "id": 99995,
     "mal_id": 38262,
     "name": "Pingu in the City 2",
@@ -88517,6 +91278,31 @@
     "episodes": 52,
     "status": "FINISHED",
     "start_date": "2004-01-05"
+  },
+  {
+    "id": 185697,
+    "mal_id": 60549,
+    "name": "ARCANADEA",
+    "english_title": "ARCANADEA",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185697-hAEKGqiaUF2N.jpg",
+    "trailer": {
+      "id": "7HofR1ZgeGM",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/7HofR1ZgeGM/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/185697",
+    "anilist_score": null,
+    "popularity": 3027,
+    "genres": [],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
   },
   {
     "id": 2214,
@@ -88661,6 +91447,34 @@
     "episodes": 52,
     "status": "FINISHED",
     "start_date": "2016-10-02"
+  },
+  {
+    "id": 214969,
+    "mal_id": 64782,
+    "name": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+    "english_title": "Red Riding Hood: A Detective Story",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214969-ODQE9OC4V2G6.jpg",
+    "trailer": {
+      "id": "ArgPiBXOZew",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/ArgPiBXOZew/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/214969",
+    "anilist_score": null,
+    "popularity": 2998,
+    "genres": [
+      "Fantasy",
+      "Mystery"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027-01-03"
   },
   {
     "id": 2014,
@@ -89263,6 +92077,35 @@
     "start_date": "2018-01-04"
   },
   {
+    "id": 211070,
+    "mal_id": 63970,
+    "name": "Pen to Wappa to Jijitsukon",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211070-tyvpjqxP1ctx.png",
+    "trailer": {
+      "id": "pLuS4_5FziQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/pLuS4_5FziQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/211070",
+    "anilist_score": null,
+    "popularity": 2916,
+    "genres": [
+      "Comedy",
+      "Mystery",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
+  },
+  {
     "id": 198117,
     "mal_id": 62378,
     "name": "GANGLION",
@@ -89347,6 +92190,30 @@
     "episodes": 50,
     "status": "FINISHED",
     "start_date": "2005-04-10"
+  },
+  {
+    "id": 214332,
+    "mal_id": 64658,
+    "name": "Studio Cabana",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214332-6Gd3VRcq1sFt.png",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/214332",
+    "anilist_score": null,
+    "popularity": 2910,
+    "genres": [
+      "Music",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 12863,
@@ -90843,6 +93710,34 @@
     "start_date": "2026-01-07"
   },
   {
+    "id": 208609,
+    "mal_id": 63601,
+    "name": "Hone Dragon no Mana Musume",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208609-eMhZ6KDsRR9r.jpg",
+    "trailer": {
+      "id": "9ZWHPzgpLSY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/9ZWHPzgpLSY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/208609",
+    "anilist_score": null,
+    "popularity": 2709,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 102663,
     "mal_id": 33443,
     "name": "Luo Xiaohei Zhan Ji",
@@ -90967,6 +93862,31 @@
     "episodes": 8,
     "status": "FINISHED",
     "start_date": "2022-12-23"
+  },
+  {
+    "id": 214215,
+    "mal_id": 64640,
+    "name": "Real mo Tama ni wa Uso wo Tsuku",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214215-HMgkEp5VxQwX.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/214215",
+    "anilist_score": null,
+    "popularity": 2692,
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 102622,
@@ -92042,6 +94962,34 @@
     "start_date": "2019-07-21"
   },
   {
+    "id": 218216,
+    "mal_id": 65180,
+    "name": "Nue no Onmyouji",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218216-H2xJqVSDyHmE.png",
+    "trailer": {
+      "id": "OSTkpxsqfRQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/OSTkpxsqfRQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/218216",
+    "anilist_score": null,
+    "popularity": 2532,
+    "genres": [
+      "Action",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "SUMMER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 4662,
     "mal_id": 4662,
     "name": "Neo Angelique Abyss: Second Age",
@@ -92695,6 +95643,37 @@
     "episodes": 52,
     "status": "FINISHED",
     "start_date": "2011-10-02"
+  },
+  {
+    "id": 202253,
+    "mal_id": 62931,
+    "name": "DEATH STRANDING ISOLATIONS",
+    "english_title": "DEATH STRANDING ISOLATIONS",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202253-B89cyDsQNeTf.jpg",
+    "trailer": {
+      "id": "ruIT6Xez6tw",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/ruIT6Xez6tw/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/202253",
+    "anilist_score": null,
+    "popularity": 2441,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Horror",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 124028,
@@ -93543,6 +96522,37 @@
     "start_date": "2017-02-09"
   },
   {
+    "id": 219866,
+    "mal_id": 65437,
+    "name": "Isekai Douraku ni Akitara",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219866-c3SfrQJC1B4c.png",
+    "trailer": {
+      "id": "F4JA84cA5VY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/F4JA84cA5VY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/219866",
+    "anilist_score": null,
+    "popularity": 2362,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-08"
+  },
+  {
     "id": 151640,
     "mal_id": 37278,
     "name": "Sword Art Online Fatal Bullet -The Third Episode- Pilot-ban",
@@ -94296,6 +97306,35 @@
     "start_date": "2003-07-06"
   },
   {
+    "id": 213782,
+    "mal_id": 64527,
+    "name": "Soara to Mamono no Ie",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213782-sLS4Jg1nOzmh.jpg",
+    "trailer": {
+      "id": "3XfUJwvfVq8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/3XfUJwvfVq8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213782",
+    "anilist_score": null,
+    "popularity": 2285,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 122639,
     "mal_id": 44412,
     "name": "Dou Po Cangqiong 4",
@@ -94628,6 +97667,35 @@
     "episodes": 1,
     "status": "FINISHED",
     "start_date": "2014-04-30"
+  },
+  {
+    "id": 218025,
+    "mal_id": 65145,
+    "name": "Saikon Shounin wo Youkyuu Shimasu",
+    "english_title": "The Remarried Empress",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218025-sUdlIsUVBALq.jpg",
+    "trailer": {
+      "id": "PC0Lt_4naHs",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/PC0Lt_4naHs/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/218025",
+    "anilist_score": null,
+    "popularity": 2254,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 1988,
@@ -96063,6 +99131,35 @@
     "start_date": "2017-03-25"
   },
   {
+    "id": 211538,
+    "mal_id": 64064,
+    "name": "Hokuhokusei ni Kumo to Ike",
+    "english_title": "Go with the Clouds, North-by-Northwest",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211538-xXxFq62vmOlu.jpg",
+    "trailer": {
+      "id": "iCL7RtWf8c0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/iCL7RtWf8c0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/211538",
+    "anilist_score": null,
+    "popularity": 2115,
+    "genres": [
+      "Adventure",
+      "Mystery",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 671,
     "mal_id": 671,
     "name": "Lemon Angel Project",
@@ -97492,6 +100589,45 @@
     "start_date": "2005-07-07"
   },
   {
+    "id": 210157,
+    "mal_id": 63851,
+    "name": "Love Live! Hasunosora Jogakuin School Idol Club",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210157-imNeWrCSUsez.jpg",
+    "trailer": {
+      "id": "5ejsy0KTY-Y",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/5ejsy0KTY-Y/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/210157",
+    "anilist_score": null,
+    "popularity": 1956,
+    "genres": [
+      "Music",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 194167,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party",
+          "english": null
+        },
+        "season": "SPRING",
+        "seasonYear": 2026
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": 7,
+    "start_date": "2027-01-10"
+  },
+  {
     "id": 12651,
     "mal_id": 12651,
     "name": "Danball Senki W",
@@ -97819,6 +100955,57 @@
     "start_date": "1991-01-12"
   },
   {
+    "id": 170822,
+    "mal_id": 57005,
+    "name": "Mukuwarenakatta Murabito A, Kizoku ni Hirowarete Dekiai sareru Ue ni, Jitsu wa Motteita Densetsu-kyuu no Kami Skill mo Kakusei shita",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx170822-iKIW5bRktStD.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/170822",
+    "anilist_score": null,
+    "popularity": 1921,
+    "genres": [
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
+    "id": 195703,
+    "mal_id": 62002,
+    "name": "99-kai Danzai sareta Loop Reijou desu ga Konse wa \"Chouzetsu Aisare Mode\" desu tte!? Shin no Chikara ni Mezamete Hajimaru 100-kaime no Jinsei",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195703-tylESnhqeox0.jpg",
+    "trailer": {
+      "id": "x8IsLoDpHko",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/x8IsLoDpHko/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/195703",
+    "anilist_score": null,
+    "popularity": 1920,
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 102571,
     "mal_id": 36160,
     "name": "Yaoguai Mingdan 2",
@@ -97880,6 +101067,30 @@
     "episodes": 52,
     "status": "FINISHED",
     "start_date": "2006-04-02"
+  },
+  {
+    "id": 220106,
+    "mal_id": 65494,
+    "name": "Jimoto no Ijimekkotachi ni Shikaeshi Shiyou to Shitara, Betsu no Tatakai ga Hajimatta.",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220106-SDM1SbDB6p6C.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/220106",
+    "anilist_score": null,
+    "popularity": 1909,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 1597,
@@ -100727,6 +103938,34 @@
     "start_date": "2004-08-01"
   },
   {
+    "id": 214854,
+    "mal_id": 64751,
+    "name": "Destiny Unchain Online",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214854-XedNK7as33XN.jpg",
+    "trailer": {
+      "id": "xfwxOSZvjio",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/xfwxOSZvjio/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/214854",
+    "anilist_score": null,
+    "popularity": 1675,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 10766,
     "mal_id": 10766,
     "name": "Meitantei Conan vs. Wooo",
@@ -101114,6 +104353,34 @@
     "episodes": 9,
     "status": "FINISHED",
     "start_date": "2023-09-28"
+  },
+  {
+    "id": 203116,
+    "mal_id": null,
+    "name": "Charisma",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203116-d21HYBfgobvp.png",
+    "trailer": {
+      "id": "RXbEqZ3CzIQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/RXbEqZ3CzIQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/203116",
+    "anilist_score": null,
+    "popularity": 1637,
+    "genres": [
+      "Comedy",
+      "Music"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-07"
   },
   {
     "id": 111932,
@@ -102789,6 +106056,46 @@
     "start_date": "2017-04-15"
   },
   {
+    "id": 220180,
+    "mal_id": 65519,
+    "name": "Xian Wang de Richang Shenghuo 6",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220180-ARKDcR1QDmEn.jpg",
+    "trailer": {
+      "id": "vMivpkSVG4M",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/vMivpkSVG4M/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220180",
+    "anilist_score": null,
+    "popularity": 1520,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 185857,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Xian Wang de Richang Shenghuo 5",
+          "english": "The Daily Life of the Immortal King Season 5"
+        },
+        "season": "WINTER",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 5440,
     "mal_id": 5440,
     "name": "Ougon Yuusha Goldran",
@@ -103756,6 +107063,33 @@
     "start_date": "2018-07-24"
   },
   {
+    "id": 213498,
+    "mal_id": 64466,
+    "name": "Nabe ni Dangan wo Ukenagara",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213498-8cGkVASJBcAL.jpg",
+    "trailer": {
+      "id": "r3LJQQ7y_w0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/r3LJQQ7y_w0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213498",
+    "anilist_score": null,
+    "popularity": 1465,
+    "genres": [
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-06"
+  },
+  {
     "id": 109929,
     "mal_id": 39620,
     "name": "Hakata Mentai! Pirikarako-chan",
@@ -104200,6 +107534,46 @@
     "episodes": 13,
     "status": "FINISHED",
     "start_date": "2013-04-06"
+  },
+  {
+    "id": 185699,
+    "mal_id": 60555,
+    "name": "Ramen Aka Neko: Sono ni",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185699-LBNuYhvjYoHB.jpg",
+    "trailer": {
+      "id": "AgruQ6MGB4Y",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/AgruQ6MGB4Y/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/185699",
+    "anilist_score": null,
+    "popularity": 1417,
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 170998,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Ramen Aka Neko",
+          "english": "Ramen Akaneko"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2024
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-10"
   },
   {
     "id": 117096,
@@ -105004,6 +108378,33 @@
     "episodes": 50,
     "status": "FINISHED",
     "start_date": "2021-04-11"
+  },
+  {
+    "id": 197022,
+    "mal_id": 62187,
+    "name": "Akuyaku Reijou no Tsuihougo! Kyoukai Kaikaku Gohan de Yuuyuu Sister Kurashii",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197022-jTnJnghLo4SB.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/197022",
+    "anilist_score": null,
+    "popularity": 1364,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 87484,
@@ -106137,6 +109538,34 @@
     "start_date": "2007-04-14"
   },
   {
+    "id": 213987,
+    "mal_id": 64584,
+    "name": "Hei Bai",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213987-rPrDDLZsbZjD.jpg",
+    "trailer": {
+      "id": "mbHUS4a-dnI",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/mbHUS4a-dnI/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213987",
+    "anilist_score": null,
+    "popularity": 1278,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027-02"
+  },
+  {
     "id": 3501,
     "mal_id": 3501,
     "name": "Wellber no Monogatari: Sisters of Wellber Zwei",
@@ -106158,6 +109587,34 @@
     "episodes": 13,
     "status": "FINISHED",
     "start_date": "2008-01-02"
+  },
+  {
+    "id": 221027,
+    "mal_id": 65758,
+    "name": "Haru no Arashi to Monster",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221027-UhCc86BnAOro.png",
+    "trailer": {
+      "id": "-j59bOzNeuU",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/-j59bOzNeuU/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/221027",
+    "anilist_score": null,
+    "popularity": 1277,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 134088,
@@ -106670,6 +110127,31 @@
     "start_date": "2022-01-08"
   },
   {
+    "id": 218956,
+    "mal_id": 65274,
+    "name": "Dual Shadow: Precure Villain Heroines",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218956-PgRTR0dg2ESq.png",
+    "trailer": {
+      "id": "4H3qrB9yaJA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/4H3qrB9yaJA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/218956",
+    "anilist_score": null,
+    "popularity": 1239,
+    "genres": [],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 141862,
     "mal_id": 57371,
     "name": "Mingyun Quan Tai",
@@ -106713,6 +110195,37 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2019-03-01"
+  },
+  {
+    "id": 217841,
+    "mal_id": 65118,
+    "name": "Vampire Juuji Kai",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217841-b9sRXXTTfUsV.jpg",
+    "trailer": {
+      "id": "qbfo4EyFeNw",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/qbfo4EyFeNw/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/217841",
+    "anilist_score": null,
+    "popularity": 1234,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Romance",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 15979,
@@ -106852,6 +110365,30 @@
     "episodes": 1,
     "status": "FINISHED",
     "start_date": "2019-11-10"
+  },
+  {
+    "id": 218530,
+    "mal_id": 65214,
+    "name": "Null Meta",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218530-4kfUJ8rFlCau.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/218530",
+    "anilist_score": null,
+    "popularity": 1222,
+    "genres": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 181886,
@@ -107302,6 +110839,29 @@
     "start_date": "2021-01-07"
   },
   {
+    "id": 220286,
+    "mal_id": 65548,
+    "name": "FUNtasic Precure!",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220286-7WsyFqfkLOz6.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/220286",
+    "anilist_score": null,
+    "popularity": 1200,
+    "genres": [
+      "Mahou Shoujo"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 160836,
     "mal_id": 54278,
     "name": "Watashi no Hashtag ga Haenakute.",
@@ -107319,6 +110879,34 @@
     "episodes": 1,
     "status": "FINISHED",
     "start_date": "2023-01-18"
+  },
+  {
+    "id": 199449,
+    "mal_id": 60566,
+    "name": "Nan Hong",
+    "english_title": "First Frost",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199449-H6sFlS0evsb4.png",
+    "trailer": {
+      "id": "UkuOIpk2dEI",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/UkuOIpk2dEI/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/199449",
+    "anilist_score": null,
+    "popularity": 1198,
+    "genres": [
+      "Romance",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 2781,
@@ -107684,6 +111272,37 @@
     "episodes": 52,
     "status": "FINISHED",
     "start_date": "2021-12-11"
+  },
+  {
+    "id": 205907,
+    "mal_id": 59637,
+    "name": "Huo Wang",
+    "english_title": "Huo Wang",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-kwoIib8HTf1r.jpg",
+    "trailer": {
+      "id": "iNb0dE5Oqw4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/iNb0dE5Oqw4/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/205907",
+    "anilist_score": 66,
+    "popularity": 1179,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Horror",
+      "Psychological",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": 18,
+    "start_date": "2026-12-05"
   },
   {
     "id": 5292,
@@ -108097,6 +111716,45 @@
     "episodes": 26,
     "status": "FINISHED",
     "start_date": "2006-04-06"
+  },
+  {
+    "id": 215693,
+    "mal_id": 64535,
+    "name": "Li Shiya",
+    "english_title": "The Girl Downstairs 2「Shia」",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215693-4AHmhBJ2FnOv.png",
+    "trailer": {
+      "id": "HGHeeKKdoCA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/HGHeeKKdoCA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/215693",
+    "anilist_score": null,
+    "popularity": 1162,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 156111,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Aishang Ta De Liyou",
+          "english": "The Girl Downstairs"
+        },
+        "season": "SPRING",
+        "seasonYear": 2023
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 21232,
@@ -108613,6 +112271,31 @@
     "start_date": "2012-11-01"
   },
   {
+    "id": 179294,
+    "mal_id": 59266,
+    "name": "Watari Tori to Katatsumuri",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx179294-pVNoLa5QabZh.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/179294",
+    "anilist_score": null,
+    "popularity": 1131,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "SUMMER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 15547,
     "mal_id": 15547,
     "name": "Cross Fight B-Daman eS",
@@ -108932,6 +112615,35 @@
     "start_date": "2016-12-31"
   },
   {
+    "id": 216404,
+    "mal_id": 64906,
+    "name": "Aoharu Once More",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216404-FnJwb9h3Bn0Y.jpg",
+    "trailer": {
+      "id": "CFt-HcAYCvY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/CFt-HcAYCvY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/216404",
+    "anilist_score": null,
+    "popularity": 1103,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-08"
+  },
+  {
     "id": 146488,
     "mal_id": 51554,
     "name": "Kidou Senshi Gundam 00: Revealed Chronicle",
@@ -109184,6 +112896,33 @@
     "start_date": "2023-07-16"
   },
   {
+    "id": 213469,
+    "mal_id": null,
+    "name": "RE:BEL ROBOTICA",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213469-G4olokiqKBaY.jpg",
+    "trailer": {
+      "id": "vO08c2n5fUY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/vO08c2n5fUY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213469",
+    "anilist_score": null,
+    "popularity": 1093,
+    "genres": [
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 110364,
     "mal_id": 28595,
     "name": "Pac-World",
@@ -109425,6 +113164,33 @@
     "episodes": 16,
     "status": "FINISHED",
     "start_date": "2022-11-23"
+  },
+  {
+    "id": 199006,
+    "mal_id": 62503,
+    "name": "Fuun Kara no Saikyou Otoko",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199006-Q2BoE0DUqAOR.jpg",
+    "trailer": {
+      "id": "bFi74B3n80o",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/bFi74B3n80o/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/199006",
+    "anilist_score": null,
+    "popularity": 1080,
+    "genres": [
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 11915,
@@ -111451,6 +115217,31 @@
     "start_date": "2024-05-30"
   },
   {
+    "id": 218040,
+    "mal_id": 65147,
+    "name": "Monster no Niku wo Kutteitara Oui ni Tsuita Ken",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218040-hwnaf5cTYAOU.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/218040",
+    "anilist_score": null,
+    "popularity": 977,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 21601,
     "mal_id": 32571,
     "name": "Shounen Ashibe GO! GO! Goma-chan",
@@ -111611,6 +115402,34 @@
     "episodes": 10,
     "status": "FINISHED",
     "start_date": "2009-12-21"
+  },
+  {
+    "id": 221229,
+    "mal_id": 65778,
+    "name": "Hoshitabi Shounen",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221229-0Fy7nrll8VXy.jpg",
+    "trailer": {
+      "id": "KlWt-uUQgzo",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/KlWt-uUQgzo/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/221229",
+    "anilist_score": null,
+    "popularity": 968,
+    "genres": [
+      "Sci-Fi",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 125268,
@@ -112526,6 +116345,34 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2023-02-01"
+  },
+  {
+    "id": 220469,
+    "mal_id": 65600,
+    "name": "Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashi Sugiru\" to Omotteiru",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220469-AqZHLSykkUWu.png",
+    "trailer": {
+      "id": "t8N-ifjVHug",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/t8N-ifjVHug/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220469",
+    "anilist_score": null,
+    "popularity": 920,
+    "genres": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 98521,
@@ -114220,6 +118067,45 @@
     "start_date": "2020-10-25"
   },
   {
+    "id": 221356,
+    "mal_id": 65799,
+    "name": "TANK CHAIR: Sensha Isu Season 2",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221356-cThtMTNLO97h.jpg",
+    "trailer": {
+      "id": "jMP6f4lvekI",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/jMP6f4lvekI/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/221356",
+    "anilist_score": null,
+    "popularity": 854,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 209499,
+        "type": "ANIME",
+        "title": {
+          "romaji": "TANK CHAIR: Sensha Isu",
+          "english": "TANK CHAIR"
+        },
+        "season": "FALL",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 20655,
     "mal_id": 22099,
     "name": "Hero Bank",
@@ -114829,6 +118715,34 @@
     "start_date": "2021-04-09"
   },
   {
+    "id": 213507,
+    "mal_id": 64468,
+    "name": "Gokigenyou, Ikkyoku Ikaga?",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213507-EBoDrN4wPhqC.jpg",
+    "trailer": {
+      "id": "Px593pvFpzg",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Px593pvFpzg/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213507",
+    "anilist_score": null,
+    "popularity": 833,
+    "genres": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 1712,
     "mal_id": 1712,
     "name": "Shin Seiki Den Mars",
@@ -115156,6 +119070,30 @@
     "episodes": 12,
     "status": "RELEASING",
     "start_date": "2026-07-04"
+  },
+  {
+    "id": 220168,
+    "mal_id": 65515,
+    "name": "Sono Mono. Nochi ni...",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220168-dSOojDqRIx23.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/220168",
+    "anilist_score": null,
+    "popularity": 822,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 117573,
@@ -115682,6 +119620,46 @@
     "episodes": 1,
     "status": "FINISHED",
     "start_date": "2024-02-13"
+  },
+  {
+    "id": 213627,
+    "mal_id": 64487,
+    "name": "Hokuto no Ken: FIST OF THE NORTH STAR Part 2",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213627-8IhXNGp1pFRO.jpg",
+    "trailer": {
+      "id": "zBc0oFYivr4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/zBc0oFYivr4/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213627",
+    "anilist_score": null,
+    "popularity": 805,
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 169228,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Hokuto no Ken: FIST OF THE NORTH STAR",
+          "english": "FIST OF THE NORTH STAR: HOKUTO NO KEN"
+        },
+        "season": "SPRING",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 2758,
@@ -116463,6 +120441,34 @@
     "episodes": 21,
     "status": "FINISHED",
     "start_date": "2013-04-07"
+  },
+  {
+    "id": 219752,
+    "mal_id": 65362,
+    "name": "Ore no Shibou Flag ga Todomaru Tokoro wo Shiranai",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219752-TjI36MryTH2X.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/219752",
+    "anilist_score": null,
+    "popularity": 773,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 2487,
@@ -117822,6 +121828,31 @@
     "start_date": "2014-04-25"
   },
   {
+    "id": 220876,
+    "mal_id": 65693,
+    "name": "Tensei Majo wa Horobi wo Tsugeru",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220876-mCg4KLavD4zN.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/220876",
+    "anilist_score": null,
+    "popularity": 724,
+    "genres": [
+      "Fantasy",
+      "Romance",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 123078,
     "mal_id": null,
     "name": "Animegatari x Shingeki no Kyojin Collab Eizou",
@@ -118282,6 +122313,39 @@
     "start_date": "2010-04-02"
   },
   {
+    "id": 221470,
+    "mal_id": 65816,
+    "name": "Ikkitousen: Archetype Advent",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221470-5j7kEeQWcsZE.jpg",
+    "trailer": {
+      "id": "STUvgOfnVFo",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/STUvgOfnVFo/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/221470",
+    "anilist_score": null,
+    "popularity": 704,
+    "genres": [
+      "Action",
+      "Ecchi"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 20
+      }
+    ],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": 4,
+    "start_date": "2027"
+  },
+  {
     "id": 1673,
     "mal_id": 1673,
     "name": "Bomberman B-Daman Bakugaiden V",
@@ -118685,6 +122749,34 @@
     "episodes": 30,
     "status": "FINISHED",
     "start_date": "2022-02-06"
+  },
+  {
+    "id": 217008,
+    "mal_id": 65053,
+    "name": "Shin Oishinbo",
+    "english_title": "Shin Oishinbo",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217008-F5nigq5dj2hI.png",
+    "trailer": {
+      "id": "K7DZiGev_8I",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/K7DZiGev_8I/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/217008",
+    "anilist_score": null,
+    "popularity": 692,
+    "genres": [
+      "Drama",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027-01-02"
   },
   {
     "id": 2783,
@@ -119579,6 +123671,44 @@
     "episodes": 15,
     "status": "FINISHED",
     "start_date": "2024-01-02"
+  },
+  {
+    "id": 203141,
+    "mal_id": 63035,
+    "name": "Everyday Host Season 2",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203141-g8Yi5csVnER2.jpg",
+    "trailer": {
+      "id": "FBkn7FcUqV4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/FBkn7FcUqV4/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/203141",
+    "anilist_score": null,
+    "popularity": 667,
+    "genres": [
+      "Comedy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 185584,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Everyday Host",
+          "english": null
+        },
+        "season": "SPRING",
+        "seasonYear": 2025
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV_SHORT",
+    "episodes": null,
+    "start_date": "2027-01-14"
   },
   {
     "id": 17887,
@@ -120658,6 +124788,31 @@
     "episodes": null,
     "status": "RELEASING",
     "start_date": "2026-01-05"
+  },
+  {
+    "id": 219798,
+    "mal_id": 65412,
+    "name": "Nanatsuya: Shinobu no Housekibako",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219798-llgXPVdoqwso.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/219798",
+    "anilist_score": null,
+    "popularity": 635,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 136146,
@@ -121876,6 +126031,35 @@
     "start_date": "2023-07-08"
   },
   {
+    "id": 219265,
+    "mal_id": 65300,
+    "name": "Shibatsuki Bukken",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219265-RozW4Qj1czR8.jpg",
+    "trailer": {
+      "id": "0wbcheQlF-w",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/0wbcheQlF-w/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/219265",
+    "anilist_score": null,
+    "popularity": 608,
+    "genres": [
+      "Comedy",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "SUMMER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 174703,
     "mal_id": 57264,
     "name": "Bai Lian Cheng Shen 2",
@@ -122345,6 +126529,35 @@
     "episodes": 6,
     "status": "FINISHED",
     "start_date": "2015-03-20"
+  },
+  {
+    "id": 220422,
+    "mal_id": 65584,
+    "name": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220422-82UpI3c4CIPS.jpg",
+    "trailer": {
+      "id": "7FeqpsQzIEA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/7FeqpsQzIEA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220422",
+    "anilist_score": null,
+    "popularity": 592,
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-07"
   },
   {
     "id": 9689,
@@ -123840,6 +128053,34 @@
     "start_date": "2025-05-23"
   },
   {
+    "id": 168102,
+    "mal_id": null,
+    "name": "Xing Men",
+    "english_title": "Star Gate",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg",
+    "trailer": {
+      "id": "v7gWKu71lNk",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/v7gWKu71lNk/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/168102",
+    "anilist_score": null,
+    "popularity": 560,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": 15,
+    "start_date": "2026-12-31"
+  },
+  {
     "id": 9882,
     "mal_id": 9882,
     "name": "High School Mystery: Gakuen Nanafushigi",
@@ -124843,6 +129084,34 @@
     "start_date": "2022-07-27"
   },
   {
+    "id": 220470,
+    "mal_id": 65602,
+    "name": "Eikyuu Shimei Onegaishimasu!",
+    "english_title": "Make It An Eternity",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220470-jeBtrJY1BjRO.jpg",
+    "trailer": {
+      "id": "iFhmBQFDoK4",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/iFhmBQFDoK4/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220470",
+    "anilist_score": null,
+    "popularity": 533,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 118199,
     "mal_id": 43684,
     "name": "Semi wa Magic Cube",
@@ -125018,6 +129287,31 @@
     "episodes": 13,
     "status": "FINISHED",
     "start_date": "2023-01-09"
+  },
+  {
+    "id": 213465,
+    "mal_id": 63081,
+    "name": "Saijaku na Boku wa \"Kabenuke Bug\" de Nariagaru: Kabe wo Surinuketara Shokai Clear Houshuu wo Mugen Kaishuu Dekimashita!",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213465-ND3Bw8vOQqzn.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/213465",
+    "anilist_score": null,
+    "popularity": 528,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 102103,
@@ -127592,6 +131886,34 @@
     "start_date": "2023-05-10"
   },
   {
+    "id": 220269,
+    "mal_id": 65551,
+    "name": "25-ji, Akasaka de",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220269-HkwvRSQRNxGl.png",
+    "trailer": {
+      "id": "_594cNrLimo",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/_594cNrLimo/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220269",
+    "anilist_score": null,
+    "popularity": 467,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 18047,
     "mal_id": 18047,
     "name": "Seiyuu Deka",
@@ -128452,6 +132774,31 @@
     "start_date": "2021-10-03"
   },
   {
+    "id": 214537,
+    "mal_id": 65644,
+    "name": "Cardfight!! Vanguard Veil Lift",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214537-iwCVAJaviFw2.png",
+    "trailer": {
+      "id": "_P7UZTvGkN8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/_P7UZTvGkN8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/214537",
+    "anilist_score": null,
+    "popularity": 453,
+    "genres": [],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027-01-09"
+  },
+  {
     "id": 6625,
     "mal_id": 6625,
     "name": "Nono-chan",
@@ -128633,6 +132980,54 @@
     "start_date": "2023-09-28"
   },
   {
+    "id": 212944,
+    "mal_id": 64348,
+    "name": "Gifted",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212944-lltRbqxDumTf.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/212944",
+    "anilist_score": null,
+    "popularity": 451,
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
+    "id": 221491,
+    "mal_id": 65843,
+    "name": "Korette Proseka?",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221491-BP9ZAsJJPCCJ.png",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/221491",
+    "anilist_score": null,
+    "popularity": 451,
+    "genres": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "SPRING",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": 10,
+    "start_date": "2027"
+  },
+  {
     "id": 1872,
     "mal_id": 1872,
     "name": "Saru Getchu: On Air",
@@ -128737,6 +133132,36 @@
     "start_date": "2024-04-16"
   },
   {
+    "id": 220874,
+    "mal_id": 65694,
+    "name": "Black Night Parade",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220874-FnhnFm6xKt6r.jpg",
+    "trailer": {
+      "id": "Zp-ccE0UBpc",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Zp-ccE0UBpc/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220874",
+    "anilist_score": null,
+    "popularity": 449,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Psychological",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 4782,
     "mal_id": 4782,
     "name": "Mama wa Poyopoyo Saurus ga Osuki",
@@ -128755,6 +133180,45 @@
     "episodes": 52,
     "status": "FINISHED",
     "start_date": "1995-09-02"
+  },
+  {
+    "id": 202846,
+    "mal_id": 62958,
+    "name": "Zhen Hun Jie 5",
+    "english_title": "RAKSHASA STREET 5",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png",
+    "trailer": {
+      "id": "K-h0L-4m07s",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/K-h0L-4m07s/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/202846",
+    "anilist_score": null,
+    "popularity": 448,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 185723,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Zhen Hun Jie 4",
+          "english": "Rakshasa Street S4"
+        },
+        "season": "FALL",
+        "seasonYear": 2024
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": 30,
+    "start_date": "2026-12-11"
   },
   {
     "id": 101880,
@@ -129087,6 +133551,34 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2018-07-05"
+  },
+  {
+    "id": 205374,
+    "mal_id": 62702,
+    "name": "Chu Wu",
+    "english_title": "The Crow",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205374-tRZGd0IjdAys.jpg",
+    "trailer": {
+      "id": "cMJUAPXKb70",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/cMJUAPXKb70/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/205374",
+    "anilist_score": null,
+    "popularity": 439,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 2824,
@@ -131055,6 +135547,34 @@
     "episodes": 52,
     "status": "FINISHED",
     "start_date": "2022-05-02"
+  },
+  {
+    "id": 218783,
+    "mal_id": 65261,
+    "name": "Luode Dao Xueyuan",
+    "english_title": "Rhodes Academy",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218783-7gmYNmQIgvi6.png",
+    "trailer": {
+      "id": "8jXIzKaBlLM",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/8jXIzKaBlLM/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/218783",
+    "anilist_score": null,
+    "popularity": 405,
+    "genres": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 1139,
@@ -134557,6 +139077,60 @@
     "start_date": "2024-04-03"
   },
   {
+    "id": 173334,
+    "mal_id": 57821,
+    "name": "Wanpaku! Touken Ranbu",
+    "english_title": "Wanpaku! Touken Ranbu",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx173334-7kxhUOxwuu3U.jpg",
+    "trailer": {
+      "id": "c_fxfl9-3Ow",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/c_fxfl9-3Ow/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/173334",
+    "anilist_score": null,
+    "popularity": 347,
+    "genres": [
+      "Comedy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV_SHORT",
+    "episodes": null,
+    "start_date": "2027-01-06"
+  },
+  {
+    "id": 214973,
+    "mal_id": 65803,
+    "name": "PUI PUI Molcar SPECIAL: Special Cake wa Doko?",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214973-KBWQ0gFtXs3I.png",
+    "trailer": {
+      "id": "KBGBLVP0gAo",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/KBGBLVP0gAo/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/214973",
+    "anilist_score": null,
+    "popularity": 347,
+    "genres": [
+      "Comedy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "SPECIAL",
+    "episodes": 1,
+    "start_date": "2027-01-10"
+  },
+  {
     "id": 123382,
     "mal_id": 41547,
     "name": "Ninjala Episode 0: Ninja-Gum Tanjou",
@@ -135061,37 +139635,6 @@
     "start_date": "2026-10-09"
   },
   {
-    "id": 205907,
-    "mal_id": 59637,
-    "name": "Huo Wang",
-    "english_title": null,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-cVBg9IZbVXPE.jpg",
-    "trailer": {
-      "id": "iNb0dE5Oqw4",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/iNb0dE5Oqw4/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/205907",
-    "anilist_score": null,
-    "popularity": 339,
-    "genres": [
-      "Adventure",
-      "Drama",
-      "Horror",
-      "Psychological",
-      "Supernatural"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": null,
-    "season_year": null,
-    "status": "NOT_YET_RELEASED",
-    "format": "ONA",
-    "episodes": 18,
-    "start_date": "2026-12-05"
-  },
-  {
     "id": 15913,
     "mal_id": 15913,
     "name": "Happy☆Lucky Bikkuriman",
@@ -135212,6 +139755,30 @@
     "episodes": 15,
     "status": "FINISHED",
     "start_date": "2023-01-14"
+  },
+  {
+    "id": 220559,
+    "mal_id": 65614,
+    "name": "Esper Mami (2027)",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220559-1kBYUPG0uDhm.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/220559",
+    "anilist_score": null,
+    "popularity": 337,
+    "genres": [
+      "Comedy",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": 24,
+    "start_date": "2027"
   },
   {
     "id": 2366,
@@ -135907,6 +140474,36 @@
     "episodes": 4,
     "status": "FINISHED",
     "start_date": "2023-11-20"
+  },
+  {
+    "id": 220211,
+    "mal_id": 65529,
+    "name": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
+    "english_title": "Three-Body Animated Anthology: Parallel Realms",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220211-LMByqn1SPygb.png",
+    "trailer": {
+      "id": "5-p1sW3yeN8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/5-p1sW3yeN8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220211",
+    "anilist_score": null,
+    "popularity": 327,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": 6,
+    "start_date": "2026-12-23"
   },
   {
     "id": 149095,
@@ -138248,6 +142845,33 @@
     "start_date": "2023-04-24"
   },
   {
+    "id": 215695,
+    "mal_id": 64746,
+    "name": "Komadori Mofmof Parade",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215695-yMA5eRI5lz9f.png",
+    "trailer": {
+      "id": "RghB387JEVQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/RghB387JEVQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/215695",
+    "anilist_score": null,
+    "popularity": 294,
+    "genres": [
+      "Comedy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV_SHORT",
+    "episodes": null,
+    "start_date": "2027-01-10"
+  },
+  {
     "id": 3164,
     "mal_id": 3164,
     "name": "Ichigo Ichie: Koibana Tomobana",
@@ -138682,6 +143306,35 @@
     "start_date": "2018-08-16"
   },
   {
+    "id": 122510,
+    "mal_id": 62740,
+    "name": "Xue Zhong Han Dao Xíng",
+    "english_title": "Warriors Brisk in Snow",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122510-DJKXCRJcpxdF.jpg",
+    "trailer": {
+      "id": "FRoCHG0t-0c",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/FRoCHG0t-0c/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/122510",
+    "anilist_score": null,
+    "popularity": 288,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": 30,
+    "start_date": "2026-12-17"
+  },
+  {
     "id": 120125,
     "mal_id": 46924,
     "name": "Shushan Qi Xian Lu Part 1",
@@ -139061,6 +143714,31 @@
     "episodes": 2,
     "status": "FINISHED",
     "start_date": "2024-08-07"
+  },
+  {
+    "id": 198707,
+    "mal_id": 61610,
+    "name": "Yuan Zun (2027)",
+    "english_title": "Dragon Prince Yuan Remaked",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198707-rElh5oaGRIpn.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/198707",
+    "anilist_score": null,
+    "popularity": 282,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": 52,
+    "start_date": "2027"
   },
   {
     "id": 13431,
@@ -140269,6 +144947,47 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2024-01-22"
+  },
+  {
+    "id": 206283,
+    "mal_id": 62945,
+    "name": "Diyi Xulie 2",
+    "english_title": "The First Order 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206283-pvaO7h1CYzpr.jpg",
+    "trailer": {
+      "id": "l24Lq0N-zQw",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/l24Lq0N-zQw/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/206283",
+    "anilist_score": null,
+    "popularity": 268,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 141857,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Diyi Xulie",
+          "english": "The First Order"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2023
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": 26,
+    "start_date": "2026-12-17"
   },
   {
     "id": 102031,
@@ -141640,45 +146359,6 @@
     "episodes": 52,
     "status": "RELEASING",
     "start_date": "2026-01-09"
-  },
-  {
-    "id": 202846,
-    "mal_id": 62958,
-    "name": "Zhen Hun Jie 5",
-    "english_title": "RAKSHASA STREET 5",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png",
-    "trailer": {
-      "id": "K-h0L-4m07s",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/K-h0L-4m07s/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/202846",
-    "anilist_score": null,
-    "popularity": 257,
-    "genres": [
-      "Action",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 185723,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Zhen Hun Jie 4",
-          "english": "Rakshasa Street S4"
-        },
-        "season": "FALL",
-        "seasonYear": 2024
-      }
-    ],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "NOT_YET_RELEASED",
-    "format": "ONA",
-    "episodes": 30,
-    "start_date": "2026-12-11"
   },
   {
     "id": 10987,
@@ -143656,6 +148336,31 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2023-07-13"
+  },
+  {
+    "id": 213362,
+    "mal_id": 62727,
+    "name": "Zhan Shen: Fanchen Shen Yu Movie - Cangnan Zhi Shang",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213362-DHuRrDaWakf8.png",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/213362",
+    "anilist_score": null,
+    "popularity": 237,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 2735,
@@ -147296,6 +152001,33 @@
     "start_date": "2025-12-02"
   },
   {
+    "id": 214872,
+    "mal_id": 62949,
+    "name": "Liangyao",
+    "english_title": "Wonder Drug",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214872-xQXr4LwgxE95.jpg",
+    "trailer": {
+      "id": "eyzZ5nl4uV8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/eyzZ5nl4uV8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/214872",
+    "anilist_score": null,
+    "popularity": 207,
+    "genres": [
+      "Action"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027-01-14"
+  },
+  {
     "id": 8631,
     "mal_id": 8631,
     "name": "YanYan Machiko",
@@ -147513,6 +152245,46 @@
     "episodes": 16,
     "status": "RELEASING",
     "start_date": "2026-04-06"
+  },
+  {
+    "id": 217595,
+    "mal_id": null,
+    "name": "Thunder 3 SEASON 2",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217595-WSmOxRqbpNb3.jpg",
+    "trailer": {
+      "id": "tetOkbnhcgo",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/tetOkbnhcgo/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/217595",
+    "anilist_score": null,
+    "popularity": 205,
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 207254,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Thunder 3",
+          "english": "Thunder 3"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 9812,
@@ -147874,6 +152646,31 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2026-05-07"
+  },
+  {
+    "id": 206272,
+    "mal_id": 61563,
+    "name": "Wan Xiang Zhi Wang",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206272-nFrjII1DW56J.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/206272",
+    "anilist_score": null,
+    "popularity": 202,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": 36,
+    "start_date": "2026-12-27"
   },
   {
     "id": 4709,
@@ -148244,6 +153041,35 @@
     "episodes": null,
     "status": "RELEASING",
     "start_date": "2024-04-27"
+  },
+  {
+    "id": 221661,
+    "mal_id": null,
+    "name": "Shiritsu Para no Maru Koukou no Nichijou",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221661-gxKdJMCZOsEs.png",
+    "trailer": {
+      "id": "r1gQWb8MxTY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/r1gQWb8MxTY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/221661",
+    "anilist_score": null,
+    "popularity": 199,
+    "genres": [
+      "Comedy",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV_SHORT",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 140020,
@@ -150020,6 +154846,34 @@
     "start_date": "2026-07-10"
   },
   {
+    "id": 205372,
+    "mal_id": 62685,
+    "name": "Mang Huang Ji (2027)",
+    "english_title": "Mang Wasteland Period",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205372-9fVFyRIsra1X.jpg",
+    "trailer": {
+      "id": "Cmps4G9bDzk",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Cmps4G9bDzk/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/205372",
+    "anilist_score": null,
+    "popularity": 185,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": 26,
+    "start_date": "2027"
+  },
+  {
     "id": 4314,
     "mal_id": 4314,
     "name": "Nanami-chan 2",
@@ -150370,6 +155224,31 @@
     "episodes": null,
     "status": "RELEASING",
     "start_date": "2025-04-06"
+  },
+  {
+    "id": 199413,
+    "mal_id": 61650,
+    "name": "Yongbing Tianxia",
+    "english_title": "World of Sphira",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199413-w9b6PTV1IO19.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/199413",
+    "anilist_score": null,
+    "popularity": 183,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 127891,
@@ -150741,6 +155620,33 @@
     "episodes": 16,
     "status": "FINISHED",
     "start_date": "2023-04-18"
+  },
+  {
+    "id": 216858,
+    "mal_id": null,
+    "name": "Haru to Gen: 70-sai, Hajimete Kosodate",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216858-NzPvwHTaYzID.png",
+    "trailer": {
+      "id": "q-LKeN4TruM",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/q-LKeN4TruM/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/216858",
+    "anilist_score": null,
+    "popularity": 180,
+    "genres": [
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV_SHORT",
+    "episodes": null,
+    "start_date": "2027-01-04"
   },
   {
     "id": 101579,
@@ -152607,45 +157513,36 @@
     "start_date": "2024-07-13"
   },
   {
-    "id": 206283,
-    "mal_id": 62945,
-    "name": "Diyi Xulie 2",
-    "english_title": "The First Order 2",
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206283-pvaO7h1CYzpr.jpg",
-    "trailer": {
-      "id": "l24Lq0N-zQw",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/l24Lq0N-zQw/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/206283",
+    "id": 220875,
+    "mal_id": 65692,
+    "name": "Yami Shibai 18",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220875-Ip8ELtWlhtkT.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/220875",
     "anilist_score": null,
     "popularity": 166,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy",
-      "Sci-Fi"
-    ],
+    "genres": [],
     "is_adult": false,
     "tags": [],
     "prequels": [
       {
-        "id": 141857,
+        "id": 213359,
         "type": "ANIME",
         "title": {
-          "romaji": "Diyi Xulie",
-          "english": "The First Order"
+          "romaji": "Yami Shibai 17",
+          "english": null
         },
         "season": "SUMMER",
-        "seasonYear": 2023
+        "seasonYear": 2026
       }
     ],
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "format": "ONA",
-    "episodes": 26,
-    "start_date": "2026-12-17"
+    "format": "TV_SHORT",
+    "episodes": null,
+    "start_date": "2027-01-10"
   },
   {
     "id": 151765,
@@ -153052,6 +157949,34 @@
     "episodes": 48,
     "status": "FINISHED",
     "start_date": "2024-10-22"
+  },
+  {
+    "id": 220663,
+    "mal_id": 65651,
+    "name": "Oshaberi Jewelry to Kaitou no Mure (Pilot)",
+    "english_title": "The Chatty Jewel and the Phantom Thieves (PILOT)",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220663-bpgqGxu30wFb.jpg",
+    "trailer": {
+      "id": "lOu6cCmBgeA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/lOu6cCmBgeA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220663",
+    "anilist_score": null,
+    "popularity": 163,
+    "genres": [
+      "Action",
+      "Mystery"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "format": "ONA",
+    "episodes": 1,
+    "start_date": "2026-12-04"
   },
   {
     "id": 8478,
@@ -155537,6 +160462,30 @@
     "episodes": 12,
     "status": "FINISHED",
     "start_date": "2025-05-02"
+  },
+  {
+    "id": 215523,
+    "mal_id": 64460,
+    "name": "Shen Yin Wangzuo: Sheng Babie Zhi Zhan",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215523-ZtxHFAxEWvEx.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/215523",
+    "anilist_score": null,
+    "popularity": 145,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 20087,
@@ -158202,6 +163151,45 @@
     "start_date": "2023-12-05"
   },
   {
+    "id": 220182,
+    "mal_id": 65521,
+    "name": "Ling Long: Luozi Wu Hui",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220182-EXPj1CkabmLi.jpg",
+    "trailer": {
+      "id": "kSrLqvXfB3Y",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/kSrLqvXfB3Y/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220182",
+    "anilist_score": null,
+    "popularity": 127,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 135580,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Ling Long 2",
+          "english": "Ling Cage 2"
+        },
+        "season": "SPRING",
+        "seasonYear": 2025
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 18773,
     "mal_id": 18773,
     "name": "Kuwagata Tsumami",
@@ -159300,6 +164288,34 @@
     "episodes": null,
     "status": "RELEASING",
     "start_date": "2026-03-26"
+  },
+  {
+    "id": 219505,
+    "mal_id": 65423,
+    "name": "Pero Pero★Sparkles",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219505-HjkAJVkffxS9.jpg",
+    "trailer": {
+      "id": "c_BSOlzYNyE",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/c_BSOlzYNyE/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/219505",
+    "anilist_score": null,
+    "popularity": 122,
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV_SHORT",
+    "episodes": null,
+    "start_date": "2027-01-10"
   },
   {
     "id": 12793,
@@ -161308,6 +166324,35 @@
     "start_date": "2025-10-06"
   },
   {
+    "id": 141933,
+    "mal_id": null,
+    "name": "Xian Jian Qi Xia Zhuan 4",
+    "english_title": "Sword and Fairy 4",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx141933-Ge0OcKCEDDff.jpg",
+    "trailer": {
+      "id": "9CG1oMbTsjc",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/9CG1oMbTsjc/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/141933",
+    "anilist_score": null,
+    "popularity": 110,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 111031,
     "mal_id": 34163,
     "name": "Tsubuyaki-tai",
@@ -162387,6 +167432,43 @@
     "start_date": "2015-01-30"
   },
   {
+    "id": 221557,
+    "mal_id": 65517,
+    "name": "Da Zhuzai 3",
+    "english_title": "The Great Ruler 3",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221557-sk5YktezG8C2.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/221557",
+    "anilist_score": null,
+    "popularity": 104,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 198706,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Da Zhuzai 2",
+          "english": "The Great Ruler 2nd Season"
+        },
+        "season": "WINTER",
+        "seasonYear": 2026
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": 52,
+    "start_date": "2026-12-25"
+  },
+  {
     "id": 138949,
     "mal_id": 36586,
     "name": "Kinyoubi no Yakusoku",
@@ -162637,6 +167719,42 @@
     "episodes": null,
     "status": "RELEASING",
     "start_date": "2026-04-04"
+  },
+  {
+    "id": 206212,
+    "mal_id": 62946,
+    "name": "Huo Feng Liao Yuan 3",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206212-gKC6RoDxPbeQ.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/206212",
+    "anilist_score": null,
+    "popularity": 102,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 175237,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Huo Feng Liao Yuan 2",
+          "english": "The Ravages of Time 2"
+        },
+        "season": "WINTER",
+        "seasonYear": 2025
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 103723,
@@ -166416,6 +171534,30 @@
     "start_date": "2025-01-25"
   },
   {
+    "id": 217629,
+    "mal_id": 62743,
+    "name": "Qingshan",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217629-YAB9xHBQR21n.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/217629",
+    "anilist_score": null,
+    "popularity": 80,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 183159,
     "mal_id": 40090,
     "name": "Sinbi Apateu: Ghost Ball X-ui Tansaeng",
@@ -168519,6 +173661,71 @@
     "start_date": "2025-10-02"
   },
   {
+    "id": 221808,
+    "mal_id": null,
+    "name": "SALON de MONDE (Pilot)",
+    "english_title": "SALON de MONDE PILOT",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221808-3WzjbBRwdlLt.jpg",
+    "trailer": {
+      "id": "aM51079QtxI",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/aM51079QtxI/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/221808",
+    "anilist_score": null,
+    "popularity": 68,
+    "genres": [],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "format": "ONA",
+    "episodes": 1,
+    "start_date": "2026-12-11"
+  },
+  {
+    "id": 220179,
+    "mal_id": 65537,
+    "name": "You Shou Yan 7",
+    "english_title": "Fabulous Beasts 7",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220179-6gXY9pvA58VS.png",
+    "trailer": {
+      "id": "z-O7oQww_4M",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/z-O7oQww_4M/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220179",
+    "anilist_score": null,
+    "popularity": 68,
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 213486,
+        "type": "ANIME",
+        "title": {
+          "romaji": "You Shou Yan 6",
+          "english": "Fabulous Beasts 6"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 148978,
     "mal_id": 34676,
     "name": "Xiong Chumo: Xiari Lianlian Kan",
@@ -168786,6 +173993,30 @@
     "episodes": 10,
     "status": "FINISHED",
     "start_date": "2025-05-13"
+  },
+  {
+    "id": 214978,
+    "mal_id": 63995,
+    "name": "Yi Jian Du Zun",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214978-BxC8z7Cn26Nb.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/214978",
+    "anilist_score": null,
+    "popularity": 67,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": 52,
+    "start_date": "2027"
   },
   {
     "id": 121860,
@@ -170278,6 +175509,71 @@
     "start_date": "2021-12-14"
   },
   {
+    "id": 217630,
+    "mal_id": 62746,
+    "name": "Shenmi Fusu",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217630-w3QjsuY3DWFF.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/217630",
+    "anilist_score": null,
+    "popularity": 60,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Thriller"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
+    "id": 220181,
+    "mal_id": 65523,
+    "name": "Jiang Ye 2",
+    "english_title": "Ever Night 2",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220181-SuevpXltpTWS.jpg",
+    "trailer": {
+      "id": "kk5T6K_MCaw",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/kk5T6K_MCaw/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220181",
+    "anilist_score": null,
+    "popularity": 60,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 186833,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Jiang Ye",
+          "english": "Ever Night"
+        },
+        "season": "SPRING",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
+  },
+  {
     "id": 121933,
     "mal_id": 39126,
     "name": "Hong Mao Lan Tu: Ni Wen Wo Da",
@@ -170537,6 +175833,30 @@
     "start_date": "2026-07-08"
   },
   {
+    "id": 214977,
+    "mal_id": 61613,
+    "name": "Wo You Yi Jian",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214977-SJCNEzsIzzZa.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/214977",
+    "anilist_score": null,
+    "popularity": 59,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": 52,
+    "start_date": "2027"
+  },
+  {
     "id": 169522,
     "mal_id": 44533,
     "name": "Pao Fu Xiaojie",
@@ -170733,6 +176053,30 @@
     "format": "TV_SHORT",
     "episodes": null,
     "start_date": "2026-10-02"
+  },
+  {
+    "id": 214976,
+    "mal_id": 61615,
+    "name": "Ta Xing",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214976-TdFS2231IxGk.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/214976",
+    "anilist_score": null,
+    "popularity": 58,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": 52,
+    "start_date": "2027"
   },
   {
     "id": 169096,
@@ -171014,6 +176358,35 @@
     "episodes": null,
     "status": "RELEASING",
     "start_date": "2026-05-20"
+  },
+  {
+    "id": 220004,
+    "mal_id": null,
+    "name": "Josemaru",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220004-UI3cBUzNxndy.jpg",
+    "trailer": {
+      "id": "xqd-K8q1fOs",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/xqd-K8q1fOs/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220004",
+    "anilist_score": null,
+    "popularity": 57,
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "format": "TV_SHORT",
+    "episodes": null,
+    "start_date": "2027-01-10"
   },
   {
     "id": 185967,
@@ -171960,6 +177333,41 @@
     "episodes": 1,
     "status": "FINISHED",
     "start_date": "2025-10-03"
+  },
+  {
+    "id": 219924,
+    "mal_id": 65451,
+    "name": "Atashinchi NEXT 3",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219924-QcWVi4SqWsXm.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/219924",
+    "anilist_score": null,
+    "popularity": 53,
+    "genres": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 203146,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Atashinchi NEXT 2",
+          "english": null
+        },
+        "season": "FALL",
+        "seasonYear": 2025
+      }
+    ],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027-01-01"
   },
   {
     "id": 103124,
@@ -173372,36 +178780,6 @@
     "episodes": null,
     "status": "RELEASING",
     "start_date": "2025-10-08"
-  },
-  {
-    "id": 220211,
-    "mal_id": 65529,
-    "name": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
-    "english_title": null,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220211-LMByqn1SPygb.png",
-    "trailer": {
-      "id": "5-p1sW3yeN8",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/5-p1sW3yeN8/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/220211",
-    "anilist_score": null,
-    "popularity": 45,
-    "genres": [
-      "Drama",
-      "Mystery",
-      "Sci-Fi",
-      "Thriller"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "NOT_YET_RELEASED",
-    "format": "ONA",
-    "episodes": 6,
-    "start_date": "2026-12-23"
   },
   {
     "id": 129292,
@@ -176721,6 +182099,46 @@
     "episodes": null,
     "status": "RELEASING",
     "start_date": "2025-09-01"
+  },
+  {
+    "id": 220210,
+    "mal_id": 65527,
+    "name": "Fei Ren Zai 3 Part 3",
+    "english_title": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220210-vr8Ph1XL4rfG.png",
+    "trailer": {
+      "id": "HQGY8DW6rjc",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/HQGY8DW6rjc/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/220210",
+    "anilist_score": null,
+    "popularity": 29,
+    "genres": [
+      "Comedy",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 211270,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Fei Ren Zai 3 Part 2",
+          "english": null
+        },
+        "season": "SPRING",
+        "seasonYear": 2026
+      }
+    ],
+    "season": null,
+    "season_year": null,
+    "status": "NOT_YET_RELEASED",
+    "format": "ONA",
+    "episodes": null,
+    "start_date": "2027"
   },
   {
     "id": 181825,
