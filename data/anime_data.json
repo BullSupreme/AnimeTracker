@@ -1,61 +1,5 @@
 [
   {
-    "id": 195516,
-    "mal_id": 61987,
-    "name": "Kusuriya no Hitorigoto 3rd Season",
-    "english_title": "The Apothecary Diaries Season 3",
-    "episode": 12,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195516-MJpUZlOberqH.jpg",
-    "trailer": {
-      "id": "YvNvvUeCztE",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/YvNvvUeCztE/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/195516",
-    "start_date": "2026-10-02",
-    "end_date": "2026-12-18",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      },
-      {
-        "site": "Netflix",
-        "url": "https://www.netflix.com/us/title/81712068",
-        "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
-      }
-    ],
-    "popularity": 130895,
-    "anilist_score": 84,
-    "recently_finished": true,
-    "genres": [
-      "Drama",
-      "Mystery"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 176301,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Kusuriya no Hitorigoto 2nd Season",
-          "english": "The Apothecary Diaries Season 2"
-        },
-        "season": "WINTER",
-        "seasonYear": 2025
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 1
-  },
-  {
     "id": 195604,
     "mal_id": 61967,
     "name": "Black Clover 2nd Season",
@@ -80,7 +24,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 126947,
+    "popularity": 127347,
     "anilist_score": 88,
     "recently_finished": true,
     "genres": [
@@ -104,7 +48,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 2
+    "popularity_rank": 1
   },
   {
     "id": 180136,
@@ -136,7 +80,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 86019,
+    "popularity": 86197,
     "anilist_score": 69,
     "recently_finished": true,
     "genres": [
@@ -149,17 +93,16 @@
     "season": "SUMMER",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 3
+    "popularity_rank": 2
   },
   {
     "id": 235,
     "mal_id": 235,
     "name": "Meitantei Conan",
     "english_title": "Detective Conan",
-    "episode": 1226,
+    "episode": 1225,
     "release_date": "2027-01-02",
-    "scheduled_date": "2027-01-02",
-    "next_airing_date": "2027-01-02",
+    "next_airing_date": "2027-01-09",
     "next_episode_number": 1226,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
     "trailer": null,
@@ -203,7 +146,7 @@
     "season": "WINTER",
     "season_year": 1996,
     "status": "RELEASING",
-    "popularity_rank": 4
+    "popularity_rank": 3
   },
   {
     "id": 205909,
@@ -230,7 +173,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 76162,
+    "popularity": 76541,
     "anilist_score": 77,
     "recently_finished": true,
     "genres": [
@@ -243,7 +186,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 5
+    "popularity_rank": 4
   },
   {
     "id": 191656,
@@ -270,7 +213,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 72167,
+    "popularity": 72585,
     "anilist_score": 79,
     "recently_finished": true,
     "genres": [
@@ -289,7 +232,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 6
+    "popularity_rank": 5
   },
   {
     "id": 207329,
@@ -321,7 +264,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 68867,
+    "popularity": 69162,
     "anilist_score": 74,
     "recently_finished": true,
     "genres": [
@@ -336,7 +279,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 7
+    "popularity_rank": 6
   },
   {
     "id": 189123,
@@ -363,7 +306,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 61410,
+    "popularity": 61615,
     "anilist_score": 83,
     "recently_finished": true,
     "genres": [
@@ -388,7 +331,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 8
+    "popularity_rank": 7
   },
   {
     "id": 177704,
@@ -415,7 +358,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 54937,
+    "popularity": 55606,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -440,7 +383,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 9
+    "popularity_rank": 8
   },
   {
     "id": 213805,
@@ -467,7 +410,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 51994,
+    "popularity": 52335,
     "anilist_score": 86,
     "recently_finished": true,
     "genres": [
@@ -493,7 +436,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 10
+    "popularity_rank": 9
   },
   {
     "id": 186822,
@@ -520,7 +463,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 51098,
+    "popularity": 51993,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -533,7 +476,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 11
+    "popularity_rank": 10
   },
   {
     "id": 189323,
@@ -565,7 +508,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 48875,
+    "popularity": 49378,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -592,7 +535,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 12
+    "popularity_rank": 11
   },
   {
     "id": 178083,
@@ -624,7 +567,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=hulu.com&sz=32"
       }
     ],
-    "popularity": 45806,
+    "popularity": 45928,
     "anilist_score": 75,
     "recently_finished": true,
     "genres": [
@@ -650,7 +593,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 13
+    "popularity_rank": 12
   },
   {
     "id": 207191,
@@ -677,7 +620,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 45484,
+    "popularity": 45730,
     "anilist_score": 79,
     "recently_finished": true,
     "genres": [
@@ -695,7 +638,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 14
+    "popularity_rank": 13
   },
   {
     "id": 172192,
@@ -722,8 +665,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 42250,
-    "anilist_score": 71,
+    "popularity": 42355,
+    "anilist_score": 70,
     "recently_finished": true,
     "genres": [
       "Action",
@@ -744,6 +687,50 @@
         "seasonYear": 2023
       }
     ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "popularity_rank": 14
+  },
+  {
+    "id": 186541,
+    "mal_id": 60948,
+    "name": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+    "english_title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+    "episode": 13,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 13,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
+    "trailer": {
+      "id": "Z9ofT53sz2U",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Z9ofT53sz2U/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/186541",
+    "start_date": "2026-10-04",
+    "end_date": "2026-12-27",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 40353,
+    "anilist_score": 69,
+    "recently_finished": true,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Mecha",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
@@ -774,7 +761,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 40170,
+    "popularity": 40343,
     "anilist_score": 73,
     "recently_finished": false,
     "genres": [
@@ -788,50 +775,6 @@
     "season_year": 2026,
     "status": "RELEASING",
     "popularity_rank": 16
-  },
-  {
-    "id": 186541,
-    "mal_id": 60948,
-    "name": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-    "english_title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-    "episode": 13,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 13,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-    "trailer": {
-      "id": "Z9ofT53sz2U",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/Z9ofT53sz2U/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/186541",
-    "start_date": "2026-10-04",
-    "end_date": "2026-12-27",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 40047,
-    "anilist_score": 69,
-    "recently_finished": true,
-    "genres": [
-      "Action",
-      "Comedy",
-      "Drama",
-      "Mecha",
-      "Romance",
-      "Sci-Fi"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 17
   },
   {
     "id": 204363,
@@ -858,7 +801,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 39069,
+    "popularity": 39565,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -882,7 +825,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 18
+    "popularity_rank": 17
   },
   {
     "id": 169579,
@@ -893,7 +836,7 @@
     "release_date": "2027-01-13",
     "next_airing_date": "2027-01-13",
     "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169579-KxMH0iq7jlPr.png",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169579-6g7ZESYTplkG.jpg",
     "trailer": {
       "id": "DAXn92SSHIo",
       "site": "youtube",
@@ -909,7 +852,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 38486,
+    "popularity": 39191,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -937,7 +880,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 19
+    "popularity_rank": 18
   },
   {
     "id": 208025,
@@ -964,7 +907,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 38186,
+    "popularity": 38354,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -981,14 +924,14 @@
       },
       {
         "name": "Hypersexuality",
-        "rank": 77
+        "rank": 80
       }
     ],
     "prequels": [],
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 20
+    "popularity_rank": 19
   },
   {
     "id": 171630,
@@ -1015,7 +958,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 37630,
+    "popularity": 37969,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -1027,7 +970,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 21
+    "popularity_rank": 20
   },
   {
     "id": 206814,
@@ -1059,7 +1002,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 36539,
+    "popularity": 36644,
     "anilist_score": 79,
     "recently_finished": false,
     "genres": [
@@ -1104,7 +1047,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 22
+    "popularity_rank": 21
   },
   {
     "id": 202250,
@@ -1136,7 +1079,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 35564,
+    "popularity": 35678,
     "anilist_score": 63,
     "recently_finished": true,
     "genres": [
@@ -1150,7 +1093,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 23
+    "popularity_rank": 22
   },
   {
     "id": 205896,
@@ -1177,7 +1120,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 34846,
+    "popularity": 35134,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -1190,7 +1133,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 24
+    "popularity_rank": 23
   },
   {
     "id": 169581,
@@ -1217,7 +1160,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 34472,
+    "popularity": 34613,
     "anilist_score": 71,
     "recently_finished": true,
     "genres": [
@@ -1233,7 +1176,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 25
+    "popularity_rank": 24
   },
   {
     "id": 191788,
@@ -1265,7 +1208,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 32858,
+    "popularity": 32916,
     "anilist_score": 84,
     "recently_finished": true,
     "genres": [
@@ -1288,7 +1231,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 26
+    "popularity_rank": 25
   },
   {
     "id": 197620,
@@ -1315,7 +1258,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 30288,
+    "popularity": 30976,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -1330,7 +1273,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 27
+    "popularity_rank": 26
   },
   {
     "id": 211778,
@@ -1362,7 +1305,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 30089,
+    "popularity": 30231,
     "anilist_score": 72,
     "recently_finished": true,
     "genres": [
@@ -1376,7 +1319,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 28
+    "popularity_rank": 27
   },
   {
     "id": 209219,
@@ -1408,7 +1351,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 29797,
+    "popularity": 29883,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -1430,7 +1373,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 29
+    "popularity_rank": 28
   },
   {
     "id": 152677,
@@ -1457,7 +1400,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 29702,
+    "popularity": 29813,
     "anilist_score": 68,
     "recently_finished": true,
     "genres": [
@@ -1484,7 +1427,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 30
+    "popularity_rank": 29
   },
   {
     "id": 204011,
@@ -1511,7 +1454,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28980,
+    "popularity": 29082,
     "anilist_score": 67,
     "recently_finished": true,
     "genres": [
@@ -1525,7 +1468,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 31
+    "popularity_rank": 30
   },
   {
     "id": 209502,
@@ -1552,7 +1495,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28956,
+    "popularity": 29035,
     "anilist_score": 65,
     "recently_finished": true,
     "genres": [
@@ -1565,7 +1508,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 32
+    "popularity_rank": 31
   },
   {
     "id": 212503,
@@ -1592,7 +1535,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 28561,
+    "popularity": 28661,
     "anilist_score": 63,
     "recently_finished": true,
     "genres": [
@@ -1622,7 +1565,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 33
+    "popularity_rank": 32
   },
   {
     "id": 180894,
@@ -1654,7 +1597,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 26847,
+    "popularity": 27003,
     "anilist_score": 75,
     "recently_finished": true,
     "genres": [
@@ -1668,74 +1611,60 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 34
+    "popularity_rank": 33
   },
   {
-    "id": 204650,
-    "mal_id": 63181,
-    "name": "Tougen Anki: Nikko・Kegon no Taki-hen",
-    "english_title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
-    "episode": 12,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204650-cAQOzQ84Lwk8.png",
+    "id": 204747,
+    "mal_id": 63193,
+    "name": "One Punch Man 3 Part 2",
+    "english_title": "One Punch Man Season 3 Part 2",
+    "episode": 1,
+    "release_date": "2027-01-09",
+    "next_airing_date": "2027-01-09",
+    "next_episode_number": 1,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204747-INMrngH10Kwq.png",
     "trailer": {
-      "id": "upBWYExYoYc",
+      "id": "VR9MRmP2GF8",
       "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/upBWYExYoYc/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/VR9MRmP2GF8/hqdefault.jpg"
     },
-    "site_url": "https://anilist.co/anime/204650",
-    "start_date": "2026-10-02",
-    "end_date": "2026-12-18",
+    "site_url": "https://anilist.co/anime/204747",
+    "start_date": "2027-01-09",
+    "end_date": null,
     "streaming_links": [
       {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/@tougen_anki",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      },
-      {
         "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GP5HJ84D2/tougen-anki",
+        "url": "https://www.crunchyroll.com/series/G63K98PZ6",
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      },
-      {
-        "site": "Amazon Prime Video",
-        "url": "https://www.amazon.com/dp/B0FCM3YGCQ",
-        "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
-      },
-      {
-        "site": "Netflix",
-        "url": "https://www.netflix.com/title/81969861",
-        "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 26500,
-    "anilist_score": 72,
-    "recently_finished": true,
+    "popularity": 24877,
+    "anilist_score": null,
+    "recently_finished": false,
     "genres": [
       "Action",
-      "Mystery",
+      "Comedy",
+      "Sci-Fi",
       "Supernatural"
     ],
     "is_adult": false,
     "tags": [],
     "prequels": [
       {
-        "id": 177474,
+        "id": 153800,
         "type": "ANIME",
         "title": {
-          "romaji": "Tougen Anki",
-          "english": "TOUGEN ANKI"
+          "romaji": "One Punch Man 3",
+          "english": "One-Punch Man Season 3"
         },
-        "season": "SUMMER",
+        "season": "FALL",
         "seasonYear": 2025
       }
     ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 35
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "popularity_rank": 34
   },
   {
     "id": 187402,
@@ -1767,7 +1696,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 24578,
+    "popularity": 24650,
     "anilist_score": 70,
     "recently_finished": true,
     "genres": [
@@ -1781,60 +1710,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 36
-  },
-  {
-    "id": 204747,
-    "mal_id": 63193,
-    "name": "One Punch Man 3 Part 2",
-    "english_title": "One Punch Man Season 3 Part 2",
-    "episode": 1,
-    "release_date": "2027-01-09",
-    "next_airing_date": "2027-01-09",
-    "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204747-INMrngH10Kwq.png",
-    "trailer": {
-      "id": "VR9MRmP2GF8",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/VR9MRmP2GF8/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/204747",
-    "start_date": "2027-01-09",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/G63K98PZ6",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 24480,
-    "anilist_score": null,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Comedy",
-      "Sci-Fi",
-      "Supernatural"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 153800,
-        "type": "ANIME",
-        "title": {
-          "romaji": "One Punch Man 3",
-          "english": "One-Punch Man Season 3"
-        },
-        "season": "FALL",
-        "seasonYear": 2025
-      }
-    ],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "NOT_YET_RELEASED",
-    "popularity_rank": 37
+    "popularity_rank": 35
   },
   {
     "id": 195571,
@@ -1861,7 +1737,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 22676,
+    "popularity": 22778,
     "anilist_score": 69,
     "recently_finished": true,
     "genres": [
@@ -1875,7 +1751,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 38
+    "popularity_rank": 36
   },
   {
     "id": 181951,
@@ -1902,7 +1778,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 22000,
+    "popularity": 22335,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -1927,7 +1803,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 39
+    "popularity_rank": 37
   },
   {
     "id": 202564,
@@ -1954,7 +1830,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 21738,
+    "popularity": 22228,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -1968,7 +1844,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 40
+    "popularity_rank": 38
   },
   {
     "id": 209872,
@@ -1995,7 +1871,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 21416,
+    "popularity": 21478,
     "anilist_score": 79,
     "recently_finished": true,
     "genres": [
@@ -2020,7 +1896,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 41
+    "popularity_rank": 39
   },
   {
     "id": 186742,
@@ -2047,7 +1923,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 21321,
+    "popularity": 21414,
     "anilist_score": 71,
     "recently_finished": true,
     "genres": [
@@ -2060,7 +1936,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 42
+    "popularity_rank": 40
   },
   {
     "id": 213752,
@@ -2087,7 +1963,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 20558,
+    "popularity": 20947,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -2113,7 +1989,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 43
+    "popularity_rank": 41
   },
   {
     "id": 198727,
@@ -2140,7 +2016,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 20064,
+    "popularity": 20115,
     "anilist_score": 78,
     "recently_finished": true,
     "genres": [
@@ -2164,7 +2040,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 44
+    "popularity_rank": 42
   },
   {
     "id": 204579,
@@ -2191,7 +2067,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 19542,
+    "popularity": 20105,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -2205,59 +2081,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 45
-  },
-  {
-    "id": 176314,
-    "mal_id": 58518,
-    "name": "Sasaki to Pii-chan Season 2",
-    "english_title": "Sasaki and Peeps Season 2",
-    "episode": 12,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
-    "trailer": {
-      "id": "gY0hpk9E7p8",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/gY0hpk9E7p8/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/176314",
-    "start_date": "2026-10-07",
-    "end_date": "2026-12-23",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 18825,
-    "anilist_score": 71,
-    "recently_finished": true,
-    "genres": [
-      "Comedy",
-      "Fantasy",
-      "Mahou Shoujo"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 152682,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Sasaki to Pii-chan",
-          "english": "Sasaki and Peeps"
-        },
-        "season": "WINTER",
-        "seasonYear": 2024
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 46
+    "popularity_rank": 43
   },
   {
     "id": 209980,
@@ -2284,7 +2108,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 18336,
+    "popularity": 18916,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -2310,7 +2134,59 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 47
+    "popularity_rank": 44
+  },
+  {
+    "id": 176314,
+    "mal_id": 58518,
+    "name": "Sasaki to Pii-chan Season 2",
+    "english_title": "Sasaki and Peeps Season 2",
+    "episode": 12,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
+    "trailer": {
+      "id": "gY0hpk9E7p8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/gY0hpk9E7p8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/176314",
+    "start_date": "2026-10-07",
+    "end_date": "2026-12-23",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 18869,
+    "anilist_score": 71,
+    "recently_finished": true,
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Mahou Shoujo"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 152682,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Sasaki to Pii-chan",
+          "english": "Sasaki and Peeps"
+        },
+        "season": "WINTER",
+        "seasonYear": 2024
+      }
+    ],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "popularity_rank": 45
   },
   {
     "id": 200455,
@@ -2337,7 +2213,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 18135,
+    "popularity": 18216,
     "anilist_score": 67,
     "recently_finished": true,
     "genres": [
@@ -2351,7 +2227,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 48
+    "popularity_rank": 46
   },
   {
     "id": 211877,
@@ -2378,7 +2254,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
       }
     ],
-    "popularity": 17271,
+    "popularity": 17322,
     "anilist_score": 47,
     "recently_finished": true,
     "genres": [
@@ -2397,7 +2273,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 49
+    "popularity_rank": 47
   },
   {
     "id": 203275,
@@ -2425,7 +2301,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 16844,
+    "popularity": 17229,
     "anilist_score": 51,
     "recently_finished": false,
     "genres": [
@@ -2439,7 +2315,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 50
+    "popularity_rank": 48
   },
   {
     "id": 216624,
@@ -2450,7 +2326,7 @@
     "release_date": "2027-01-06",
     "next_airing_date": "2027-01-06",
     "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-SufAZNFYThbd.jpg",
     "trailer": {
       "id": "AcUK2UCwxrk",
       "site": "youtube",
@@ -2466,7 +2342,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 15909,
+    "popularity": 16476,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -2480,7 +2356,48 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 51
+    "popularity_rank": 49
+  },
+  {
+    "id": 202503,
+    "mal_id": 62978,
+    "name": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+    "english_title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+    "episode": 2,
+    "release_date": "2027-01-06",
+    "next_airing_date": "2027-01-06",
+    "next_episode_number": 2,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
+    "trailer": {
+      "id": "zRvOQb5Vic8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/zRvOQb5Vic8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/202503",
+    "start_date": "2026-12-31",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00392352",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 16348,
+    "anilist_score": 70,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "popularity_rank": 50
   },
   {
     "id": 217070,
@@ -2507,7 +2424,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 15676,
+    "popularity": 16045,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -2532,7 +2449,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 52
+    "popularity_rank": 51
   },
   {
     "id": 203490,
@@ -2559,7 +2476,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 15486,
+    "popularity": 15529,
     "anilist_score": 71,
     "recently_finished": true,
     "genres": [
@@ -2573,6 +2490,49 @@
     "season": "SUMMER",
     "season_year": 2026,
     "status": "FINISHED",
+    "popularity_rank": 52
+  },
+  {
+    "id": 219548,
+    "mal_id": 65323,
+    "name": "Spirit Circle",
+    "english_title": "Spirit Circle",
+    "episode": 7,
+    "release_date": "2027-01-01",
+    "next_airing_date": "2027-01-08",
+    "next_episode_number": 8,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+    "trailer": {
+      "id": "gpmQFJ8Rvh8",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/gpmQFJ8Rvh8/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/219548",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00384011",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 14590,
+    "anilist_score": 76,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Romance",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
     "popularity_rank": 53
   },
   {
@@ -2600,7 +2560,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 14472,
+    "popularity": 14537,
     "anilist_score": 62,
     "recently_finished": true,
     "genres": [
@@ -2619,92 +2579,48 @@
     "popularity_rank": 54
   },
   {
-    "id": 202503,
-    "mal_id": 62978,
-    "name": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-    "english_title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+    "id": 186741,
+    "mal_id": 61015,
+    "name": "Himekishi-sama no Himo",
+    "english_title": "The Kept Man of the Princess Knight",
     "episode": 1,
-    "release_date": "2026-12-30",
-    "next_airing_date": "2027-01-06",
-    "next_episode_number": 2,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
+    "release_date": "2027-01-03",
+    "scheduled_date": "2027-01-03",
+    "next_airing_date": "2027-01-03",
+    "next_episode_number": 1,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg",
     "trailer": {
-      "id": "zRvOQb5Vic8",
+      "id": "H3o1pIdPU74",
       "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/zRvOQb5Vic8/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/H3o1pIdPU74/hqdefault.jpg"
     },
-    "site_url": "https://anilist.co/anime/202503",
-    "start_date": "2026-12-31",
+    "site_url": "https://anilist.co/anime/186741",
+    "start_date": "2027-01-03",
     "end_date": null,
     "streaming_links": [
       {
         "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00392352",
+        "url": "https://www.crunchyroll.com/series/GT00385540",
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13931,
-    "anilist_score": 71,
+    "popularity": 14226,
+    "anilist_score": null,
     "recently_finished": false,
     "genres": [
       "Action",
       "Adventure",
-      "Fantasy"
+      "Comedy",
+      "Fantasy",
+      "Romance"
     ],
     "is_adult": false,
     "tags": [],
     "prequels": [],
     "season": "WINTER",
     "season_year": 2027,
-    "status": "RELEASING",
+    "status": "NOT_YET_RELEASED",
     "popularity_rank": 55
-  },
-  {
-    "id": 178868,
-    "mal_id": 59204,
-    "name": "Magic Knight Rayearth (2026)",
-    "english_title": "Magic Knight Rayearth (2026)",
-    "episode": 10,
-    "release_date": "2026-12-30",
-    "next_airing_date": "2027-01-06",
-    "next_episode_number": 11,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178868-mfp0HIHNJNAm.jpg",
-    "trailer": {
-      "id": "67GqhfLw3ys",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/67GqhfLw3ys/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/178868",
-    "start_date": "2026-10-07",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLVs8KIyueUjWQEJ83sa8kpo4jIjWh_aWT",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      },
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 13849,
-    "anilist_score": 68,
-    "recently_finished": false,
-    "genres": [
-      "Adventure",
-      "Fantasy",
-      "Mahou Shoujo",
-      "Mecha"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 56
   },
   {
     "id": 196333,
@@ -2731,7 +2647,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 13800,
+    "popularity": 14215,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -2745,106 +2661,18 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 57
-  },
-  {
-    "id": 219548,
-    "mal_id": 65323,
-    "name": "Spirit Circle",
-    "english_title": "Spirit Circle",
-    "episode": 7,
-    "release_date": "2027-01-01",
-    "next_airing_date": "2027-01-08",
-    "next_episode_number": 8,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
-    "trailer": {
-      "id": "gpmQFJ8Rvh8",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/gpmQFJ8Rvh8/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/219548",
-    "start_date": "2026-12-27",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00384011",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 13778,
-    "anilist_score": 76,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Comedy",
-      "Romance",
-      "Sci-Fi",
-      "Supernatural"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "RELEASING",
-    "popularity_rank": 58
-  },
-  {
-    "id": 186741,
-    "mal_id": 61015,
-    "name": "Himekishi-sama no Himo",
-    "english_title": "The Kept Man of the Princess Knight",
-    "episode": 1,
-    "release_date": "2027-01-03",
-    "next_airing_date": "2027-01-03",
-    "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg",
-    "trailer": {
-      "id": "H3o1pIdPU74",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/H3o1pIdPU74/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/186741",
-    "start_date": "2027-01-03",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00385540",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 13729,
-    "anilist_score": null,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Fantasy",
-      "Romance"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "NOT_YET_RELEASED",
-    "popularity_rank": 59
+    "popularity_rank": 56
   },
   {
     "id": 195448,
     "mal_id": 61968,
     "name": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
     "english_title": "MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre",
-    "episode": 1,
-    "episode_label": "Episodes 1-2",
+    "episode": 2,
     "format": "SPECIAL",
-    "release_date": "2026-12-31",
-    "scheduled_date": "2026-12-31",
+    "release_date": null,
     "next_airing_date": null,
-    "next_episode_number": 1,
+    "next_episode_number": 2,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195448-S7Pw4XDOkfvw.jpg",
     "trailer": {
       "id": "SJk6B_8NBx0",
@@ -2861,7 +2689,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13141,
+    "popularity": 13954,
     "anilist_score": 80,
     "recently_finished": true,
     "genres": [
@@ -2887,7 +2715,101 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 60
+    "popularity_rank": 57
+  },
+  {
+    "id": 178868,
+    "mal_id": 59204,
+    "name": "Magic Knight Rayearth (2026)",
+    "english_title": "Magic Knight Rayearth (2026)",
+    "episode": 11,
+    "release_date": null,
+    "next_airing_date": "2027-01-06",
+    "next_episode_number": 11,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178868-mfp0HIHNJNAm.jpg",
+    "trailer": {
+      "id": "67GqhfLw3ys",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/67GqhfLw3ys/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/178868",
+    "start_date": "2026-10-07",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLVs8KIyueUjWQEJ83sa8kpo4jIjWh_aWT",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      },
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 13868,
+    "anilist_score": 68,
+    "recently_finished": false,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Mahou Shoujo",
+      "Mecha"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 58
+  },
+  {
+    "id": 213497,
+    "mal_id": 64467,
+    "name": "Sudachi no Maoujou",
+    "english_title": "The Fledgling Demon Lord's Starter Shop",
+    "episode": 1,
+    "release_date": "2026-12-31",
+    "next_airing_date": "2027-01-07",
+    "next_episode_number": 2,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
+    "trailer": {
+      "id": "7JCdAr1CsSQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/7JCdAr1CsSQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/213497",
+    "start_date": "2026-12-31",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00392351",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      },
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      }
+    ],
+    "popularity": 13118,
+    "anilist_score": 69,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
+    "popularity_rank": 59
   },
   {
     "id": 213657,
@@ -2919,7 +2841,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 12976,
+    "popularity": 13035,
     "anilist_score": 75,
     "recently_finished": true,
     "genres": [
@@ -2944,7 +2866,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 61
+    "popularity_rank": 60
   },
   {
     "id": 188892,
@@ -2971,7 +2893,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 12740,
+    "popularity": 12967,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -2995,7 +2917,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 62
+    "popularity_rank": 61
   },
   {
     "id": 206874,
@@ -3027,7 +2949,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 12233,
+    "popularity": 12662,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -3055,7 +2977,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 63
+    "popularity_rank": 62
   },
   {
     "id": 208766,
@@ -3082,7 +3004,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 11861,
+    "popularity": 12271,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -3094,7 +3016,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 64
+    "popularity_rank": 63
   },
   {
     "id": 209499,
@@ -3121,7 +3043,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 11570,
+    "popularity": 11591,
     "anilist_score": 64,
     "recently_finished": true,
     "genres": [
@@ -3134,7 +3056,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 65
+    "popularity_rank": 64
   },
   {
     "id": 183960,
@@ -3161,7 +3083,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 10551,
+    "popularity": 10908,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -3175,7 +3097,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 66
+    "popularity_rank": 65
   },
   {
     "id": 197619,
@@ -3202,7 +3124,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
       }
     ],
-    "popularity": 10308,
+    "popularity": 10667,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -3216,7 +3138,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 67
+    "popularity_rank": 66
   },
   {
     "id": 205130,
@@ -3237,7 +3159,7 @@
     "start_date": "2027-01-09",
     "end_date": null,
     "streaming_links": [],
-    "popularity": 10179,
+    "popularity": 10428,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -3251,7 +3173,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 68
+    "popularity_rank": 67
   },
   {
     "id": 213360,
@@ -3288,7 +3210,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 10095,
+    "popularity": 10264,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -3311,47 +3233,40 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 69
+    "popularity_rank": 68
   },
   {
-    "id": 213497,
-    "mal_id": 64467,
-    "name": "Sudachi no Maoujou",
-    "english_title": "The Fledgling Demon Lord's Starter Shop",
+    "id": 207782,
+    "mal_id": 63476,
+    "name": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+    "english_title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
     "episode": 1,
-    "release_date": "2026-12-31",
-    "scheduled_date": "2026-12-31",
-    "next_airing_date": "2027-01-07",
+    "release_date": "2027-01-01",
+    "scheduled_date": "2027-01-01",
+    "next_airing_date": "2027-01-08",
     "next_episode_number": 2,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
     "trailer": {
-      "id": "7JCdAr1CsSQ",
+      "id": "FTug94f5v68",
       "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/7JCdAr1CsSQ/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/FTug94f5v68/hqdefault.jpg"
     },
-    "site_url": "https://anilist.co/anime/213497",
-    "start_date": "2026-12-31",
+    "site_url": "https://anilist.co/anime/207782",
+    "start_date": "2027-01-01",
     "end_date": null,
     "streaming_links": [
       {
         "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00392351",
+        "url": "https://www.crunchyroll.com/series/GT00392350",
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 9778,
-    "anilist_score": 70,
+    "popularity": 9693,
+    "anilist_score": 66,
     "recently_finished": false,
     "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Fantasy"
+      "Fantasy",
+      "Romance"
     ],
     "is_adult": false,
     "tags": [],
@@ -3359,48 +3274,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "RELEASING",
-    "popularity_rank": 70
-  },
-  {
-    "id": 212799,
-    "mal_id": 64326,
-    "name": "Marronnier Oukoku no Shichinin no Kishi",
-    "english_title": "The Seven Knights of the Marronnier Kingdom",
-    "episode": 13,
-    "release_date": null,
-    "next_airing_date": "2027-01-09",
-    "next_episode_number": 13,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
-    "trailer": {
-      "id": "wk26nTxUzPY",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/wk26nTxUzPY/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/212799",
-    "start_date": "2026-10-03",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Amazon Prime Video",
-        "url": "https://www.amazon.com/dp/B0HG6N5R36",
-        "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
-      }
-    ],
-    "popularity": 9309,
-    "anilist_score": 72,
-    "recently_finished": false,
-    "genres": [
-      "Drama",
-      "Fantasy",
-      "Romance"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING",
-    "popularity_rank": 71
+    "popularity_rank": 69
   },
   {
     "id": 200578,
@@ -3427,7 +3301,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 9154,
+    "popularity": 9419,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -3443,7 +3317,48 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 72
+    "popularity_rank": 70
+  },
+  {
+    "id": 212799,
+    "mal_id": 64326,
+    "name": "Marronnier Oukoku no Shichinin no Kishi",
+    "english_title": "The Seven Knights of the Marronnier Kingdom",
+    "episode": 12,
+    "release_date": "2027-01-02",
+    "next_airing_date": "2027-01-09",
+    "next_episode_number": 13,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
+    "trailer": {
+      "id": "wk26nTxUzPY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/wk26nTxUzPY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/212799",
+    "start_date": "2026-10-03",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Amazon Prime Video",
+        "url": "https://www.amazon.com/dp/B0HG6N5R36",
+        "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
+      }
+    ],
+    "popularity": 9350,
+    "anilist_score": 72,
+    "recently_finished": false,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 71
   },
   {
     "id": 200294,
@@ -3475,7 +3390,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 9038,
+    "popularity": 9058,
     "anilist_score": 68,
     "recently_finished": true,
     "genres": [
@@ -3488,7 +3403,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 73
+    "popularity_rank": 72
   },
   {
     "id": 187316,
@@ -3530,7 +3445,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8909,
+    "popularity": 8925,
     "anilist_score": 56,
     "recently_finished": false,
     "genres": [
@@ -3544,7 +3459,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "RELEASING",
-    "popularity_rank": 74
+    "popularity_rank": 73
   },
   {
     "id": 203473,
@@ -3567,7 +3482,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 8736,
+    "popularity": 8759,
     "anilist_score": 52,
     "recently_finished": true,
     "genres": [
@@ -3581,7 +3496,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 75
+    "popularity_rank": 74
   },
   {
     "id": 160803,
@@ -3618,7 +3533,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8666,
+    "popularity": 8681,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -3644,7 +3559,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 76
+    "popularity_rank": 75
   },
   {
     "id": 207251,
@@ -3671,7 +3586,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 8476,
+    "popularity": 8676,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -3684,7 +3599,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 77
+    "popularity_rank": 76
   },
   {
     "id": 213877,
@@ -3711,7 +3626,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 7800,
+    "popularity": 8041,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -3730,6 +3645,58 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
+    "popularity_rank": 77
+  },
+  {
+    "id": 174427,
+    "mal_id": 57990,
+    "name": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+    "english_title": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
+    "episode": 1,
+    "release_date": "2027-01-01",
+    "scheduled_date": "2027-01-01",
+    "next_airing_date": "2027-01-08",
+    "next_episode_number": 2,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
+    "trailer": {
+      "id": "ky1EjKvGMrA",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/ky1EjKvGMrA/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/174427",
+    "start_date": "2027-01-02",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "YouTube",
+        "url": "https://youtube.com/playlist?list=PLN5bYi59-VRk",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      }
+    ],
+    "popularity": 7676,
+    "anilist_score": 59,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Ecchi",
+      "Supernatural",
+      "Thriller"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 71
+      },
+      {
+        "name": "Psychosexual",
+        "rank": 60
+      }
+    ],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING",
     "popularity_rank": 78
   },
   {
@@ -3762,7 +3729,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 7542,
+    "popularity": 7570,
     "anilist_score": 65,
     "recently_finished": true,
     "genres": [
@@ -3783,7 +3750,8 @@
     "name": "Kanata Kara",
     "english_title": "From Far Away",
     "episode": 13,
-    "release_date": null,
+    "release_date": "2027-01-03",
+    "scheduled_date": "2027-01-03",
     "next_airing_date": "2027-01-03",
     "next_episode_number": 13,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
@@ -3802,7 +3770,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 7344,
+    "popularity": 7380,
     "anilist_score": 71,
     "recently_finished": false,
     "genres": [
@@ -3817,87 +3785,6 @@
     "season_year": 2026,
     "status": "RELEASING",
     "popularity_rank": 80
-  },
-  {
-    "id": 216895,
-    "mal_id": 65009,
-    "name": "Aoki Denshou: Welsh & Shedar",
-    "english_title": "Welsh & Shedar",
-    "episode": 12,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216895-Ofx4FSKFa4CQ.jpg",
-    "trailer": {
-      "id": "4QafpDIgjS4",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/4QafpDIgjS4/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/216895",
-    "start_date": "2026-10-02",
-    "end_date": "2026-12-18",
-    "streaming_links": [
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 6771,
-    "anilist_score": 59,
-    "recently_finished": true,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 81
-  },
-  {
-    "id": 207782,
-    "mal_id": 63476,
-    "name": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
-    "english_title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-    "episode": 1,
-    "release_date": "2027-01-01",
-    "scheduled_date": "2027-01-01",
-    "next_airing_date": "2027-01-08",
-    "next_episode_number": 2,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
-    "trailer": {
-      "id": "FTug94f5v68",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/FTug94f5v68/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/207782",
-    "start_date": "2027-01-01",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00392350",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 6497,
-    "anilist_score": null,
-    "recently_finished": false,
-    "genres": [
-      "Fantasy",
-      "Romance"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "RELEASING",
-    "popularity_rank": 82
   },
   {
     "id": 213052,
@@ -3924,7 +3811,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 6433,
+    "popularity": 6648,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -3938,7 +3825,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 83
+    "popularity_rank": 81
   },
   {
     "id": 197095,
@@ -3965,7 +3852,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 6172,
+    "popularity": 6408,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -3980,7 +3867,55 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 84
+    "popularity_rank": 82
+  },
+  {
+    "id": 206798,
+    "mal_id": 63350,
+    "name": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+    "english_title": "My Sword Saint Master Is Too Cute to Live With!",
+    "episode": 1,
+    "release_date": "2027-01-03",
+    "scheduled_date": "2027-01-03",
+    "next_airing_date": "2027-01-03",
+    "next_episode_number": 1,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
+    "trailer": {
+      "id": "eITY3ntN3rE",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/eITY3ntN3rE/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/206798",
+    "start_date": "2027-01-04",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00393636",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 6222,
+    "anilist_score": null,
+    "recently_finished": false,
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 86
+      }
+    ],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "popularity_rank": 83
   },
   {
     "id": 210199,
@@ -4007,7 +3942,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 6110,
+    "popularity": 6199,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -4034,7 +3969,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 85
+    "popularity_rank": 84
   },
   {
     "id": 189121,
@@ -4055,7 +3990,7 @@
     "start_date": "2027-01-09",
     "end_date": null,
     "streaming_links": [],
-    "popularity": 6074,
+    "popularity": 6142,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -4079,54 +4014,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 86
-  },
-  {
-    "id": 206798,
-    "mal_id": 63350,
-    "name": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
-    "english_title": "My Sword Saint Master Is Too Cute to Live With!",
-    "episode": 1,
-    "release_date": "2027-01-03",
-    "next_airing_date": "2027-01-03",
-    "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
-    "trailer": {
-      "id": "eITY3ntN3rE",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/eITY3ntN3rE/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/206798",
-    "start_date": "2027-01-04",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00393636",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 5935,
-    "anilist_score": null,
-    "recently_finished": false,
-    "genres": [
-      "Comedy",
-      "Ecchi",
-      "Fantasy",
-      "Romance"
-    ],
-    "is_adult": false,
-    "tags": [
-      {
-        "name": "Nudity",
-        "rank": 86
-      }
-    ],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "NOT_YET_RELEASED",
-    "popularity_rank": 87
+    "popularity_rank": 85
   },
   {
     "id": 213658,
@@ -4153,7 +4041,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5873,
+    "popularity": 5902,
     "anilist_score": 83,
     "recently_finished": true,
     "genres": [
@@ -4176,93 +4064,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 88
-  },
-  {
-    "id": 209562,
-    "mal_id": 63764,
-    "name": "Vertex Force",
-    "english_title": "VERTEX FORCE",
-    "episode": 12,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209562-kQQbTKDuql9p.jpg",
-    "trailer": {
-      "id": "JqjXaJysS5w",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/JqjXaJysS5w/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/209562",
-    "start_date": "2026-10-03",
-    "end_date": "2026-12-19",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00365619/vertex-force",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 5717,
-    "anilist_score": 54,
-    "recently_finished": true,
-    "genres": [
-      "Action",
-      "Mecha"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 89
-  },
-  {
-    "id": 174427,
-    "mal_id": 57990,
-    "name": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-    "english_title": null,
-    "episode": 1,
-    "release_date": "2027-01-01",
-    "scheduled_date": "2027-01-01",
-    "next_airing_date": "2027-01-08",
-    "next_episode_number": 2,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
-    "trailer": {
-      "id": "ky1EjKvGMrA",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/ky1EjKvGMrA/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/174427",
-    "start_date": "2027-01-02",
-    "end_date": null,
-    "streaming_links": [],
-    "popularity": 5609,
-    "anilist_score": null,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Ecchi",
-      "Supernatural",
-      "Thriller"
-    ],
-    "is_adult": false,
-    "tags": [
-      {
-        "name": "Nudity",
-        "rank": 70
-      },
-      {
-        "name": "Psychosexual",
-        "rank": 50
-      }
-    ],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "RELEASING",
-    "popularity_rank": 90
+    "popularity_rank": 86
   },
   {
     "id": 187303,
@@ -4289,7 +4091,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 5585,
+    "popularity": 5775,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -4305,7 +4107,47 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 91
+    "popularity_rank": 87
+  },
+  {
+    "id": 209562,
+    "mal_id": 63764,
+    "name": "Vertex Force",
+    "english_title": "VERTEX FORCE",
+    "episode": 12,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209562-kQQbTKDuql9p.jpg",
+    "trailer": {
+      "id": "JqjXaJysS5w",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/JqjXaJysS5w/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/209562",
+    "start_date": "2026-10-03",
+    "end_date": "2026-12-19",
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00365619/vertex-force",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 5730,
+    "anilist_score": 54,
+    "recently_finished": true,
+    "genres": [
+      "Action",
+      "Mecha"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "popularity_rank": 88
   },
   {
     "id": 202282,
@@ -4332,7 +4174,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 5436,
+    "popularity": 5618,
     "anilist_score": 69,
     "recently_finished": false,
     "genres": [
@@ -4356,7 +4198,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "RELEASING",
-    "popularity_rank": 92
+    "popularity_rank": 89
   },
   {
     "id": 194030,
@@ -4383,7 +4225,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 5418,
+    "popularity": 5588,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -4400,7 +4242,47 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 93
+    "popularity_rank": 90
+  },
+  {
+    "id": 198728,
+    "mal_id": 62483,
+    "name": "Kaze wo Tsugumono",
+    "english_title": "Inherit the Winds",
+    "episode": 1,
+    "release_date": "2027-01-10",
+    "next_airing_date": "2027-01-10",
+    "next_episode_number": 1,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198728-vuqIf9HHt6s7.jpg",
+    "trailer": {
+      "id": "VMJnMpyTC5o",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/VMJnMpyTC5o/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/198728",
+    "start_date": "2027-01-10",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00393635",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 5267,
+    "anilist_score": null,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Slice of Life"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "popularity_rank": 91
   },
   {
     "id": 199594,
@@ -4432,7 +4314,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 5133,
+    "popularity": 5160,
     "anilist_score": 64,
     "recently_finished": true,
     "genres": [
@@ -4444,47 +4326,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 94
-  },
-  {
-    "id": 198728,
-    "mal_id": 62483,
-    "name": "Kaze wo Tsugumono",
-    "english_title": "Inherit the Winds",
-    "episode": 1,
-    "release_date": "2027-01-10",
-    "next_airing_date": "2027-01-10",
-    "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198728-vuqIf9HHt6s7.jpg",
-    "trailer": {
-      "id": "VMJnMpyTC5o",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/VMJnMpyTC5o/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/198728",
-    "start_date": "2027-01-10",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00393635",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 5129,
-    "anilist_score": null,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Slice of Life"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "NOT_YET_RELEASED",
-    "popularity_rank": 95
+    "popularity_rank": 92
   },
   {
     "id": 199590,
@@ -4511,7 +4353,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 4951,
+    "popularity": 5142,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -4525,7 +4367,89 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 96
+    "popularity_rank": 93
+  },
+  {
+    "id": 209221,
+    "mal_id": 63730,
+    "name": "Isekai Tensei Soudouki",
+    "english_title": "Multi-mind Mayhem",
+    "episode": 1,
+    "release_date": "2027-01-06",
+    "next_airing_date": "2027-01-06",
+    "next_episode_number": 1,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209221-QBpwh553rVNr.png",
+    "trailer": {
+      "id": "JErqdAL_lgk",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/JErqdAL_lgk/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/209221",
+    "start_date": "2027-01-06",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00392341",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 4631,
+    "anilist_score": null,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "popularity_rank": 94
+  },
+  {
+    "id": 211258,
+    "mal_id": 63998,
+    "name": "Arafou Kenja no Isekai Seikatsu Nikki",
+    "english_title": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+    "episode": 1,
+    "release_date": "2027-01-04",
+    "next_airing_date": "2027-01-04",
+    "next_episode_number": 1,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
+    "trailer": {
+      "id": "FKMTWu5Lzok",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/FKMTWu5Lzok/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/211258",
+    "start_date": "2027-01-04",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00392349",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 4552,
+    "anilist_score": null,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "popularity_rank": 95
   },
   {
     "id": 199426,
@@ -4553,7 +4477,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 4502,
+    "popularity": 4521,
     "anilist_score": 66,
     "recently_finished": true,
     "genres": [
@@ -4577,81 +4501,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 97
-  },
-  {
-    "id": 188034,
-    "mal_id": 61227,
-    "name": "Girls und Panzer: Motto Love Love Sakusen desu!",
-    "english_title": null,
-    "episode": 12,
-    "release_date": null,
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg",
-    "trailer": {
-      "id": "AVIDW2dT2AM",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/AVIDW2dT2AM/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/188034",
-    "start_date": "2026-10-08",
-    "end_date": "2026-12-24",
-    "streaming_links": [],
-    "popularity": 4484,
-    "anilist_score": 75,
-    "recently_finished": true,
-    "genres": [
-      "Comedy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED",
-    "popularity_rank": 98
-  },
-  {
-    "id": 209221,
-    "mal_id": 63730,
-    "name": "Isekai Tensei Soudouki",
-    "english_title": "Multi-mind Mayhem",
-    "episode": 1,
-    "release_date": "2027-01-06",
-    "next_airing_date": "2027-01-06",
-    "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209221-QBpwh553rVNr.png",
-    "trailer": {
-      "id": "JErqdAL_lgk",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/JErqdAL_lgk/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/209221",
-    "start_date": "2027-01-06",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00392341",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 4453,
-    "anilist_score": null,
-    "recently_finished": false,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "NOT_YET_RELEASED",
-    "popularity_rank": 99
+    "popularity_rank": 96
   },
   {
     "id": 205430,
@@ -4678,7 +4528,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 4321,
+    "popularity": 4513,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -4692,48 +4542,92 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 100
+    "popularity_rank": 97
   },
   {
-    "id": 211258,
-    "mal_id": 63998,
-    "name": "Arafou Kenja no Isekai Seikatsu Nikki",
-    "english_title": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
-    "episode": 1,
-    "release_date": "2027-01-04",
-    "next_airing_date": "2027-01-04",
-    "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
+    "id": 188034,
+    "mal_id": 61227,
+    "name": "Girls und Panzer: Motto Love Love Sakusen desu!",
+    "english_title": null,
+    "episode": 12,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 12,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg",
     "trailer": {
-      "id": "FKMTWu5Lzok",
+      "id": "AVIDW2dT2AM",
       "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/FKMTWu5Lzok/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/AVIDW2dT2AM/hqdefault.jpg"
     },
-    "site_url": "https://anilist.co/anime/211258",
-    "start_date": "2027-01-04",
+    "site_url": "https://anilist.co/anime/188034",
+    "start_date": "2026-10-08",
+    "end_date": "2026-12-24",
+    "streaming_links": [],
+    "popularity": 4488,
+    "anilist_score": 75,
+    "recently_finished": true,
+    "genres": [
+      "Comedy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "FINISHED",
+    "popularity_rank": 98
+  },
+  {
+    "id": 217011,
+    "mal_id": 65025,
+    "name": "Neko to Ryuu 2nd Season",
+    "english_title": "The Cat and the Dragon Season 2",
+    "episode": 1,
+    "release_date": "2027-01-02",
+    "scheduled_date": "2027-01-02",
+    "next_airing_date": "2027-01-09",
+    "next_episode_number": 2,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
+    "trailer": {
+      "id": "PPBZK_tA8C0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/PPBZK_tA8C0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/217011",
+    "start_date": "2027-01-02",
     "end_date": null,
     "streaming_links": [
       {
         "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00392349",
+        "url": "https://www.crunchyroll.com/series/GT00378117/the-cat-and-the-dragon",
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 4295,
+    "popularity": 4379,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
-      "Action",
       "Adventure",
       "Fantasy"
     ],
     "is_adult": false,
     "tags": [],
-    "prequels": [],
+    "prequels": [
+      {
+        "id": 186863,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Neko to Ryuu",
+          "english": "The Cat and the Dragon"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2026
+      }
+    ],
     "season": "WINTER",
     "season_year": 2027,
-    "status": "NOT_YET_RELEASED",
-    "popularity_rank": 101
+    "status": "RELEASING",
+    "popularity_rank": 99
   },
   {
     "id": 213068,
@@ -4760,7 +4654,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 4279,
+    "popularity": 4284,
     "anilist_score": 50,
     "recently_finished": true,
     "genres": [
@@ -4773,59 +4667,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 102
-  },
-  {
-    "id": 217011,
-    "mal_id": 65025,
-    "name": "Neko to Ryuu 2nd Season",
-    "english_title": "The Cat and the Dragon Season 2",
-    "episode": 1,
-    "release_date": "2027-01-02",
-    "scheduled_date": "2027-01-02",
-    "next_airing_date": "2027-01-02",
-    "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
-    "trailer": {
-      "id": "PPBZK_tA8C0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/PPBZK_tA8C0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/217011",
-    "start_date": "2027-01-02",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00378117/the-cat-and-the-dragon",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 4237,
-    "anilist_score": null,
-    "recently_finished": false,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 186863,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Neko to Ryuu",
-          "english": "The Cat and the Dragon"
-        },
-        "season": "SUMMER",
-        "seasonYear": 2026
-      }
-    ],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "NOT_YET_RELEASED",
-    "popularity_rank": 103
+    "popularity_rank": 100
   },
   {
     "id": 179876,
@@ -4857,8 +4699,8 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 4140,
-    "anilist_score": 55,
+    "popularity": 4144,
+    "anilist_score": 54,
     "recently_finished": true,
     "genres": [
       "Mecha",
@@ -4870,7 +4712,7 @@
     "season": "FALL",
     "season_year": 2026,
     "status": "FINISHED",
-    "popularity_rank": 104
+    "popularity_rank": 101
   },
   {
     "id": 214055,
@@ -4891,7 +4733,7 @@
     "start_date": "2027-01-07",
     "end_date": null,
     "streaming_links": [],
-    "popularity": 3712,
+    "popularity": 3914,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -4905,7 +4747,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 105
+    "popularity_rank": 102
   },
   {
     "id": 214461,
@@ -4932,7 +4774,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3587,
+    "popularity": 3793,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -4946,7 +4788,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 106
+    "popularity_rank": 103
   },
   {
     "id": 214049,
@@ -4973,7 +4815,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3554,
+    "popularity": 3712,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -4986,7 +4828,7 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 107
+    "popularity_rank": 104
   },
   {
     "id": 209224,
@@ -5013,7 +4855,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3470,
+    "popularity": 3710,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -5028,7 +4870,43 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 108
+    "popularity_rank": 105
+  },
+  {
+    "id": 217433,
+    "mal_id": 65078,
+    "name": "Mera×Death: Shinigami to Boku no Ijou na Koi",
+    "english_title": null,
+    "episode": 1,
+    "release_date": "2027-01-05",
+    "next_airing_date": "2027-01-05",
+    "next_episode_number": 1,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217433-VXjZRnGfZLE6.jpg",
+    "trailer": {
+      "id": "2RWXwvhXWNs",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/2RWXwvhXWNs/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/217433",
+    "start_date": "2027-01-05",
+    "end_date": null,
+    "streaming_links": [],
+    "popularity": 3639,
+    "anilist_score": null,
+    "recently_finished": false,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "popularity_rank": 106
   },
   {
     "id": 207328,
@@ -5037,6 +4915,7 @@
     "english_title": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
     "episode": 1,
     "release_date": "2027-01-03",
+    "scheduled_date": "2027-01-03",
     "next_airing_date": "2027-01-03",
     "next_episode_number": 1,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207328-IukfCTafnp3u.jpg",
@@ -5055,7 +4934,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3302,
+    "popularity": 3505,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -5070,7 +4949,52 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 109
+    "popularity_rank": 107
+  },
+  {
+    "id": 219621,
+    "mal_id": 65326,
+    "name": "Hagure Idol: Jigoku-hen",
+    "english_title": "Booty Royale: Never Go Down Without a Fight!",
+    "episode": 1,
+    "release_date": "2027-01-03",
+    "scheduled_date": "2027-01-03",
+    "next_airing_date": "2027-01-03",
+    "next_episode_number": 1,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219621-1Knelst55abX.jpg",
+    "trailer": {
+      "id": "plPW5GA1HOQ",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/plPW5GA1HOQ/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/219621",
+    "start_date": "2027-01-04",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "OceanVeil",
+        "url": "https://oceanveil.net/",
+        "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
+      }
+    ],
+    "popularity": 3380,
+    "anilist_score": null,
+    "recently_finished": false,
+    "genres": [
+      "Action"
+    ],
+    "is_adult": false,
+    "tags": [
+      {
+        "name": "Nudity",
+        "rank": 79
+      }
+    ],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "NOT_YET_RELEASED",
+    "popularity_rank": 108
   },
   {
     "id": 199337,
@@ -5091,7 +5015,7 @@
     "start_date": "2027-01-09",
     "end_date": null,
     "streaming_links": [],
-    "popularity": 3228,
+    "popularity": 3270,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -5115,35 +5039,40 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 110
+    "popularity_rank": 109
   },
   {
-    "id": 217433,
-    "mal_id": 65078,
-    "name": "Mera×Death: Shinigami to Boku no Ijou na Koi",
-    "english_title": null,
+    "id": 214969,
+    "mal_id": 64782,
+    "name": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+    "english_title": "Red Riding Hood: A Detective Story",
     "episode": 1,
-    "release_date": "2027-01-05",
-    "next_airing_date": "2027-01-05",
+    "release_date": "2027-01-03",
+    "scheduled_date": "2027-01-03",
+    "next_airing_date": "2027-01-03",
     "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217433-VXjZRnGfZLE6.jpg",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214969-ODQE9OC4V2G6.jpg",
     "trailer": {
-      "id": "2RWXwvhXWNs",
+      "id": "ArgPiBXOZew",
       "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/2RWXwvhXWNs/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/ArgPiBXOZew/hqdefault.jpg"
     },
-    "site_url": "https://anilist.co/anime/217433",
-    "start_date": "2027-01-05",
+    "site_url": "https://anilist.co/anime/214969",
+    "start_date": "2027-01-03",
     "end_date": null,
-    "streaming_links": [],
-    "popularity": 3227,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00393053",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 3141,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
-      "Action",
       "Fantasy",
-      "Romance",
-      "Sci-Fi"
+      "Mystery"
     ],
     "is_adult": false,
     "tags": [],
@@ -5151,51 +5080,44 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 111
+    "popularity_rank": 110
   },
   {
-    "id": 219621,
-    "mal_id": 65326,
-    "name": "Hagure Idol: Jigoku-hen",
-    "english_title": "Booty Royale: Never Go Down Without a Fight!",
+    "id": 185697,
+    "mal_id": 60549,
+    "name": "ARCANADEA",
+    "english_title": "ARCANADEA",
     "episode": 1,
-    "release_date": "2027-01-03",
-    "next_airing_date": "2027-01-03",
+    "release_date": "2027-01-09",
+    "next_airing_date": "2027-01-09",
     "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219621-1Knelst55abX.jpg",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185697-3Y67TXKC8g6f.jpg",
     "trailer": {
-      "id": "plPW5GA1HOQ",
+      "id": "7HofR1ZgeGM",
       "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/plPW5GA1HOQ/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/7HofR1ZgeGM/hqdefault.jpg"
     },
-    "site_url": "https://anilist.co/anime/219621",
-    "start_date": "2027-01-04",
+    "site_url": "https://anilist.co/anime/185697",
+    "start_date": "2027-01-10",
     "end_date": null,
     "streaming_links": [
       {
-        "site": "OceanVeil",
-        "url": "https://oceanveil.net/",
-        "icon": "https://www.google.com/s2/favicons?domain=oceanveil.net&sz=32"
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 3201,
+    "popularity": 3132,
     "anilist_score": null,
     "recently_finished": false,
-    "genres": [
-      "Action"
-    ],
+    "genres": [],
     "is_adult": false,
-    "tags": [
-      {
-        "name": "Nudity",
-        "rank": 79
-      }
-    ],
+    "tags": [],
     "prequels": [],
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 112
+    "popularity_rank": 111
   },
   {
     "id": 188546,
@@ -5216,7 +5138,7 @@
     "start_date": "2027-01-10",
     "end_date": null,
     "streaming_links": [],
-    "popularity": 3033,
+    "popularity": 3128,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
@@ -5229,76 +5151,34 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 113
+    "popularity_rank": 112
   },
   {
-    "id": 185697,
-    "mal_id": 60549,
-    "name": "ARCANADEA",
-    "english_title": "ARCANADEA",
+    "id": 211070,
+    "mal_id": 63970,
+    "name": "Pen to Wappa to Jijitsukon",
+    "english_title": null,
     "episode": 1,
     "release_date": "2027-01-09",
     "next_airing_date": "2027-01-09",
     "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185697-hAEKGqiaUF2N.jpg",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211070-tyvpjqxP1ctx.png",
     "trailer": {
-      "id": "7HofR1ZgeGM",
+      "id": "pLuS4_5FziQ",
       "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/7HofR1ZgeGM/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/pLuS4_5FziQ/hqdefault.jpg"
     },
-    "site_url": "https://anilist.co/anime/185697",
+    "site_url": "https://anilist.co/anime/211070",
     "start_date": "2027-01-10",
     "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 3027,
-    "anilist_score": null,
-    "recently_finished": false,
-    "genres": [],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "WINTER",
-    "season_year": 2027,
-    "status": "NOT_YET_RELEASED",
-    "popularity_rank": 114
-  },
-  {
-    "id": 214969,
-    "mal_id": 64782,
-    "name": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
-    "english_title": "Red Riding Hood: A Detective Story",
-    "episode": 1,
-    "release_date": "2027-01-03",
-    "next_airing_date": "2027-01-03",
-    "next_episode_number": 1,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214969-ODQE9OC4V2G6.jpg",
-    "trailer": {
-      "id": "ArgPiBXOZew",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/ArgPiBXOZew/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/214969",
-    "start_date": "2027-01-03",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00393053",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 2998,
+    "streaming_links": [],
+    "popularity": 3021,
     "anilist_score": null,
     "recently_finished": false,
     "genres": [
-      "Fantasy",
-      "Mystery"
+      "Comedy",
+      "Mystery",
+      "Romance"
     ],
     "is_adult": false,
     "tags": [],
@@ -5306,6 +5186,53 @@
     "season": "WINTER",
     "season_year": 2027,
     "status": "NOT_YET_RELEASED",
-    "popularity_rank": 115
+    "popularity_rank": 113
+  },
+  {
+    "id": 207084,
+    "mal_id": 63396,
+    "name": "Onee-chan Gokko",
+    "english_title": "Playing Sister",
+    "episode": 3,
+    "release_date": null,
+    "next_airing_date": null,
+    "next_episode_number": 3,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207084-5ERIoIDjU76C.jpg",
+    "trailer": {
+      "id": "Asmti3OS0W0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/Asmti3OS0W0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/207084",
+    "start_date": "2026-01-31",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/watch?v=0q6uIpgQpGE",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      },
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/watch?v=RG_hkYEpGBM",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      }
+    ],
+    "popularity": 2056,
+    "anilist_score": 70,
+    "recently_finished": false,
+    "genres": [
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Thriller"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 2026,
+    "status": "RELEASING",
+    "popularity_rank": 114
   }
 ]

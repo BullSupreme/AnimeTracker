@@ -1,403 +1,5 @@
 [
   {
-    "id": 179876,
-    "mal_id": 59415,
-    "name": "DARK MACHINE: The Animation",
-    "english_title": "DARK MACHINE THE ANIMATION",
-    "episode": 8,
-    "release_date": "2026-12-02",
-    "next_airing_date": null,
-    "next_episode_number": 11,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179876-Wg62CAzp5WQ1.jpg",
-    "trailer": {
-      "id": "Tvvs_SlUYgA",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/Tvvs_SlUYgA/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/179876",
-    "start_date": "2026-10-14",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/@DarkMachineGame",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      },
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00383997/dark-machine-the-animation",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 3974,
-    "anilist_score": 53,
-    "recently_finished": false,
-    "popularity_rank": 60,
-    "genres": [
-      "Mecha",
-      "Sci-Fi"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING"
-  },
-  {
-    "id": 213068,
-    "mal_id": 64344,
-    "name": "Juuou Mujin Dandivine",
-    "english_title": "Dandivine",
-    "episode": 9,
-    "release_date": "2026-12-02",
-    "next_airing_date": "2026-12-23",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213068-aFSedkY5bQ4m.png",
-    "trailer": {
-      "id": "ihJfkOT_0wU",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/ihJfkOT_0wU/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/213068",
-    "start_date": "2026-10-08",
-    "end_date": "2026-12-29",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00385792/dandivine",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 4109,
-    "anilist_score": 49,
-    "recently_finished": false,
-    "popularity_rank": 58,
-    "genres": [
-      "Action",
-      "Mecha"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING"
-  },
-  {
-    "id": 172192,
-    "mal_id": 57612,
-    "name": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-    "english_title": "A Returner's Magic Should be Special Season 2",
-    "episode": 9,
-    "release_date": "2026-12-02",
-    "next_airing_date": null,
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
-    "trailer": {
-      "id": "YBWOrQCB9r0",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/YBWOrQCB9r0/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/172192",
-    "start_date": "2026-10-08",
-    "end_date": "2026-12-24",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 40555,
-    "anilist_score": 69,
-    "recently_finished": false,
-    "popularity_rank": 14,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 163142,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Kikansha no Mahou wa Tokubetsu desu",
-          "english": "A Returner's Magic Should Be Special"
-        },
-        "season": "FALL",
-        "seasonYear": 2023
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED"
-  },
-  {
-    "id": 178868,
-    "mal_id": 59204,
-    "name": "Magic Knight Rayearth (2026)",
-    "english_title": "Magic Knight Rayearth (2026)",
-    "episode": 6,
-    "release_date": "2026-12-02",
-    "next_airing_date": "2027-01-06",
-    "next_episode_number": 11,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178868-mfp0HIHNJNAm.jpg",
-    "trailer": {
-      "id": "67GqhfLw3ys",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/67GqhfLw3ys/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/178868",
-    "start_date": "2026-10-07",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLVs8KIyueUjWQEJ83sa8kpo4jIjWh_aWT",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      },
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 13849,
-    "anilist_score": 68,
-    "recently_finished": false,
-    "popularity_rank": 56,
-    "genres": [
-      "Adventure",
-      "Fantasy",
-      "Mahou Shoujo",
-      "Mecha"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING"
-  },
-  {
-    "id": 176314,
-    "mal_id": 58518,
-    "name": "Sasaki to Pii-chan Season 2",
-    "english_title": "Sasaki and Peeps Season 2",
-    "episode": 9,
-    "release_date": "2026-12-02",
-    "next_airing_date": "2026-12-23",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
-    "trailer": {
-      "id": "gY0hpk9E7p8",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/gY0hpk9E7p8/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/176314",
-    "start_date": "2026-10-07",
-    "end_date": "2026-12-23",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 18198,
-    "anilist_score": 70,
-    "recently_finished": true,
-    "popularity_rank": 38,
-    "genres": [
-      "Comedy",
-      "Fantasy",
-      "Mahou Shoujo"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 152682,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Sasaki to Pii-chan",
-          "english": "Sasaki and Peeps"
-        },
-        "season": "WINTER",
-        "seasonYear": 2024
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING"
-  },
-  {
-    "id": 211778,
-    "mal_id": 64084,
-    "name": "Sekai Saikyou no Majo, Hajimemashita",
-    "english_title": "The World's Strongest Witch",
-    "episode": 9,
-    "release_date": "2026-12-02",
-    "next_airing_date": "2026-12-23",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
-    "trailer": {
-      "id": "snJZD9vxfHY",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/snJZD9vxfHY/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/211778",
-    "start_date": "2026-10-07",
-    "end_date": "2026-12-23",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 28192,
-    "anilist_score": 71,
-    "recently_finished": true,
-    "popularity_rank": 26,
-    "genres": [
-      "Action",
-      "Comedy",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING"
-  },
-  {
-    "id": 152677,
-    "mal_id": 52480,
-    "name": "Tantei wa Mou, Shindeiru. Season 2",
-    "english_title": "The Detective Is Already Dead Season 2",
-    "episode": 9,
-    "release_date": "2026-12-02",
-    "next_airing_date": null,
-    "next_episode_number": 13,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-    "trailer": {
-      "id": "8AnNxEp733c",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/8AnNxEp733c/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/152677",
-    "start_date": "2026-10-07",
-    "end_date": "2026-12-30",
-    "streaming_links": [
-      {
-        "site": "Crunchyroll",
-        "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
-        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
-      }
-    ],
-    "popularity": 29590,
-    "anilist_score": 69,
-    "recently_finished": true,
-    "popularity_rank": 20,
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Mystery",
-      "Romance",
-      "Supernatural"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 128712,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Tantei wa Mou, Shindeiru.",
-          "english": "The Detective Is Already Dead"
-        },
-        "season": "SUMMER",
-        "seasonYear": 2021
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "FINISHED"
-  },
-  {
-    "id": 159042,
-    "mal_id": 53913,
-    "name": "Tensei Shitara Ken Deshita 2nd Season",
-    "english_title": "Reincarnated as a Sword Season 2",
-    "episode": 10,
-    "release_date": "2026-12-02",
-    "next_airing_date": "2026-12-16",
-    "next_episode_number": 12,
-    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159042-GGFwlDskc5vR.png",
-    "trailer": {
-      "id": "kbtRqqa2GyA",
-      "site": "youtube",
-      "thumbnail": "https://i.ytimg.com/vi/kbtRqqa2GyA/hqdefault.jpg"
-    },
-    "site_url": "https://anilist.co/anime/159042",
-    "start_date": "2026-10-01",
-    "end_date": null,
-    "streaming_links": [
-      {
-        "site": "HIDIVE",
-        "url": "https://www.hidive.com/season/39506",
-        "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
-      },
-      {
-        "site": "Amazon Prime Video",
-        "url": "https://www.amazon.com/gp/video/detail/B0HLCHQS6T",
-        "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
-      },
-      {
-        "site": "YouTube",
-        "url": "https://www.youtube.com/playlist?list=PLcSpWjb7H0lk",
-        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
-      }
-    ],
-    "popularity": 60341,
-    "anilist_score": 75,
-    "recently_finished": false,
-    "popularity_rank": 9,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "is_adult": false,
-    "tags": [],
-    "prequels": [
-      {
-        "id": 139587,
-        "type": "ANIME",
-        "title": {
-          "romaji": "Tensei Shitara Ken Deshita",
-          "english": "Reincarnated as a Sword"
-        },
-        "season": "FALL",
-        "seasonYear": 2022
-      }
-    ],
-    "season": "FALL",
-    "season_year": 2026,
-    "status": "RELEASING"
-  },
-  {
     "id": 206401,
     "mal_id": 63337,
     "name": "FX Senshi Kurumi-chan",
@@ -791,10 +393,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 16844,
+    "popularity": 17229,
     "anilist_score": 51,
     "recently_finished": false,
-    "popularity_rank": 50,
+    "popularity_rank": 48,
     "genres": [
       "Action",
       "Adventure",
@@ -928,10 +530,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13778,
+    "popularity": 14590,
     "anilist_score": 76,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 53,
     "genres": [
       "Action",
       "Comedy",
@@ -1442,7 +1044,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 9309,
+    "popularity": 9350,
     "anilist_score": 72,
     "recently_finished": false,
     "popularity_rank": 71,
@@ -1463,9 +1065,9 @@
     "mal_id": 235,
     "name": "Meitantei Conan",
     "english_title": "Detective Conan",
-    "episode": 1222,
+    "episode": 1221,
     "release_date": "2026-12-05",
-    "next_airing_date": "2027-01-02",
+    "next_airing_date": "2027-01-09",
     "next_episode_number": 1226,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
     "trailer": null,
@@ -1497,7 +1099,7 @@
     "popularity": 82913,
     "anilist_score": 81,
     "recently_finished": false,
-    "popularity_rank": 4,
+    "popularity_rank": 3,
     "genres": [
       "Adventure",
       "Comedy",
@@ -2135,10 +1737,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 36539,
+    "popularity": 36644,
     "anilist_score": 79,
     "recently_finished": false,
-    "popularity_rank": 22,
+    "popularity_rank": 21,
     "genres": [
       "Action",
       "Adventure",
@@ -2299,7 +1901,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 7344,
+    "popularity": 7380,
     "anilist_score": 71,
     "recently_finished": false,
     "popularity_rank": 80,
@@ -3391,10 +2993,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8909,
+    "popularity": 8925,
     "anilist_score": 56,
     "recently_finished": false,
-    "popularity_rank": 74,
+    "popularity_rank": 73,
     "genres": [
       "Action",
       "Adventure",
@@ -3432,7 +3034,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 40170,
+    "popularity": 40343,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 16,
@@ -3744,10 +3346,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13849,
+    "popularity": 13868,
     "anilist_score": 68,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 58,
     "genres": [
       "Adventure",
       "Fantasy",
@@ -4369,10 +3971,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 16844,
+    "popularity": 17229,
     "anilist_score": 51,
     "recently_finished": false,
-    "popularity_rank": 50,
+    "popularity_rank": 48,
     "genres": [
       "Action",
       "Adventure",
@@ -4506,10 +4108,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13778,
+    "popularity": 14590,
     "anilist_score": 76,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 53,
     "genres": [
       "Action",
       "Comedy",
@@ -5020,7 +4622,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 9309,
+    "popularity": 9350,
     "anilist_score": 72,
     "recently_finished": false,
     "popularity_rank": 71,
@@ -5041,9 +4643,9 @@
     "mal_id": 235,
     "name": "Meitantei Conan",
     "english_title": "Detective Conan",
-    "episode": 1223,
+    "episode": 1222,
     "release_date": "2026-12-12",
-    "next_airing_date": "2027-01-02",
+    "next_airing_date": "2027-01-09",
     "next_episode_number": 1226,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
     "trailer": null,
@@ -5075,7 +4677,7 @@
     "popularity": 82913,
     "anilist_score": 81,
     "recently_finished": false,
-    "popularity_rank": 4,
+    "popularity_rank": 3,
     "genres": [
       "Adventure",
       "Comedy",
@@ -5656,10 +5258,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 36539,
+    "popularity": 36644,
     "anilist_score": 79,
     "recently_finished": false,
-    "popularity_rank": 22,
+    "popularity_rank": 21,
     "genres": [
       "Action",
       "Adventure",
@@ -5820,7 +5422,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 7344,
+    "popularity": 7380,
     "anilist_score": 71,
     "recently_finished": false,
     "popularity_rank": 80,
@@ -6814,10 +6416,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8909,
+    "popularity": 8925,
     "anilist_score": 56,
     "recently_finished": false,
-    "popularity_rank": 74,
+    "popularity_rank": 73,
     "genres": [
       "Action",
       "Adventure",
@@ -6855,7 +6457,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 40170,
+    "popularity": 40343,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 16,
@@ -7124,10 +6726,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13849,
+    "popularity": 13868,
     "anilist_score": 68,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 58,
     "genres": [
       "Adventure",
       "Fantasy",
@@ -7642,10 +7244,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 16844,
+    "popularity": 17229,
     "anilist_score": 51,
     "recently_finished": false,
-    "popularity_rank": 50,
+    "popularity_rank": 48,
     "genres": [
       "Action",
       "Adventure",
@@ -7723,10 +7325,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13778,
+    "popularity": 14590,
     "anilist_score": 76,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 53,
     "genres": [
       "Action",
       "Comedy",
@@ -8237,7 +7839,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 9309,
+    "popularity": 9350,
     "anilist_score": 72,
     "recently_finished": false,
     "popularity_rank": 71,
@@ -8258,9 +7860,9 @@
     "mal_id": 235,
     "name": "Meitantei Conan",
     "english_title": "Detective Conan",
-    "episode": 1224,
+    "episode": 1223,
     "release_date": "2026-12-19",
-    "next_airing_date": "2027-01-02",
+    "next_airing_date": "2027-01-09",
     "next_episode_number": 1226,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
     "trailer": null,
@@ -8292,7 +7894,7 @@
     "popularity": 82913,
     "anilist_score": 81,
     "recently_finished": false,
-    "popularity_rank": 4,
+    "popularity_rank": 3,
     "genres": [
       "Adventure",
       "Comedy",
@@ -8772,10 +8374,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 36539,
+    "popularity": 36644,
     "anilist_score": 79,
     "recently_finished": false,
-    "popularity_rank": 22,
+    "popularity_rank": 21,
     "genres": [
       "Action",
       "Adventure",
@@ -8936,7 +8538,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 7344,
+    "popularity": 7380,
     "anilist_score": 71,
     "recently_finished": false,
     "popularity_rank": 80,
@@ -9462,10 +9064,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 5436,
+    "popularity": 5618,
     "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 92,
+    "popularity_rank": 89,
     "genres": [
       "Adventure",
       "Fantasy"
@@ -9528,10 +9130,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8909,
+    "popularity": 8925,
     "anilist_score": 56,
     "recently_finished": false,
-    "popularity_rank": 74,
+    "popularity_rank": 73,
     "genres": [
       "Action",
       "Adventure",
@@ -9569,7 +9171,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 40170,
+    "popularity": 40343,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 16,
@@ -9753,10 +9355,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13849,
+    "popularity": 13868,
     "anilist_score": 68,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 58,
     "genres": [
       "Adventure",
       "Fantasy",
@@ -10048,10 +9650,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 16844,
+    "popularity": 17229,
     "anilist_score": 51,
     "recently_finished": false,
-    "popularity_rank": 50,
+    "popularity_rank": 48,
     "genres": [
       "Action",
       "Adventure",
@@ -10089,10 +9691,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13778,
+    "popularity": 14590,
     "anilist_score": 76,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 53,
     "genres": [
       "Action",
       "Comedy",
@@ -10227,7 +9829,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 9309,
+    "popularity": 9350,
     "anilist_score": 72,
     "recently_finished": false,
     "popularity_rank": 71,
@@ -10248,9 +9850,9 @@
     "mal_id": 235,
     "name": "Meitantei Conan",
     "english_title": "Detective Conan",
-    "episode": 1225,
+    "episode": 1224,
     "release_date": "2026-12-26",
-    "next_airing_date": "2027-01-02",
+    "next_airing_date": "2027-01-09",
     "next_episode_number": 1226,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
     "trailer": null,
@@ -10282,7 +9884,7 @@
     "popularity": 82913,
     "anilist_score": 81,
     "recently_finished": false,
-    "popularity_rank": 4,
+    "popularity_rank": 3,
     "genres": [
       "Adventure",
       "Comedy",
@@ -10372,10 +9974,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 36539,
+    "popularity": 36644,
     "anilist_score": 79,
     "recently_finished": false,
-    "popularity_rank": 22,
+    "popularity_rank": 21,
     "genres": [
       "Action",
       "Adventure",
@@ -10536,7 +10138,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 7344,
+    "popularity": 7380,
     "anilist_score": 71,
     "recently_finished": false,
     "popularity_rank": 80,
@@ -10617,10 +10219,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=32"
       }
     ],
-    "popularity": 5436,
+    "popularity": 5618,
     "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 92,
+    "popularity_rank": 89,
     "genres": [
       "Adventure",
       "Fantasy"
@@ -10683,10 +10285,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 8909,
+    "popularity": 8925,
     "anilist_score": 56,
     "recently_finished": false,
-    "popularity_rank": 74,
+    "popularity_rank": 73,
     "genres": [
       "Action",
       "Adventure",
@@ -10724,7 +10326,7 @@
         "icon": "https://www.google.com/s2/favicons?domain=www.hidive.com&sz=32"
       }
     ],
-    "popularity": 40170,
+    "popularity": 40343,
     "anilist_score": 73,
     "recently_finished": false,
     "popularity_rank": 16,
@@ -10769,10 +10371,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13849,
+    "popularity": 13868,
     "anilist_score": 68,
     "recently_finished": false,
-    "popularity_rank": 56,
+    "popularity_rank": 58,
     "genres": [
       "Adventure",
       "Fantasy",
@@ -10811,10 +10413,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13931,
-    "anilist_score": 71,
+    "popularity": 16348,
+    "anilist_score": 70,
     "recently_finished": false,
-    "popularity_rank": 55,
+    "popularity_rank": 50,
     "genres": [
       "Action",
       "Adventure",
@@ -10965,10 +10567,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
       }
     ],
-    "popularity": 9778,
-    "anilist_score": 70,
+    "popularity": 13118,
+    "anilist_score": 69,
     "recently_finished": false,
-    "popularity_rank": 70,
+    "popularity_rank": 59,
     "genres": [
       "Action",
       "Adventure",
@@ -11007,10 +10609,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
       }
     ],
-    "popularity": 16844,
+    "popularity": 17229,
     "anilist_score": 51,
     "recently_finished": false,
-    "popularity_rank": 50,
+    "popularity_rank": 48,
     "genres": [
       "Action",
       "Adventure",
@@ -11048,10 +10650,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 6497,
-    "anilist_score": null,
+    "popularity": 9693,
+    "anilist_score": 66,
     "recently_finished": false,
-    "popularity_rank": 82,
+    "popularity_rank": 69,
     "genres": [
       "Fantasy",
       "Romance"
@@ -11088,10 +10690,10 @@
         "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
       }
     ],
-    "popularity": 13778,
+    "popularity": 14590,
     "anilist_score": 76,
     "recently_finished": false,
-    "popularity_rank": 58,
+    "popularity_rank": 53,
     "genres": [
       "Action",
       "Comedy",
@@ -11110,7 +10712,7 @@
     "id": 174427,
     "mal_id": 57990,
     "name": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-    "english_title": null,
+    "english_title": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
     "episode": 1,
     "release_date": "2027-01-01",
     "next_airing_date": "2027-01-08",
@@ -11124,11 +10726,17 @@
     "site_url": "https://anilist.co/anime/174427",
     "start_date": "2027-01-02",
     "end_date": null,
-    "streaming_links": [],
-    "popularity": 5609,
-    "anilist_score": null,
+    "streaming_links": [
+      {
+        "site": "YouTube",
+        "url": "https://youtube.com/playlist?list=PLN5bYi59-VRk",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      }
+    ],
+    "popularity": 7676,
+    "anilist_score": 59,
     "recently_finished": false,
-    "popularity_rank": 90,
+    "popularity_rank": 78,
     "genres": [
       "Action",
       "Ecchi",
@@ -11139,14 +10747,159 @@
     "tags": [
       {
         "name": "Nudity",
-        "rank": 70
+        "rank": 71
       },
       {
         "name": "Psychosexual",
-        "rank": 50
+        "rank": 60
       }
     ],
     "prequels": [],
+    "season": "WINTER",
+    "season_year": 2027,
+    "status": "RELEASING"
+  },
+  {
+    "id": 212799,
+    "mal_id": 64326,
+    "name": "Marronnier Oukoku no Shichinin no Kishi",
+    "english_title": "The Seven Knights of the Marronnier Kingdom",
+    "episode": 12,
+    "release_date": "2027-01-02",
+    "next_airing_date": "2027-01-09",
+    "next_episode_number": 13,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
+    "trailer": {
+      "id": "wk26nTxUzPY",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/wk26nTxUzPY/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/212799",
+    "start_date": "2026-10-03",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Amazon Prime Video",
+        "url": "https://www.amazon.com/dp/B0HG6N5R36",
+        "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
+      }
+    ],
+    "popularity": 9350,
+    "anilist_score": 72,
+    "recently_finished": false,
+    "popularity_rank": 71,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "FALL",
+    "season_year": 2026,
+    "status": "RELEASING"
+  },
+  {
+    "id": 235,
+    "mal_id": 235,
+    "name": "Meitantei Conan",
+    "english_title": "Detective Conan",
+    "episode": 1225,
+    "release_date": "2027-01-02",
+    "next_airing_date": "2027-01-09",
+    "next_episode_number": 1226,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx235-MyYT7K3chBdO.jpg",
+    "trailer": null,
+    "site_url": "https://anilist.co/anime/235",
+    "start_date": "1996-01-08",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "http://www.crunchyroll.com/case-closed",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      },
+      {
+        "site": "Netflix",
+        "url": "http://www.netflix.com/title/80090370",
+        "icon": "https://www.google.com/s2/favicons?domain=netflix.com&sz=32"
+      },
+      {
+        "site": "Amazon Prime Video",
+        "url": "https://www.amazon.com/The-Bizarre-Manhunt-Murder/dp/B09Q2CH8RS/ref=sr_1_1?crid=3667GOL0MHJ0P",
+        "icon": "https://www.google.com/s2/favicons?domain=primevideo.com&sz=32"
+      },
+      {
+        "site": "YouTube",
+        "url": "https://www.youtube.com/@conan_anime",
+        "icon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=32"
+      }
+    ],
+    "popularity": 82913,
+    "anilist_score": 81,
+    "recently_finished": false,
+    "popularity_rank": 3,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Mystery",
+      "Psychological"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [],
+    "season": "WINTER",
+    "season_year": 1996,
+    "status": "RELEASING"
+  },
+  {
+    "id": 217011,
+    "mal_id": 65025,
+    "name": "Neko to Ryuu 2nd Season",
+    "english_title": "The Cat and the Dragon Season 2",
+    "episode": 1,
+    "release_date": "2027-01-02",
+    "next_airing_date": "2027-01-09",
+    "next_episode_number": 2,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
+    "trailer": {
+      "id": "PPBZK_tA8C0",
+      "site": "youtube",
+      "thumbnail": "https://i.ytimg.com/vi/PPBZK_tA8C0/hqdefault.jpg"
+    },
+    "site_url": "https://anilist.co/anime/217011",
+    "start_date": "2027-01-02",
+    "end_date": null,
+    "streaming_links": [
+      {
+        "site": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00378117/the-cat-and-the-dragon",
+        "icon": "https://www.google.com/s2/favicons?domain=crunchyroll.com&sz=32"
+      }
+    ],
+    "popularity": 4379,
+    "anilist_score": null,
+    "recently_finished": false,
+    "popularity_rank": 99,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "is_adult": false,
+    "tags": [],
+    "prequels": [
+      {
+        "id": 186863,
+        "type": "ANIME",
+        "title": {
+          "romaji": "Neko to Ryuu",
+          "english": "The Cat and the Dragon"
+        },
+        "season": "SUMMER",
+        "seasonYear": 2026
+      }
+    ],
     "season": "WINTER",
     "season_year": 2027,
     "status": "RELEASING"
